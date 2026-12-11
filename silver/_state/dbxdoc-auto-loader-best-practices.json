@@ -1,0 +1,100 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-auto-loader-best-practices",
+ "bronze": "bronze/databricks-docs-de-associate/Auto Loader best practices.md",
+ "bronze_sha1": "e2223cf19d69",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "2154dd5c30c6"
+  },
+  "s1": {
+   "start": 19,
+   "end": 24,
+   "sha1": "ee640529e448"
+  },
+  "s2": {
+   "start": 25,
+   "end": 34,
+   "sha1": "80e6af8ab006"
+  },
+  "s3": {
+   "start": 35,
+   "end": 46,
+   "sha1": "747765869c1b"
+  },
+  "s4": {
+   "start": 47,
+   "end": 61,
+   "sha1": "4300155bfd47"
+  },
+  "s5": {
+   "start": 62,
+   "end": 70,
+   "sha1": "d8bcd918f007"
+  },
+  "s6": {
+   "start": 71,
+   "end": 84,
+   "sha1": "a49f515cc8cf"
+  },
+  "s7": {
+   "start": 85,
+   "end": 96,
+   "sha1": "1e2adb8c6129"
+  },
+  "s8": {
+   "start": 97,
+   "end": 108,
+   "sha1": "d404cffb03d4"
+  },
+  "s9": {
+   "start": 109,
+   "end": 122,
+   "sha1": "88b4a23ad64e"
+  },
+  "s10": {
+   "start": 123,
+   "end": 126,
+   "sha1": "8f2083e766b0"
+  },
+  "s11": {
+   "start": 127,
+   "end": 143,
+   "sha1": "616f96f3bf49"
+  },
+  "s12": {
+   "start": 144,
+   "end": 162,
+   "sha1": "bb235f6248c2"
+  },
+  "s13": {
+   "start": 163,
+   "end": 178,
+   "sha1": "938cc819c607"
+  },
+  "s14": {
+   "start": 179,
+   "end": 192,
+   "sha1": "e354bb66005a"
+  },
+  "s15": {
+   "start": 193,
+   "end": 212,
+   "sha1": "f466786f1538"
+  },
+  "s16": {
+   "start": 213,
+   "end": 223,
+   "sha1": "654b5230b6cc"
+  },
+  "s17": {
+   "start": 224,
+   "end": 226,
+   "sha1": "c7bbc96aee85"
+  }
+ }
+}

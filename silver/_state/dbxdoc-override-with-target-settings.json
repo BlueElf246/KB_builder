@@ -1,0 +1,70 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-override-with-target-settings",
+ "bronze": "bronze/databricks-docs-de-associate/Override with target settings.md",
+ "bronze_sha1": "b57a723c553d",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "6840c573edad"
+  },
+  "s1": {
+   "start": 15,
+   "end": 34,
+   "sha1": "afdf172d1ab4"
+  },
+  "s2": {
+   "start": 35,
+   "end": 63,
+   "sha1": "0266f959b13b"
+  },
+  "s3": {
+   "start": 64,
+   "end": 98,
+   "sha1": "c6fb20def9c2"
+  },
+  "s4": {
+   "start": 99,
+   "end": 157,
+   "sha1": "d92b35d88f0d"
+  },
+  "s5": {
+   "start": 158,
+   "end": 211,
+   "sha1": "7a508524c211"
+  },
+  "s6": {
+   "start": 212,
+   "end": 267,
+   "sha1": "c2d026b48735"
+  },
+  "s7": {
+   "start": 268,
+   "end": 313,
+   "sha1": "32ae95ac10e4"
+  },
+  "s8": {
+   "start": 314,
+   "end": 360,
+   "sha1": "a18b3edfa95c"
+  },
+  "s9": {
+   "start": 361,
+   "end": 391,
+   "sha1": "9d70dc427ed0"
+  },
+  "s10": {
+   "start": 392,
+   "end": 445,
+   "sha1": "e94f4bea7f36"
+  },
+  "s11": {
+   "start": 446,
+   "end": 500,
+   "sha1": "a28753976cd8"
+  }
+ }
+}

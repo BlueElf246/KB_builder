@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-query-based-connectors",
+ "bronze": "bronze/databricks-docs-de-associate/Query-based connectors.md",
+ "bronze_sha1": "8d9d128ff08d",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "e3d74e01dd73"
+  },
+  "s1": {
+   "start": 17,
+   "end": 24,
+   "sha1": "63443242c4f0"
+  },
+  "s2": {
+   "start": 25,
+   "end": 35,
+   "sha1": "5065cc3883ce"
+  },
+  "s3": {
+   "start": 36,
+   "end": 44,
+   "sha1": "5f16a873b72e"
+  },
+  "s4": {
+   "start": 45,
+   "end": 61,
+   "sha1": "c4e158b63900"
+  },
+  "s5": {
+   "start": 62,
+   "end": 65,
+   "sha1": "27a6d4832be2"
+  },
+  "s6": {
+   "start": 66,
+   "end": 71,
+   "sha1": "778b454451e4"
+  },
+  "s7": {
+   "start": 72,
+   "end": 79,
+   "sha1": "052ebc1d2668"
+  },
+  "s8": {
+   "start": 80,
+   "end": 82,
+   "sha1": "7a678708fb62"
+  }
+ }
+}

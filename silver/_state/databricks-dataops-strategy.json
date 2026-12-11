@@ -1,0 +1,205 @@
+{
+ "layout": "standard",
+ "doc_id": "databricks-dataops-strategy",
+ "bronze": "bronze/DataOps Strategy for Modern Data Engineering.md",
+ "bronze_sha1": "6dc8ba7d24e8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 15,
+   "sha1": "9e99a0cd4797"
+  },
+  "s1": {
+   "start": 16,
+   "end": 23,
+   "sha1": "4e449fd5ce5a"
+  },
+  "s2": {
+   "start": 24,
+   "end": 25,
+   "sha1": "1341728d53b1"
+  },
+  "s3": {
+   "start": 26,
+   "end": 31,
+   "sha1": "e26883f86270"
+  },
+  "s4": {
+   "start": 32,
+   "end": 37,
+   "sha1": "d554a596f7e8"
+  },
+  "s5": {
+   "start": 38,
+   "end": 41,
+   "sha1": "4e3409ee24a9"
+  },
+  "s6": {
+   "start": 42,
+   "end": 43,
+   "sha1": "fae057a0c7fc"
+  },
+  "s7": {
+   "start": 44,
+   "end": 51,
+   "sha1": "6088a6dd61ac"
+  },
+  "s8": {
+   "start": 52,
+   "end": 59,
+   "sha1": "11af998bb378"
+  },
+  "s9": {
+   "start": 60,
+   "end": 65,
+   "sha1": "0802792fc3d2"
+  },
+  "s10": {
+   "start": 66,
+   "end": 73,
+   "sha1": "e93d5cdf5928"
+  },
+  "s11": {
+   "start": 74,
+   "end": 81,
+   "sha1": "c03b30bd05d0"
+  },
+  "s12": {
+   "start": 82,
+   "end": 83,
+   "sha1": "9965b6294452"
+  },
+  "s13": {
+   "start": 84,
+   "end": 91,
+   "sha1": "e00a36c6a147"
+  },
+  "s14": {
+   "start": 92,
+   "end": 101,
+   "sha1": "49fe31ec9018"
+  },
+  "s15": {
+   "start": 102,
+   "end": 103,
+   "sha1": "9ba6687e2880"
+  },
+  "s16": {
+   "start": 104,
+   "end": 109,
+   "sha1": "c1545dd367de"
+  },
+  "s17": {
+   "start": 110,
+   "end": 113,
+   "sha1": "656bae1b2be9"
+  },
+  "s18": {
+   "start": 114,
+   "end": 119,
+   "sha1": "790398e0c843"
+  },
+  "s19": {
+   "start": 120,
+   "end": 129,
+   "sha1": "f815588594ea"
+  },
+  "s20": {
+   "start": 130,
+   "end": 131,
+   "sha1": "ec2abc3523f6"
+  },
+  "s21": {
+   "start": 132,
+   "end": 137,
+   "sha1": "918e1bd71656"
+  },
+  "s22": {
+   "start": 138,
+   "end": 143,
+   "sha1": "c01d8a09562c"
+  },
+  "s23": {
+   "start": 144,
+   "end": 145,
+   "sha1": "b37fabce5648"
+  },
+  "s24": {
+   "start": 146,
+   "end": 155,
+   "sha1": "1fc8edfc65c8"
+  },
+  "s25": {
+   "start": 156,
+   "end": 161,
+   "sha1": "a5e546278a68"
+  },
+  "s26": {
+   "start": 162,
+   "end": 169,
+   "sha1": "03c60b86d139"
+  },
+  "s27": {
+   "start": 170,
+   "end": 171,
+   "sha1": "5dea3fa8c8e3"
+  },
+  "s28": {
+   "start": 172,
+   "end": 177,
+   "sha1": "824b2c2af138"
+  },
+  "s29": {
+   "start": 178,
+   "end": 187,
+   "sha1": "b3d9a05392aa"
+  },
+  "s30": {
+   "start": 188,
+   "end": 207,
+   "sha1": "88ef139f4c2d"
+  },
+  "s31": {
+   "start": 208,
+   "end": 209,
+   "sha1": "ad0f8853d20c"
+  },
+  "s32": {
+   "start": 210,
+   "end": 213,
+   "sha1": "13d6720ce26e"
+  },
+  "s33": {
+   "start": 214,
+   "end": 217,
+   "sha1": "4bf955cf314d"
+  },
+  "s34": {
+   "start": 218,
+   "end": 221,
+   "sha1": "1d24e05458ff"
+  },
+  "s35": {
+   "start": 222,
+   "end": 225,
+   "sha1": "17d11b228ae0"
+  },
+  "s36": {
+   "start": 226,
+   "end": 229,
+   "sha1": "d0328db74a99"
+  },
+  "s37": {
+   "start": 230,
+   "end": 233,
+   "sha1": "8dddeb470fac"
+  },
+  "s38": {
+   "start": 234,
+   "end": 236,
+   "sha1": "6b38ce016334"
+  }
+ }
+}

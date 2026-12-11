@@ -1,0 +1,85 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-lakeflow-connect-connector-concepts",
+ "bronze": "bronze/databricks-docs-de-associate/Lakeflow Connect connector concepts.md",
+ "bronze_sha1": "46828e513e01",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "a90827ddf096"
+  },
+  "s1": {
+   "start": 20,
+   "end": 34,
+   "sha1": "cf5b07b6f7a6"
+  },
+  "s2": {
+   "start": 35,
+   "end": 38,
+   "sha1": "8da9a9b4bbad"
+  },
+  "s3": {
+   "start": 39,
+   "end": 48,
+   "sha1": "b18e828e70f8"
+  },
+  "s4": {
+   "start": 49,
+   "end": 58,
+   "sha1": "5d0a5fdf8dd6"
+  },
+  "s5": {
+   "start": 59,
+   "end": 70,
+   "sha1": "00bd026965b5"
+  },
+  "s6": {
+   "start": 71,
+   "end": 78,
+   "sha1": "65466e28709a"
+  },
+  "s7": {
+   "start": 79,
+   "end": 86,
+   "sha1": "bfb8f40a161c"
+  },
+  "s8": {
+   "start": 87,
+   "end": 90,
+   "sha1": "3925c6d45d1a"
+  },
+  "s9": {
+   "start": 91,
+   "end": 103,
+   "sha1": "923953ff348d"
+  },
+  "s10": {
+   "start": 104,
+   "end": 109,
+   "sha1": "f45874c2dc7e"
+  },
+  "s11": {
+   "start": 110,
+   "end": 115,
+   "sha1": "7629ae3368ba"
+  },
+  "s12": {
+   "start": 116,
+   "end": 119,
+   "sha1": "43ce3de43f55"
+  },
+  "s13": {
+   "start": 120,
+   "end": 123,
+   "sha1": "05fc36a13e2b"
+  },
+  "s14": {
+   "start": 124,
+   "end": 128,
+   "sha1": "154262a14ab9"
+  }
+ }
+}

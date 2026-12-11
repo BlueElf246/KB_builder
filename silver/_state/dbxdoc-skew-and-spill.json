@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-skew-and-spill",
+ "bronze": "bronze/databricks-docs-de-associate/Skew and spill.md",
+ "bronze_sha1": "2d5aa3064cc7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "119e0e5e0fdc"
+  },
+  "s1": {
+   "start": 17,
+   "end": 34,
+   "sha1": "8c8e462cd300"
+  },
+  "s2": {
+   "start": 35,
+   "end": 51,
+   "sha1": "e6a77e5aaeaa"
+  },
+  "s3": {
+   "start": 52,
+   "end": 59,
+   "sha1": "7931a90ebab5"
+  }
+ }
+}

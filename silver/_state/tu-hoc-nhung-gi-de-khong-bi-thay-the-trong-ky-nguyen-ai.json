@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "tu-hoc-nhung-gi-de-khong-bi-thay-the-trong-ky-nguyen-ai",
+ "bronze": "bronze/Tự học những gì để không bị thay thế trong kỷ nguyên AI.md",
+ "bronze_sha1": "7bc2bb83f38a",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 66,
+   "sha1": "3a8579687099"
+  },
+  "s1": {
+   "start": 67,
+   "end": 68,
+   "sha1": "063a03cabf86"
+  },
+  "s2": {
+   "start": 69,
+   "end": 86,
+   "sha1": "f91cb36d015a"
+  },
+  "s3": {
+   "start": 87,
+   "end": 118,
+   "sha1": "3bd6f9c34c1e"
+  },
+  "s4": {
+   "start": 119,
+   "end": 156,
+   "sha1": "dbe6e300d726"
+  },
+  "s5": {
+   "start": 157,
+   "end": 188,
+   "sha1": "f19d85a32ca2"
+  },
+  "s6": {
+   "start": 189,
+   "end": 210,
+   "sha1": "f7f7ff3233a9"
+  },
+  "s7": {
+   "start": 211,
+   "end": 276,
+   "sha1": "5eb67f79efc4"
+  },
+  "s8": {
+   "start": 277,
+   "end": 302,
+   "sha1": "b7b46b70814f"
+  },
+  "s9": {
+   "start": 303,
+   "end": 313,
+   "sha1": "0afe6d121980"
+  }
+ }
+}

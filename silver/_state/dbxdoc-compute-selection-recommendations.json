@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-compute-selection-recommendations",
+ "bronze": "bronze/databricks-docs-de-associate/Compute selection recommendations.md",
+ "bronze_sha1": "678ffb7c629b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "1ea988fe1a16"
+  },
+  "s1": {
+   "start": 17,
+   "end": 26,
+   "sha1": "c1d7de7e1e51"
+  },
+  "s2": {
+   "start": 27,
+   "end": 43,
+   "sha1": "1e6529cef82f"
+  },
+  "s3": {
+   "start": 44,
+   "end": 52,
+   "sha1": "793f6430dc95"
+  },
+  "s4": {
+   "start": 53,
+   "end": 63,
+   "sha1": "28da4259ed65"
+  }
+ }
+}

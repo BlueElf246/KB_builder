@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-ingest-database-changes-with-change-data-capture",
+ "bronze": "bronze/databricks-docs-de-associate/Ingest database changes with change data capture.md",
+ "bronze_sha1": "7d0cc98ebc53",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "ad75889e1638"
+  },
+  "s1": {
+   "start": 15,
+   "end": 24,
+   "sha1": "057ed2c18b8c"
+  },
+  "s2": {
+   "start": 25,
+   "end": 38,
+   "sha1": "7b45be1f3c07"
+  },
+  "s3": {
+   "start": 39,
+   "end": 42,
+   "sha1": "d5fc3f5857a5"
+  },
+  "s4": {
+   "start": 43,
+   "end": 46,
+   "sha1": "aee0f6229cd1"
+  },
+  "s5": {
+   "start": 47,
+   "end": 50,
+   "sha1": "7e9d600bd723"
+  },
+  "s6": {
+   "start": 51,
+   "end": 62,
+   "sha1": "9f2c99f66f54"
+  },
+  "s7": {
+   "start": 63,
+   "end": 66,
+   "sha1": "262cb6c0e84e"
+  },
+  "s8": {
+   "start": 67,
+   "end": 70,
+   "sha1": "550463e913cc"
+  },
+  "s9": {
+   "start": 71,
+   "end": 74,
+   "sha1": "c018cd24c4f3"
+  },
+  "s10": {
+   "start": 75,
+   "end": 81,
+   "sha1": "2ee4b3e0a835"
+  },
+  "s11": {
+   "start": 82,
+   "end": 89,
+   "sha1": "7f01ee4f2587"
+  },
+  "s12": {
+   "start": 90,
+   "end": 105,
+   "sha1": "1878dc334ae7"
+  },
+  "s13": {
+   "start": 106,
+   "end": 111,
+   "sha1": "25bd6d2660ab"
+  }
+ }
+}

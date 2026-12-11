@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "parent-child-lexical-graph",
+ "bronze": "bronze/graphrag-retrieval-strategies/Parent-Child Lexical Graph.md",
+ "bronze_sha1": "0836b363b817",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 17,
+   "sha1": "ccdd97945d42"
+  },
+  "s2": {
+   "start": 18,
+   "end": 22,
+   "sha1": "09b4690d1422"
+  },
+  "s3": {
+   "start": 23,
+   "end": 24,
+   "sha1": "f989675ce119"
+  },
+  "s4": {
+   "start": 25,
+   "end": 30,
+   "sha1": "be405ace6373"
+  },
+  "s5": {
+   "start": 31,
+   "end": 38,
+   "sha1": "a4d41d6797f6"
+  },
+  "s6": {
+   "start": 39,
+   "end": 42,
+   "sha1": "10811ebb9723"
+  },
+  "s7": {
+   "start": 43,
+   "end": 45,
+   "sha1": "0cd2f3c40d84"
+  }
+ }
+}

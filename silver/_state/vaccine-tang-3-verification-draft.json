@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "vaccine-tang-3-verification-draft",
+ "bronze": "bronze/sdd-wms-audit-trail/vaccine-tang-3-verification-draft.md",
+ "bronze_sha1": "c39525f7cb5a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 8,
+   "sha1": "f4317e16764a"
+  },
+  "s2": {
+   "start": 9,
+   "end": 23,
+   "sha1": "bbbe75f83364"
+  },
+  "s3": {
+   "start": 24,
+   "end": 35,
+   "sha1": "75e02a1c21f3"
+  },
+  "s4": {
+   "start": 36,
+   "end": 43,
+   "sha1": "fcc9691d3813"
+  },
+  "s5": {
+   "start": 44,
+   "end": 74,
+   "sha1": "3cb976f73d8d"
+  },
+  "s6": {
+   "start": 75,
+   "end": 93,
+   "sha1": "74cc4d8de403"
+  },
+  "s7": {
+   "start": 94,
+   "end": 103,
+   "sha1": "16c3dd77340e"
+  },
+  "s8": {
+   "start": 104,
+   "end": 115,
+   "sha1": "ad0bfe6f2ae4"
+  },
+  "s9": {
+   "start": 116,
+   "end": 129,
+   "sha1": "42aef3b99f4f"
+  },
+  "s10": {
+   "start": 130,
+   "end": 139,
+   "sha1": "511de154ae5e"
+  },
+  "s11": {
+   "start": 140,
+   "end": 154,
+   "sha1": "e25514704427"
+  },
+  "s12": {
+   "start": 155,
+   "end": 166,
+   "sha1": "6006ae767f8a"
+  },
+  "s13": {
+   "start": 167,
+   "end": 173,
+   "sha1": "a917b44ffc18"
+  }
+ }
+}

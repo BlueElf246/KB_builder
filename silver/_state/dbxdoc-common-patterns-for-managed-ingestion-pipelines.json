@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-common-patterns-for-managed-ingestion-pipelines",
+ "bronze": "bronze/databricks-docs-de-associate/Common patterns for managed ingestion pipelines.md",
+ "bronze_sha1": "2c8cf9beb0c5",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 34,
+   "sha1": "7fb3b44ff2eb"
+  }
+ }
+}

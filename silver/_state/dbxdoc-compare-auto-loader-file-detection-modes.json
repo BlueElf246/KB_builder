@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-compare-auto-loader-file-detection-modes",
+ "bronze": "bronze/databricks-docs-de-associate/Compare Auto Loader file detection modes.md",
+ "bronze_sha1": "b2f8e0e4f860",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "3939ff12d13f"
+  },
+  "s1": {
+   "start": 18,
+   "end": 23,
+   "sha1": "03bcbc56f704"
+  },
+  "s2": {
+   "start": 24,
+   "end": 29,
+   "sha1": "d49e855f61f8"
+  },
+  "s3": {
+   "start": 30,
+   "end": 43,
+   "sha1": "86dd9ae95dd2"
+  }
+ }
+}

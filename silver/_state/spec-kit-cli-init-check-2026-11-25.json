@@ -1,0 +1,35 @@
+{
+ "layout": "preamble_in_s1",
+ "doc_id": "spec-kit-cli-init-check-2026-11-25",
+ "bronze": "bronze/Spec Kit CLI 1.4.5.dev0 - init check 2026-11-25.md",
+ "bronze_sha1": "9c53f232b6e6",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 9,
+   "end": 19,
+   "sha1": "e76753f11482"
+  },
+  "s2": {
+   "start": 20,
+   "end": 45,
+   "sha1": "50db944dd67f"
+  },
+  "s3": {
+   "start": 46,
+   "end": 67,
+   "sha1": "7131f9a27226"
+  },
+  "s4": {
+   "start": 68,
+   "end": 84,
+   "sha1": "22e48664b1dc"
+  },
+  "s5": {
+   "start": 85,
+   "end": 87,
+   "sha1": "6c92b3f6ffa3"
+  }
+ }
+}

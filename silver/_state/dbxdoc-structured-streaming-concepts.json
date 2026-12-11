@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-structured-streaming-concepts",
+ "bronze": "bronze/databricks-docs-de-associate/Structured Streaming concepts.md",
+ "bronze_sha1": "305da6163938",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "2d96eea9c955"
+  },
+  "s1": {
+   "start": 24,
+   "end": 36,
+   "sha1": "ae10748f659c"
+  },
+  "s2": {
+   "start": 37,
+   "end": 49,
+   "sha1": "e2f466bc417e"
+  },
+  "s3": {
+   "start": 50,
+   "end": 62,
+   "sha1": "fe75ee928338"
+  },
+  "s4": {
+   "start": 63,
+   "end": 72,
+   "sha1": "6bcebcecaced"
+  }
+ }
+}

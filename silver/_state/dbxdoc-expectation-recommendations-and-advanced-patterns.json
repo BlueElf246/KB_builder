@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-expectation-recommendations-and-advanced-patterns",
+ "bronze": "bronze/databricks-docs-de-associate/Expectation recommendations and advanced patterns.md",
+ "bronze_sha1": "d3b6c84a0399",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "6a3f07abf2d7"
+  },
+  "s1": {
+   "start": 17,
+   "end": 154,
+   "sha1": "0319f27929f8"
+  },
+  "s2": {
+   "start": 155,
+   "end": 164,
+   "sha1": "a0101575b31c"
+  },
+  "s3": {
+   "start": 165,
+   "end": 196,
+   "sha1": "2176a1860923"
+  },
+  "s4": {
+   "start": 197,
+   "end": 236,
+   "sha1": "9ffe760e2e36"
+  },
+  "s5": {
+   "start": 237,
+   "end": 271,
+   "sha1": "1c10a20d6201"
+  },
+  "s6": {
+   "start": 272,
+   "end": 311,
+   "sha1": "2f090f189e47"
+  },
+  "s7": {
+   "start": 312,
+   "end": 368,
+   "sha1": "90467db3adc2"
+  },
+  "s8": {
+   "start": 369,
+   "end": 436,
+   "sha1": "308cf9860beb"
+  }
+ }
+}

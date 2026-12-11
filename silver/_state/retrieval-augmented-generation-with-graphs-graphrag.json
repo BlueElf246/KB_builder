@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "retrieval-augmented-generation-with-graphs-graphrag",
+ "bronze": "bronze/graphrag-retrieval-strategies/Retrieval-Augmented Generation with Graphs (GraphRAG).md",
+ "bronze_sha1": "04febc5fa49e",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 15,
+   "sha1": "7038b72c94c2"
+  },
+  "s1": {
+   "start": 16,
+   "end": 18,
+   "sha1": "14ce00e97b4e"
+  }
+ }
+}

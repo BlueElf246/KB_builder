@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-run-jobs-on-a-schedule",
+ "bronze": "bronze/databricks-docs-de-associate/Run jobs on a schedule.md",
+ "bronze_sha1": "4d630eb57cad",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 22,
+   "sha1": "961651b30026"
+  },
+  "s1": {
+   "start": 23,
+   "end": 44,
+   "sha1": "f3fe977ebae9"
+  }
+ }
+}

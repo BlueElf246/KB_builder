@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-copy-into",
+ "bronze": "bronze/databricks-docs-de-associate/COPY INTO.md",
+ "bronze_sha1": "262996697387",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "b770ef3b5fd1"
+  },
+  "s1": {
+   "start": 17,
+   "end": 34,
+   "sha1": "d8885b94ba12"
+  },
+  "s2": {
+   "start": 35,
+   "end": 107,
+   "sha1": "1d946d67a7dd"
+  },
+  "s3": {
+   "start": 108,
+   "end": 114,
+   "sha1": "6ee4f0701f0b"
+  },
+  "s4": {
+   "start": 115,
+   "end": 118,
+   "sha1": "f1fc3c7ae1a7"
+  },
+  "s5": {
+   "start": 119,
+   "end": 122,
+   "sha1": "be592b420bef"
+  },
+  "s6": {
+   "start": 123,
+   "end": 132,
+   "sha1": "3e39d7027165"
+  }
+ }
+}

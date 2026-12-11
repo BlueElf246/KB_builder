@@ -1,0 +1,170 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-pyspark-basics",
+ "bronze": "bronze/databricks-docs-de-associate/PySpark basics.md",
+ "bronze_sha1": "27402db147cb",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "eef266f5aa0f"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "e1c4c73223b1"
+  },
+  "s2": {
+   "start": 19,
+   "end": 25,
+   "sha1": "f9f58f66c497"
+  },
+  "s3": {
+   "start": 26,
+   "end": 43,
+   "sha1": "81b1ba50bbe6"
+  },
+  "s4": {
+   "start": 44,
+   "end": 47,
+   "sha1": "0e8279eef373"
+  },
+  "s5": {
+   "start": 48,
+   "end": 73,
+   "sha1": "40e8362a0c96"
+  },
+  "s6": {
+   "start": 74,
+   "end": 84,
+   "sha1": "c33869f4aa80"
+  },
+  "s7": {
+   "start": 85,
+   "end": 105,
+   "sha1": "ec56973c10ba"
+  },
+  "s8": {
+   "start": 106,
+   "end": 126,
+   "sha1": "219e03d5f330"
+  },
+  "s9": {
+   "start": 127,
+   "end": 140,
+   "sha1": "5b6b7872543d"
+  },
+  "s10": {
+   "start": 141,
+   "end": 168,
+   "sha1": "c518ebc753cf"
+  },
+  "s11": {
+   "start": 169,
+   "end": 178,
+   "sha1": "69dcb0bd4a2b"
+  },
+  "s12": {
+   "start": 179,
+   "end": 191,
+   "sha1": "7253217f85fb"
+  },
+  "s13": {
+   "start": 192,
+   "end": 248,
+   "sha1": "8115cfa8eca7"
+  },
+  "s14": {
+   "start": 249,
+   "end": 256,
+   "sha1": "5421084402f8"
+  },
+  "s15": {
+   "start": 257,
+   "end": 276,
+   "sha1": "fe36e35742fc"
+  },
+  "s16": {
+   "start": 277,
+   "end": 287,
+   "sha1": "15e6c032d520"
+  },
+  "s17": {
+   "start": 288,
+   "end": 301,
+   "sha1": "8c2c78038665"
+  },
+  "s18": {
+   "start": 302,
+   "end": 312,
+   "sha1": "3a3e70ce5120"
+  },
+  "s19": {
+   "start": 313,
+   "end": 331,
+   "sha1": "6a0e8e05b3f2"
+  },
+  "s20": {
+   "start": 332,
+   "end": 339,
+   "sha1": "7dce7859fa6a"
+  },
+  "s21": {
+   "start": 340,
+   "end": 374,
+   "sha1": "84fe523be323"
+  },
+  "s22": {
+   "start": 375,
+   "end": 387,
+   "sha1": "7e63f6d80b87"
+  },
+  "s23": {
+   "start": 388,
+   "end": 417,
+   "sha1": "da16fc4cacbe"
+  },
+  "s24": {
+   "start": 418,
+   "end": 457,
+   "sha1": "5ee5765f3407"
+  },
+  "s25": {
+   "start": 458,
+   "end": 490,
+   "sha1": "eb4912b3549b"
+  },
+  "s26": {
+   "start": 491,
+   "end": 507,
+   "sha1": "6bdd9bcf6025"
+  },
+  "s27": {
+   "start": 508,
+   "end": 517,
+   "sha1": "31eab5455492"
+  },
+  "s28": {
+   "start": 518,
+   "end": 521,
+   "sha1": "434072462fa1"
+  },
+  "s29": {
+   "start": 522,
+   "end": 529,
+   "sha1": "1486d074d52e"
+  },
+  "s30": {
+   "start": 530,
+   "end": 550,
+   "sha1": "103cc9165314"
+  },
+  "s31": {
+   "start": 551,
+   "end": 560,
+   "sha1": "7c4ea14cb844"
+  }
+ }
+}

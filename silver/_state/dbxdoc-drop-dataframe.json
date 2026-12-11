@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-drop-dataframe",
+ "bronze": "bronze/databricks-docs-de-associate/drop (DataFrame).md",
+ "bronze_sha1": "6670d456bd28",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "1d4f21bde930"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "6ff9a38b8f4b"
+  },
+  "s2": {
+   "start": 21,
+   "end": 26,
+   "sha1": "aad7fe77454f"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "70141c51212a"
+  },
+  "s4": {
+   "start": 31,
+   "end": 34,
+   "sha1": "22ce06b87a97"
+  },
+  "s5": {
+   "start": 35,
+   "end": 66,
+   "sha1": "3efda4841ea5"
+  }
+ }
+}

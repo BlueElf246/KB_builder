@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-databricks-free-edition-limitations",
+ "bronze": "bronze/databricks-docs-de-associate/Databricks Free Edition limitations.md",
+ "bronze_sha1": "37b492c5e249",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "f31cf232a3c1"
+  },
+  "s1": {
+   "start": 20,
+   "end": 36,
+   "sha1": "304f774ab833"
+  },
+  "s2": {
+   "start": 37,
+   "end": 56,
+   "sha1": "0fda59387f01"
+  },
+  "s3": {
+   "start": 57,
+   "end": 68,
+   "sha1": "27187caae4c6"
+  },
+  "s4": {
+   "start": 69,
+   "end": 77,
+   "sha1": "7328fc06d129"
+  },
+  "s5": {
+   "start": 78,
+   "end": 83,
+   "sha1": "95cb145940f1"
+  }
+ }
+}

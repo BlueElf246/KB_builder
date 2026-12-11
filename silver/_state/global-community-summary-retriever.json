@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "global-community-summary-retriever",
+ "bronze": "bronze/graphrag-retrieval-strategies/Global Community Summary Retriever.md",
+ "bronze_sha1": "4fe04ce8b41f",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 18,
+   "sha1": "6f8a3021ef31"
+  },
+  "s2": {
+   "start": 19,
+   "end": 23,
+   "sha1": "b1fd50fc76ea"
+  },
+  "s3": {
+   "start": 24,
+   "end": 27,
+   "sha1": "3700ba292829"
+  },
+  "s4": {
+   "start": 28,
+   "end": 31,
+   "sha1": "dedd5ae44a66"
+  },
+  "s5": {
+   "start": 32,
+   "end": 35,
+   "sha1": "9adc9f9d4714"
+  },
+  "s6": {
+   "start": 36,
+   "end": 39,
+   "sha1": "c94088943cfb"
+  },
+  "s7": {
+   "start": 40,
+   "end": 49,
+   "sha1": "c392e8f15dc0"
+  },
+  "s8": {
+   "start": 50,
+   "end": 57,
+   "sha1": "8e46b2fd958e"
+  },
+  "s9": {
+   "start": 58,
+   "end": 64,
+   "sha1": "d4f42d0008b4"
+  },
+  "s10": {
+   "start": 65,
+   "end": 68,
+   "sha1": "4773d1046de1"
+  }
+ }
+}

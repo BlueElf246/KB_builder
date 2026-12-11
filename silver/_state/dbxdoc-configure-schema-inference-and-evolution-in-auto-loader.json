@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-schema-inference-and-evolution-in-auto-loader",
+ "bronze": "bronze/databricks-docs-de-associate/Configure schema inference and evolution in Auto Loader.md",
+ "bronze_sha1": "07d898003530",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 29,
+   "sha1": "8ea7c03d8fcb"
+  },
+  "s1": {
+   "start": 30,
+   "end": 65,
+   "sha1": "175c6075ddd5"
+  },
+  "s2": {
+   "start": 66,
+   "end": 90,
+   "sha1": "80cf5d95a819"
+  },
+  "s3": {
+   "start": 91,
+   "end": 111,
+   "sha1": "81363f2a9522"
+  },
+  "s4": {
+   "start": 112,
+   "end": 119,
+   "sha1": "d9570ca95560"
+  },
+  "s5": {
+   "start": 120,
+   "end": 135,
+   "sha1": "7f8f2e4222f5"
+  },
+  "s6": {
+   "start": 136,
+   "end": 141,
+   "sha1": "f74f01258316"
+  },
+  "s7": {
+   "start": 142,
+   "end": 246,
+   "sha1": "639f473de606"
+  },
+  "s8": {
+   "start": 247,
+   "end": 251,
+   "sha1": "7bda1c9ebb9e"
+  }
+ }
+}

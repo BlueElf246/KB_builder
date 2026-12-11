@@ -1,0 +1,185 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-convert-external-or-foreign-delta-lake-tables-to-unity-catalog-managed-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Convert external or foreign Delta Lake tables to Unity Catalog managed tables.md",
+ "bronze_sha1": "520e968a9efc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "b2220ea2c7e0"
+  },
+  "s1": {
+   "start": 28,
+   "end": 43,
+   "sha1": "1fa9d1a3f10e"
+  },
+  "s2": {
+   "start": 44,
+   "end": 47,
+   "sha1": "1849a78706af"
+  },
+  "s3": {
+   "start": 48,
+   "end": 64,
+   "sha1": "a48cd6d61c98"
+  },
+  "s4": {
+   "start": 65,
+   "end": 77,
+   "sha1": "caf4d5dbcdcf"
+  },
+  "s5": {
+   "start": 78,
+   "end": 81,
+   "sha1": "aac797a16430"
+  },
+  "s6": {
+   "start": 82,
+   "end": 99,
+   "sha1": "c72568aeeefc"
+  },
+  "s7": {
+   "start": 100,
+   "end": 106,
+   "sha1": "45026cf6bf35"
+  },
+  "s8": {
+   "start": 107,
+   "end": 110,
+   "sha1": "b7a1ebd5b479"
+  },
+  "s9": {
+   "start": 111,
+   "end": 136,
+   "sha1": "0a1a10021651"
+  },
+  "s10": {
+   "start": 137,
+   "end": 168,
+   "sha1": "c361608ddf51"
+  },
+  "s11": {
+   "start": 169,
+   "end": 204,
+   "sha1": "d3dc5ece6b8b"
+  },
+  "s12": {
+   "start": 205,
+   "end": 210,
+   "sha1": "f2770215e44a"
+  },
+  "s13": {
+   "start": 211,
+   "end": 228,
+   "sha1": "d68efc0533e0"
+  },
+  "s14": {
+   "start": 229,
+   "end": 242,
+   "sha1": "a3c249fc0cf3"
+  },
+  "s15": {
+   "start": 243,
+   "end": 252,
+   "sha1": "6d5626812503"
+  },
+  "s16": {
+   "start": 253,
+   "end": 268,
+   "sha1": "04ce350915ad"
+  },
+  "s17": {
+   "start": 269,
+   "end": 286,
+   "sha1": "b201fab316f4"
+  },
+  "s18": {
+   "start": 287,
+   "end": 290,
+   "sha1": "627b8a7a305d"
+  },
+  "s19": {
+   "start": 291,
+   "end": 294,
+   "sha1": "3266d80d8be5"
+  },
+  "s20": {
+   "start": 295,
+   "end": 298,
+   "sha1": "80238ef1288f"
+  },
+  "s21": {
+   "start": 299,
+   "end": 302,
+   "sha1": "88e2ff3ee8d0"
+  },
+  "s22": {
+   "start": 303,
+   "end": 314,
+   "sha1": "8f77dca569aa"
+  },
+  "s23": {
+   "start": 315,
+   "end": 319,
+   "sha1": "0863a32f8ed0"
+  },
+  "s24": {
+   "start": 320,
+   "end": 336,
+   "sha1": "c696b42b8e64"
+  },
+  "s25": {
+   "start": 337,
+   "end": 359,
+   "sha1": "d8dd8b735682"
+  },
+  "s26": {
+   "start": 360,
+   "end": 363,
+   "sha1": "20f9db0637a0"
+  },
+  "s27": {
+   "start": 364,
+   "end": 367,
+   "sha1": "40180d966558"
+  },
+  "s28": {
+   "start": 368,
+   "end": 382,
+   "sha1": "3699de1d8bff"
+  },
+  "s29": {
+   "start": 383,
+   "end": 397,
+   "sha1": "979905827364"
+  },
+  "s30": {
+   "start": 398,
+   "end": 401,
+   "sha1": "7fe133d31767"
+  },
+  "s31": {
+   "start": 402,
+   "end": 415,
+   "sha1": "baac7528c97c"
+  },
+  "s32": {
+   "start": 416,
+   "end": 423,
+   "sha1": "ed20253489b7"
+  },
+  "s33": {
+   "start": 424,
+   "end": 427,
+   "sha1": "08b0a105cb2a"
+  },
+  "s34": {
+   "start": 428,
+   "end": 457,
+   "sha1": "887fe39eaf93"
+  }
+ }
+}

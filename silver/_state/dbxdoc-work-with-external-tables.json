@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-work-with-external-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Work with external tables.md",
+ "bronze_sha1": "f3dd7da96d9a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "e4ecd4097f19"
+  },
+  "s1": {
+   "start": 19,
+   "end": 30,
+   "sha1": "7e933836fdc1"
+  },
+  "s2": {
+   "start": 31,
+   "end": 42,
+   "sha1": "ccd851f139e7"
+  },
+  "s3": {
+   "start": 43,
+   "end": 46,
+   "sha1": "e4d7453bb6c3"
+  },
+  "s4": {
+   "start": 47,
+   "end": 62,
+   "sha1": "f5b69b0347d1"
+  },
+  "s5": {
+   "start": 63,
+   "end": 127,
+   "sha1": "f1a1131884cb"
+  },
+  "s6": {
+   "start": 128,
+   "end": 151,
+   "sha1": "fc4e68830b6d"
+  },
+  "s7": {
+   "start": 152,
+   "end": 156,
+   "sha1": "cd10b53ecced"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "sdd-wms-audit-tasks",
+ "bronze": "bronze/sdd-wms-audit-trail/sdd-wms-audit-tasks.md",
+ "bronze_sha1": "cfe68fe74b20",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 6,
+   "end": 25,
+   "sha1": "ab7f719b3290"
+  },
+  "s2": {
+   "start": 26,
+   "end": 30,
+   "sha1": "339b5d24b714"
+  },
+  "s3": {
+   "start": 31,
+   "end": 40,
+   "sha1": "ab424e49bf2f"
+  },
+  "s4": {
+   "start": 41,
+   "end": 46,
+   "sha1": "2d68946c8913"
+  },
+  "s5": {
+   "start": 47,
+   "end": 56,
+   "sha1": "8e6ae28ea05b"
+  },
+  "s6": {
+   "start": 57,
+   "end": 112,
+   "sha1": "aa03c9a52676"
+  },
+  "s7": {
+   "start": 113,
+   "end": 126,
+   "sha1": "5f0b6e15f7d1"
+  },
+  "s8": {
+   "start": 127,
+   "end": 140,
+   "sha1": "7f9b20bf15bd"
+  },
+  "s9": {
+   "start": 141,
+   "end": 159,
+   "sha1": "12021fe84fca"
+  },
+  "s10": {
+   "start": 160,
+   "end": 181,
+   "sha1": "257d5d951c25"
+  },
+  "s11": {
+   "start": 182,
+   "end": 199,
+   "sha1": "82d0e0239bf8"
+  },
+  "s12": {
+   "start": 200,
+   "end": 208,
+   "sha1": "1a4a6e1243ab"
+  },
+  "s13": {
+   "start": 209,
+   "end": 216,
+   "sha1": "16e1a79a1cfc"
+  },
+  "s14": {
+   "start": 217,
+   "end": 221,
+   "sha1": "fb3447ec9ddc"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-drop-or-replace-a-table",
+ "bronze": "bronze/databricks-docs-de-associate/Drop or replace a table.md",
+ "bronze_sha1": "36879df8a563",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "5e21296e8197"
+  },
+  "s1": {
+   "start": 15,
+   "end": 38,
+   "sha1": "a707890fc8a6"
+  },
+  "s2": {
+   "start": 39,
+   "end": 57,
+   "sha1": "1c8d887f0117"
+  },
+  "s3": {
+   "start": 58,
+   "end": 80,
+   "sha1": "e28680196b95"
+  }
+ }
+}

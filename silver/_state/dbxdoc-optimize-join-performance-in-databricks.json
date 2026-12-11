@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-optimize-join-performance-in-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Optimize join performance in Databricks.md",
+ "bronze_sha1": "a92d31938c77",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 26,
+   "sha1": "cf5557e838a0"
+  }
+ }
+}

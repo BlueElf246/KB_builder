@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "lexical-graph-with-sibling-structure",
+ "bronze": "bronze/graphrag-retrieval-strategies/Lexical Graph with Sibling Structure.md",
+ "bronze_sha1": "08800699732e",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 16,
+   "sha1": "d936666d560e"
+  },
+  "s2": {
+   "start": 17,
+   "end": 21,
+   "sha1": "2f99f5965a57"
+  },
+  "s3": {
+   "start": 22,
+   "end": 23,
+   "sha1": "f989675ce119"
+  },
+  "s4": {
+   "start": 24,
+   "end": 29,
+   "sha1": "be405ace6373"
+  },
+  "s5": {
+   "start": 30,
+   "end": 40,
+   "sha1": "d1a17ea85d3a"
+  },
+  "s6": {
+   "start": 41,
+   "end": 43,
+   "sha1": "cf7c003640f8"
+  }
+ }
+}

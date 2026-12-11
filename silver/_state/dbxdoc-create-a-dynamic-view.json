@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-a-dynamic-view",
+ "bronze": "bronze/databricks-docs-de-associate/Create a dynamic view.md",
+ "bronze_sha1": "554f9cda522f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "582e772ae7ef"
+  },
+  "s1": {
+   "start": 28,
+   "end": 39,
+   "sha1": "c8670ecdc6f2"
+  },
+  "s2": {
+   "start": 40,
+   "end": 59,
+   "sha1": "d9ca9c8d75f2"
+  },
+  "s3": {
+   "start": 60,
+   "end": 78,
+   "sha1": "3b771166d74b"
+  },
+  "s4": {
+   "start": 79,
+   "end": 97,
+   "sha1": "1ad5fe45ef46"
+  }
+ }
+}

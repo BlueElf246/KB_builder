@@ -1,0 +1,120 @@
+{
+ "layout": "standard",
+ "doc_id": "deepwiki-treesearch-overview",
+ "bronze": "bronze/DeepWiki TreeSearch — Overview.md",
+ "bronze_sha1": "f6916c92f95b",
+ "parser_version": 1,
+ "written": "2026-12-10",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 67,
+   "sha1": "034667819b81"
+  },
+  "s1": {
+   "start": 68,
+   "end": 74,
+   "sha1": "d519cf62926d"
+  },
+  "s2": {
+   "start": 75,
+   "end": 82,
+   "sha1": "157426b2f54c"
+  },
+  "s3": {
+   "start": 83,
+   "end": 99,
+   "sha1": "21b65668445f"
+  },
+  "s4": {
+   "start": 100,
+   "end": 110,
+   "sha1": "f4375530994e"
+  },
+  "s5": {
+   "start": 111,
+   "end": 124,
+   "sha1": "9e56198de365"
+  },
+  "s6": {
+   "start": 125,
+   "end": 126,
+   "sha1": "f739de3efe42"
+  },
+  "s7": {
+   "start": 127,
+   "end": 136,
+   "sha1": "f84d732d5c64"
+  },
+  "s8": {
+   "start": 137,
+   "end": 153,
+   "sha1": "92a6ffa39591"
+  },
+  "s9": {
+   "start": 154,
+   "end": 173,
+   "sha1": "e15f81aef592"
+  },
+  "s10": {
+   "start": 174,
+   "end": 196,
+   "sha1": "67cac6583878"
+  },
+  "s11": {
+   "start": 197,
+   "end": 198,
+   "sha1": "006fbfd059e4"
+  },
+  "s12": {
+   "start": 199,
+   "end": 210,
+   "sha1": "dca21664e8d8"
+  },
+  "s13": {
+   "start": 211,
+   "end": 220,
+   "sha1": "696e746dd1f3"
+  },
+  "s14": {
+   "start": 221,
+   "end": 233,
+   "sha1": "98d5358b196f"
+  },
+  "s15": {
+   "start": 234,
+   "end": 239,
+   "sha1": "7f6a986988eb"
+  },
+  "s16": {
+   "start": 240,
+   "end": 258,
+   "sha1": "b7a7f21821e5"
+  },
+  "s17": {
+   "start": 259,
+   "end": 275,
+   "sha1": "51fca63c659f"
+  },
+  "s18": {
+   "start": 276,
+   "end": 293,
+   "sha1": "2d3b2642939d"
+  },
+  "s19": {
+   "start": 294,
+   "end": 305,
+   "sha1": "727e7edb11fc"
+  },
+  "s20": {
+   "start": 306,
+   "end": 331,
+   "sha1": "c35ccd48cce2"
+  },
+  "s21": {
+   "start": 332,
+   "end": 355,
+   "sha1": "c993b62b7a32"
+  }
+ }
+}

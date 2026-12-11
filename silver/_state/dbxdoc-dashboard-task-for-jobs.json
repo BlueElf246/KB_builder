@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-dashboard-task-for-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Dashboard task for jobs.md",
+ "bronze_sha1": "641cfa7a9f0e",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "fc3df80a539a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 19,
+   "sha1": "48bb779c55ec"
+  },
+  "s2": {
+   "start": 20,
+   "end": 51,
+   "sha1": "990b8cfe9cbd"
+  },
+  "s3": {
+   "start": 52,
+   "end": 63,
+   "sha1": "e716271d9f0e"
+  },
+  "s4": {
+   "start": 64,
+   "end": 68,
+   "sha1": "a361c7372a9c"
+  }
+ }
+}

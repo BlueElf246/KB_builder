@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-or-modify-a-table-using-file-upload",
+ "bronze": "bronze/databricks-docs-de-associate/Create or modify a table using file upload.md",
+ "bronze_sha1": "6916a8b856b3",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 31,
+   "sha1": "4870509d6328"
+  },
+  "s1": {
+   "start": 32,
+   "end": 40,
+   "sha1": "81e913c3ebec"
+  },
+  "s2": {
+   "start": 41,
+   "end": 61,
+   "sha1": "5c08fdaefefc"
+  },
+  "s3": {
+   "start": 62,
+   "end": 90,
+   "sha1": "f105d156d6cb"
+  },
+  "s4": {
+   "start": 91,
+   "end": 107,
+   "sha1": "296017c0f473"
+  },
+  "s5": {
+   "start": 108,
+   "end": 123,
+   "sha1": "87a992553318"
+  },
+  "s6": {
+   "start": 124,
+   "end": 126,
+   "sha1": "f25eae6e06d7"
+  }
+ }
+}

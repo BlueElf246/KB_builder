@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-ingest-data-from-databases-and-saas-applications",
+ "bronze": "bronze/databricks-docs-de-associate/Ingest data from databases and SaaS applications.md",
+ "bronze_sha1": "d2e7def0714a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "f16cf443818a"
+  },
+  "s1": {
+   "start": 17,
+   "end": 20,
+   "sha1": "bf52d0765b52"
+  },
+  "s2": {
+   "start": 21,
+   "end": 24,
+   "sha1": "6dbb26331fcc"
+  },
+  "s3": {
+   "start": 25,
+   "end": 37,
+   "sha1": "1f0b6fc32032"
+  },
+  "s4": {
+   "start": 38,
+   "end": 54,
+   "sha1": "56c835a51a83"
+  },
+  "s5": {
+   "start": 55,
+   "end": 64,
+   "sha1": "5837806e160a"
+  },
+  "s6": {
+   "start": 65,
+   "end": 68,
+   "sha1": "7feb76f83e41"
+  },
+  "s7": {
+   "start": 69,
+   "end": 74,
+   "sha1": "9aeccfe4f3ea"
+  }
+ }
+}

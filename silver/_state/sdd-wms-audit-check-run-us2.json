@@ -1,0 +1,25 @@
+{
+ "layout": "standard",
+ "doc_id": "sdd-wms-audit-check-run-us2",
+ "bronze": "bronze/sdd-wms-audit-trail/sdd-wms-audit-check-run-us2.md",
+ "bronze_sha1": "8368a0b0843b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 2,
+   "sha1": "0fa3d735b415"
+  },
+  "s2": {
+   "start": 3,
+   "end": 9,
+   "sha1": "a8d2343ca824"
+  },
+  "s3": {
+   "start": 10,
+   "end": 34,
+   "sha1": "a0b761f4e621"
+  }
+ }
+}

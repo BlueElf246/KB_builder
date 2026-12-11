@@ -1,0 +1,476 @@
+This file tells you how to maintain this knowledge base across every session.
+
+# Knowledge Base Rules — medallion layout
+
+This is an LLM-maintained knowledge base and you are the librarian. Data moves through four layers,
+each one built only from the layer before it:
+
+```
+bronze/   raw .md exactly as clipped            (user drops files here; never edited)
+   │  classify + split into sections + describe each section
+silver/   one index file per document           (topic, doc type, section index with descriptions)
+   │  write topic articles that cover every section in full
+gold/     the wiki: topics -> articles           (what people read; sections linked inside articles)
+   │  answer questions by combining several articles, possibly across topics
+serving/  saved answer pages                     (one page per question, citing gold headings)
+```
+
+The user rarely edits silver/, gold/ or serving/ by hand. Old layout is kept read-only in `raw_bk/`,
+`wiki_bk/`, `output_bk/` until migration is done; do not write to them.
+
+## Ids used in every layer
+
+- **doc_id**: the ticket / key when the document has one (`GORIC-3378`), otherwise a kebab-case slug of the
+  bronze file name (`practical-graphrag-neo4j`). Stable once given.
+- **section id**: `s<N>`, N = order of the heading in the file (s1 = first heading); `s0` = text before the
+  first heading (only when it has text); a document without headings is one section `s0`. The only parser is
+  `tools/kblib/parse.py` (constitution C5) — never split sections by hand or with another script.
+  Full reference to a section: `<doc_id>#s<N>`.
+
+## bronze/ — raw
+
+- Raw markdown as clipped / exported, with its front matter. Attachments go to `bronze/attachments/`.
+  Collections may keep a sub-folder (e.g. `bronze/databricks-research/`).
+- Never edit, rename or delete a bronze file. A new version of a document is a new file (or the user
+  overwrites it; silver detects the change by hash).
+- **One exception — archiving superseded versions.** When several bronze files are versions of the same
+  document (same `source` URL in front matter, or same doc_id), only the latest is the live bronze file:
+  - **Latest** = newest `created` in front matter; on a tie, newest file modification time.
+  - silver `bronze:` / `bronze_sha1:` point to the latest; older versions are listed in silver
+    `## Phiên bản bronze cũ` (format under silver/).
+  - Once the latest is compiled into silver and gold, older versions are **moved** (never edited, never
+    deleted) to `bronze/_superseded/<doc_id>/`, keeping their file name. If a file with that name already
+    exists there, add ` (2)`, ` (3)`… before `.md`. The silver list records the new path.
+  - Only `.md` clip files move; `bronze/attachments/` never moves.
+  - Files in `bronze/_superseded/` are never compiled again and never moved back automatically.
+
+## silver/ — classified and indexed
+
+One file per bronze document: `silver/<topic>/<doc_id>.md`. It is an index, not a rewrite.
+
+```markdown
+---
+doc_id: GORIC-3378
+title: "[Design] GORIC-3378 — DRD - Data Lead Time giao hàng NCC phục vụ Booking tự động"
+bronze: "bronze/Design GORIC-3378 — DRD - ... .md"
+bronze_sha1: <first 12 chars of sha1 of the bronze file with every CR removed>
+source_url: https://confluence.frt.vn/...
+doc_type: drd            # drd | brd | design | article | transcript | paper | repo | book | news | note
+topic: drd-fpt-retail    # primary topic (a gold/ folder)
+topics_secondary: [knowledge-graphs]
+language: vi
+indexed: 2026-11-19
+---
+
+# <title>
+
+<1-3 sentence summary of the whole document>
+
+## Sections
+
+| id | section | lines | content | description | gold |
+| --- | --- | --- | --- | --- | --- |
+| s4 | 2.1 Overview | L51-63 | table | Bảng 9 bảng: 7 EXIST (...) và 2 NOT EXIST cần tạo (...) | [[supplier-leadtime-booking#Bảng nguồn]] |
+| s8 | 3.1 lc_dw.fact_supplier_delivery_leadtime | L123-138 | table, prose | Chuỗi 10 CTE build ... | [[supplier-leadtime-booking#Build bảng fact]] |
+```
+
+Rules:
+- **Hash**: `bronze_sha1` ignores line endings, so a CRLF -> LF rewrite is not a change. Compute it with
+  `tr -d '\r' <"<file>" | sha1sum | cut -c1-12`, never on the raw bytes.
+- **Classify**: pick one primary `topic` from `silver/_topics.md` (the topic registry: slug + one-line scope).
+  If `_topics.md` does not exist yet, create it (you may reuse topic slugs from `wiki_bk/_master-index.md`).
+  Create a new topic only when none fits; add it to `_topics.md` and create `gold/<topic>/` at the same time.
+  Use `topics_secondary` when a document clearly spans more than one topic.
+- **Section index**: every heading becomes a row, in document order, with the parent path in `section`
+  when helpful. `content` lists the block kinds in the section: `prose`, `table`, `code:<sql|ddl|mermaid|...>`.
+- **description**: 1-2 sentences in the document's language, based ONLY on that section's own content
+  (for a heading with no content of its own, on its sub-sections). Name the concrete things it holds:
+  tables, columns, CTEs, rules, numbers, people, decisions. Do not repeat the heading; do not add facts.
+- **Superseded versions** (one block per silver file, after `## Sections`), compact, oldest first:
+
+  ````markdown
+  ## Phiên bản bronze cũ
+
+  Bản hiện hành: `<latest bronze file name>` (v<N>, clip <date>).
+
+  ```yaml
+  superseded:
+    - bronze: "bronze/_superseded/<doc_id>/<file>.md"
+      bronze_sha1: <12 hex>
+      note: "v6, clip 2026-11-19"
+  ```
+  ````
+
+  Every superseded file keeps its `bronze_sha1` here so it is never reported as pending.
+- `gold` is filled in by the gold step: the article + heading that covers the section, or `skip: <reason>`
+  for boilerplate (navigation, empty headings, ads, "subscribe" blocks).
+- The section table (id, section path, lines, content) is produced by `python -I tools/kb_compile.py silver`;
+  only `description` (and `doc_type`, `language`, the summary) is written by you. Line ranges must cover every
+  non-blank bronze line (constitution C6, checked by `kb_audit`).
+
+## gold/ — the wiki
+
+Layout: `gold/_master-index.md` lists every topic with a one-line description; `gold/<topic>/_index.md`
+lists the topic's articles; articles are `gold/<topic>/<article-slug>.md`.
+
+How articles are cut (decision for this vault):
+- An article covers one **subject** inside a topic, not necessarily one document. A DRD is usually one
+  article; a long book/talk is split into several articles by subject; small sections from different
+  documents about the same subject are merged into one article.
+- **Full coverage**: every non-skipped silver section must be covered by exactly one article (its primary
+  home). Covering means the content is all there — every rule, number, condition, column, example, table and
+  code that matters — rewritten clearly, not reduced to takeaways. Keep tables as tables and SQL/code as code.
+  Other articles may refer to the section but not duplicate it.
+
+Article format:
+
+```markdown
+---
+topic: drd-fpt-retail
+sources: [GORIC-3378#s1-s16]              # every silver section this article is the home of
+updated: 2026-11-19
+---
+
+# <Article title>
+
+<2-3 sentence summary>
+
+## <subject heading>   ^[GORIC-3378#s8]   (cite the source section(s) after each heading)
+...full content...
+
+## Liên kết
+- [[#Build bảng fact]] **TRANSFORMS** → [[#Bảng nguồn]] — build fact từ các bảng nguồn
+- [[#Build bảng serving]] **APPLIES_RULE** → [[#Rule P75]] — ...
+
+## Key Takeaways
+- ...
+
+## Liên quan
+- [[vaccine-wms-audit-trail]] — cùng dùng `lc_dw.dim_warehouse`, cùng pattern upsert theo checksum
+- [[databricks-job-migration/_index|databricks-job-migration]] — job của pipeline này nằm trong kế hoạch migration
+
+## Nguồn
+- [[GORIC-3378]] (silver) — <source_url>
+```
+
+Links work at three levels — each level only links things of its own kind:
+
+| level | where | form | typed? |
+| --- | --- | --- | --- |
+| section ↔ section | `## Liên kết` in the article | `[[#from heading]] **RELATION** → [[#to heading]] — reason` | yes |
+| article ↔ article | `## Liên quan` in the article | `[[other-article]] — reason` (other topics: `[[topic/article]]`) | no |
+| topic ↔ topic | `## Liên quan` in `gold/<topic>/_index.md` | `[[other-topic/_index\|other-topic]] — reason` | no |
+
+- **Section links stay inside one article**: both ends are headings of the same article, written as
+  `[[#heading]]`. Never point a `## Liên kết` line at another article; a dependency on another article's
+  content goes to `## Liên quan` at article level instead.
+- Relation vocabulary for section links (same as the lexical graph):
+  `TRANSFORMS, DEFINES_SCHEMA_OF, APPLIES_RULE, DETAILS, VERIFIES, CONSUMES, SCHEDULES, RECORDS_CHANGE_OF`
+  for data/pipeline documents, plus `EXPLAINS, EXAMPLE_OF, CONTRASTS_WITH, PREREQUISITE_OF, USES` for
+  general knowledge. Do not invent other relation names; add one here first if really needed.
+- Article links (`## Liên quan`) may go to any gold article, same topic or not; a one-line reason says what
+  the two articles share. Topic links go only between topic indexes.
+- Only link articles/topics that exist in gold. Leave out `## Liên quan` when there is nothing to link.
+- Inline `[[...]]` mentions inside the article text are fine for reading; they are not exported.
+- Only link what the sources state. No link is better than a guessed link.
+
+## serving/ — answers that connect several wikis
+
+A serving page answers one question by combining gold articles, usually from more than one article or
+topic. It replaces the old `output/` folder. Layout: `serving/_index.md` lists every saved question with
+a one-line answer; pages are `serving/<question-slug>.md`.
+
+```markdown
+---
+question: "Đổi bảng vac_stg.vac_wms_audit_log thì ảnh hưởng tới đâu?"
+asked: 2026-11-19
+topics: [drd-fpt-retail]
+based_on:                                   # every gold heading the answer uses, with its `updated` date
+  - drd-fpt-retail/vaccine-wms-audit-trail#Bảng fact  (2026-11-19)
+  - drd-fpt-retail/vaccine-wms-audit-trail#Đối soát   (2026-11-19)
+---
+
+# <question>
+
+<the answer: direct first sentence, then the reasoning; tables/code when they help>
+
+## Giải thích theo ngôn ngữ nghiệp vụ (cho người non-IT)
+
+<bài toán nghiệp vụ trong 1-2 câu>
+
+### Từ điển thuật ngữ
+| Thuật ngữ | Nghĩa nghiệp vụ |
+| --- | --- |
+| ... | ... |
+
+### Từng bước bằng lời thường
+<mỗi bước / ý chính của câu trả lời kể lại bằng lời thường>
+
+## Dựa trên
+- [[vaccine-wms-audit-trail#Bảng fact]] — fact đọc stg (CONSUMES Bảng stg) nên đổi cột stg phải sửa parse
+- [[vaccine-wms-audit-trail#Đối soát]] — check số dòng stg vs fact phải chạy lại
+
+## Câu hỏi liên quan
+- [[<other-serving-page>]] — ...
+```
+
+Rules:
+- **Business-term explanation is required on every serving page.** After the technical answer, add a
+  `## Giải thích theo ngôn ngữ nghiệp vụ (cho người non-IT)` section that a non-IT reader can follow:
+  - Open with the business problem the answer is about (what decision / process it serves), in 1-2 sentences.
+  - `### Từ điển thuật ngữ`: a table defining every business term, abbreviation and metric the answer uses
+    (e.g. NCC, SKU, PO, leadtime, P75) in plain words; give a concrete example (a number, a date) when the
+    gold article has one.
+  - `### Từng bước bằng lời thường`: retell each step / point of the answer without table names, column names,
+    SQL or code (mention a technical name only in passing, in backticks, when the reader needs it to find it).
+    Say *why* each rule exists when gold states it.
+  - Same grounding rule as the rest of the page: explain only what gold says. Do not invent the meaning of a
+    code or status that gold does not define; say "trạng thái được tính" / "chưa xác định" instead.
+- Answer only from gold (follow `^[doc_id#sN]` to silver/bronze when exact wording is needed). If gold does
+  not cover the question, say what is missing instead of filling it from memory; suggest the bronze
+  material that would cover it.
+- Every claim in the answer comes from a heading listed in `## Dựa trên`. Use section links
+  (`## Liên kết`), article links and topic links (`## Liên quan`) to find the articles to combine.
+- Save a page only when the user agrees (the answer is given in chat first). Before writing a new page,
+  check `serving/_index.md`: update an existing page for the same question instead of adding a duplicate.
+- A page is **stale** when an article in `based_on` has a newer `updated` date than the page; refresh it
+  on "refresh serving" or when it is next used.
+
+## Commands
+
+Luật chung của compile và cách máy kiểm từng luật: `.specify/memory/constitution.md` (C1–C18). Spec và thiết kế
+công cụ: `specs/001-kb-compile/`. Phần **tất định** do công cụ làm (chạy từ gốc vault, mặc định chỉ in kế hoạch,
+`--apply` mới ghi); phần **phán đoán** do bạn (LLM) làm:
+
+| Bước | Công cụ (tất định) | Bạn làm (phán đoán) |
+| --- | --- | --- |
+| Tìm việc | `python -I tools/kb_compile.py pending` — NEW / CHANGED / EMPTY / VERSIONS | — |
+| Silver mới | `kb_compile.py silver <bronze> --topic <slug> --apply` — front matter, bảng section, khoảng dòng, loại khối, `silver/_state/` | chọn `topic` (trước khi chạy), điền `doc_type`, `language`, tóm tắt, mô tả mỗi section (thay `TODO`) |
+| Silver đổi | `kb_compile.py silver --apply` — giữ mô tả + ô gold của section không đổi, gắn `⚠ changed` cho section đổi | viết lại mô tả có `⚠ changed` |
+| Bản cũ | `kb_compile.py supersede --apply` — chuyển bản cũ vào `bronze/_superseded/`, ghi khối `superseded:` | — |
+| Bài gold cần sửa | `kb_compile.py changed` — section đổi → bài nhà | cắt / viết / sửa bài gold, `## Liên kết`, `## Liên quan` |
+| Sổ sách | `kb_compile.py bookkeep --apply` — ô `gold` trống (đúng một bài nhận), dòng `_index.md` / `_master-index.md` | sửa câu mô tả dòng index nếu cần; quyết section bị hai bài nhận |
+| Kiểm | `kb_audit.py --baseline tools/kb_baseline.json` (tầng 2) · `verify_gold.py` (tầng 3) | đọc báo cáo, sửa phần thiếu / có thể bịa |
+
+### Chạy công cụ qua MCP `kb-tools` (ưu tiên)
+
+Khi phiên có MCP server `kb-tools` (`tools/kb_mcp.py`), gọi các bước tất định qua tool của nó thay vì shell: tool
+chạy đúng script ở gốc vault và trả `exit_code` / `stdout` / `stderr` đầy đủ, không phụ thuộc terminal. Chỉ dùng
+lệnh shell ở bảng trên khi phiên không có `kb-tools`.
+
+| Tool | Thay cho | Ghi file |
+| --- | --- | --- |
+| `kb_pending` | `kb_compile.py pending` | không |
+| `kb_silver(files, topic, apply)` | `kb_compile.py silver <bronze> --topic <slug> [--apply]` | khi `apply=true` |
+| `kb_supersede(apply)` | `kb_compile.py supersede [--apply]` | khi `apply=true` |
+| `kb_state_init(apply)` | `kb_compile.py state --init [--apply]` | khi `apply=true` |
+| `kb_changed` | `kb_compile.py changed` | không |
+| `kb_bookkeep(apply)` | `kb_compile.py bookkeep [--apply]` | khi `apply=true` |
+| `kb_audit(as_json, changed)` | `kb_audit.py --baseline tools/kb_baseline.json [--json] [--changed ...]` | không |
+| `kb_verify(article, topic, as_json)` | `verify_gold.py [--article topic/slug] [--topic t] [--json]` | báo cáo `reports/verify-gold-<ngày>.md` |
+| `kb_clip(urls, out, tags, dry_run, new_version, strict, no_images)` | `node tools/clipper/clip.mjs ...` | khi `dry_run=false` |
+| `kb_clip_check(target)` | `npm run check -- <thư mục>` (tầng 2 clipper) | không |
+| `kb_graph_build(apply)` | `kb_graph.py build [--apply]` | khi `apply=true` (chỉ `tools/_cache/kbgraph/kbgraph.db`) |
+| `kb_retrieve(question, kind, seeds, depth, limit, include_hubs, max_chars)` | `kb_graph.py query --json` | không |
+| `kb_graph_eval(page, as_json)` | `kb_graph.py eval [--page] [--json]` | báo cáo `reports/kbgraph-eval-<ngày>.md` trừ khi `as_json=true` |
+
+- Tool có `apply` / `dry_run` mặc định chỉ in kế hoạch: chạy bản xem trước, đọc kết quả, rồi mới gọi lại với
+  `apply=true` / `dry_run=false`.
+- `files` / `out` / `target` là đường dẫn tương đối từ gốc vault và phải nằm trong `bronze/` (không vào
+  `bronze/_superseded/` hay `bronze/attachments/`); tool từ chối đường dẫn khác.
+- `kb_verify` cho một bài mất khoảng 1–2 phút; cả vault lâu hơn nhiều (timeout 900 s).
+- `kb-tools` cố ý **không** có: `kb_audit --update-baseline` / `--init-baseline`, `npm run check -- --update-baseline`
+  (chỉ chạy bằng tay sau khi đã sửa vi phạm, theo luật baseline), `npm run verify` / `npm test` của clipper, và
+  `compile_dbx_docs.py` (ghi lại cả bộ docs — chạy với `--out <scratchpad>` rồi chép trang mới vào vault).
+- `kb_clip_check` trên một thư mục con có thể báo "N vi phạm trong baseline đã được sửa": số đó tính trên cả
+  baseline, không phải thư mục đang kiểm — đừng `--update-baseline` theo gợi ý này.
+- `kb_graph.py` cần `fastembed` (ghim trong `tools/requirements-kbgraph.txt`) và model đã tải; chạy shell bằng
+  `uv run --no-project --with-requirements tools/requirements-kbgraph.txt python3 -I tools/kb_graph.py <lệnh>`.
+  Sau mỗi lần **compile** sửa gold, chạy `kb_graph_build(apply=true)` để graph không cũ (`stale`).
+
+- **"ingest" / "silver"**: `kb_compile pending`, rồi `kb_compile silver` cho từng bronze NEW (chọn `--topic` từ
+  `silver/_topics.md`; tạo topic mới chỉ khi không topic nào hợp) và CHANGED; sau đó điền phần `TODO`.
+  Report new topics created.
+- **"compile"**: "silver" như trên, `supersede`, `changed` → viết/sửa bài gold nhà của section mới hoặc đổi (sửa
+  tại chỗ, không thêm bản trùng), `bookkeep --apply`, rồi `kb_audit --baseline` và `verify_gold` cho các bài vừa
+  sửa (`--article topic/slug`). Bài không đạt verify (thiếu / có thể bịa) thì sửa bài — không có ngoại lệ "cô đọng".
+- **Baseline** (`tools/kb_baseline.json`): vi phạm cũ đã biết. Chỉ chạy `kb_audit --update-baseline` sau khi đã
+  **sửa** vi phạm (công cụ từ chối nếu có vi phạm mới); không bao giờ thêm khoá bằng tay.
+- **"answer" / a question**: answer from gold as described in serving/; offer to save it as a serving page.
+- **"refresh serving"**: re-answer every stale serving page from the current gold.
+- **"audit" / "lint"**: start with `python -I tools/kb_audit.py` (add `--json` for machine use). The script
+  is read-only and runs every mechanical check below in under a second; trust its counts instead of
+  re-reading files to look for the same problems. Read files only to confirm or fix what it reports. It
+  does **not** judge duplicated gold content: it only lists the gold articles changed since the previous
+  nightly report and identical long table/code lines shared by two articles. The duplicated-content
+  check reads only those articles (and the articles they share lines with). Report (do not silently fix) —
+  bronze files without silver; silver sections with an empty `gold` cell; sections claimed by two articles;
+  articles whose `sources` point to missing sections; broken `[[links]]` and `^[...]` citations; relation
+  names outside the vocabulary; `## Liên kết` lines that point outside their own article; gold topic folders missing from `_topics.md` (topics without a gold
+  folder are fine: they simply have no article yet);
+  stale serving pages; serving pages whose `## Dựa trên` links point to missing headings;
+  bronze files that are older versions of a document but still outside `bronze/_superseded/`;
+  silver files whose old versions are not yet in the compact `superseded:` list;
+  **duplicated content between gold articles** (the same rule, table, column list or code covered in full
+  in two articles instead of one home + a reference) — report the two article headings and the shared
+  content; never merge or cut articles automatically.
+- **"nightly"** (run by the scheduled task `kb-nightly-compile`, no human in the loop):
+  1. Run **compile** (see the table above) for every pending bronze file: `kb_compile.py pending` lists them and
+     `kb_compile.py silver` compiles only the **latest** version of each document (C3). EMPTY bronze is never
+     compiled — list it as an open issue.
+  1b. **Cleanup — update latest:** `kb_compile.py supersede --apply` moves older versions to
+     `bronze/_superseded/<doc_id>/` (only after the latest has silver) and records them in the compact
+     `superseded:` list. Then make sure the gold articles are compiled from the latest version
+     (`kb_compile.py changed`).
+  1c. **Compact silver:** rewrite any old-style `## Phiên bản bronze cũ` (one YAML block per file, or prose)
+     into the single compact `superseded:` list. Keep every path + `bronze_sha1`; drop nothing.
+  1d. **Rewrite queue (FoDE):** if `tools/rewrite/fode_queue.md` still has `pending` rows, rewrite at most **2**
+     articles per run (top of the table first) following `tools/rewrite/fode_brief.md` (diễn giải đủ ý, ratio 0,9–1,3,
+     headings and Liên kết / Liên quan / Nguồn unchanged, `verify_gold` pass). Mark each row `done <date>` with the new
+     ratio, or restore the backup and mark `blocked <date>` after 2 failed fix attempts. List the articles rewritten (and
+     any blocked, as open issues) in the report. Skip this step when no `pending` row is left.
+  2. Run **audit** (`kb_audit.py --baseline tools/kb_baseline.json`) and **verify** (`verify_gold.py`), then apply
+     only these **safe fixes** automatically:
+     `kb_compile.py bookkeep --apply` (missing rows in `_index.md` / `_master-index.md`; empty `gold` cell when
+     exactly one article lists that section in `sources`); add a gold topic folder missing from `_topics.md`;
+     fix a `[[link]]` / `^[...]` citation whose target was renamed and has exactly one unambiguous match;
+     refresh stale serving pages; `kb_audit --update-baseline` only to drop keys of violations that are fixed.
+     Duplicated gold content is **reported only** (see audit). New violations (`kb_audit` exit code 1) and
+     articles that fail `verify_gold` are reported as open issues.
+  3. Everything else (sections claimed by two articles, unmatched links, bad relation names, re-cutting
+     articles, anything needing judgment) is **reported, not fixed**.
+  3b. **Gold dashboard (giới thiệu kiến thức):** always rewrite `gold-dashboard.md` at the vault root (even when
+     nothing was compiled). It introduces what the gold layer knows, written like a magazine feature, and shows
+     **only learning / research knowledge**:
+     - **Include** articles whose subject is general knowledge for learning or research: theory, books, talks,
+       interviews, public articles, tools and techniques explained in general (e.g. data-engineering-fundamentals,
+       knowledge-graphs, the general SDD / agent articles in ai-coding-agents, investing-basics).
+     - **Exclude** internal working knowledge: articles whose sources are `drd` / `brd` / `design` in silver, the
+       whole `drd-fpt-retail` and `databricks-job-migration` topics, and any article about one internal ticket,
+       feature, repo or pipeline (ticket ids such as GORIC-/NSC-, internal repos, feature folders, UAT runs,
+       drafts for an internal codebase). When unsure, exclude.
+     - **Style**: Vietnamese, journalistic, easy and engaging — a short lead for the whole vault, then one section
+       per theme with a hook sentence and 2–4 highlighted articles, each with a 1–2 sentence teaser saying what
+       the reader will learn and why it matters, linked as `[[gold/<topic>/<article>|title]]`. Add a short
+       "Mới cập nhật" block for included articles whose `updated` is within the last 7 days. Front matter:
+       `generated: <YYYY-MM-DD HH:MM>`. Keep the page readable in about 5 minutes.
+     - **Visuals** (the page must look lively, like a magazine): start with `![[assets/gold-dashboard/hero.svg]]`;
+       put the theme banner `![[assets/gold-dashboard/<topic-slug>.svg]]` above each theme section (the Databricks
+       governance / DataOps theme uses `data-governance-dataops.svg`; a topic with no banner uses `fallback.svg`
+       and is listed in the report as "needs a banner"); one emoji in each section heading; a Mermaid `mindmap`
+       of shown themes → a few highlighted subjects (node text in plain words, no `;`, no internal names);
+       the hook as a `[!question]` callout, each highlighted article as a `[!tip]` callout (`[!example]` for
+       talks / case stories, `[!warning]` for a sobering finding), caveats as a `[!note]` callout, "Mới cập
+       nhật" as a `[!success]` callout; `---` between sections. Never edit or delete files in
+       `assets/gold-dashboard/`.
+     - **Never** include code, SQL, syntax, table/column names, ticket ids, step-by-step procedures or long
+       number lists; give the idea, not the detail. Write only what gold articles state (grounding rule); no
+       invented claims or hype.
+     - End with one line: how many articles are shown and how many internal articles are left out (no titles).
+     - `tools/gold_dashboard.py` and `gold-reading-log.md` are no longer run or updated by nightly; leave both as
+       they are (never delete them).
+  4. Write `reports/nightly-<YYYY-MM-DD>.md`: files compiled, topics created, fixes applied (file + what),
+     files moved to `bronze/_superseded/` (from → to), silver files compacted, duplicated gold content found,
+     `kb_audit` new violations and baseline size per rule, `verify_gold` fail count (link to its report),
+     gold dashboard counts (shown / left out), open issues for the user. Never edit or delete bronze (moving superseded versions as in 1b is the only
+     allowed change), `raw/`, `*_bk/`. Never delete gold/serving pages.
+
+## Tools — đưa tài liệu web vào bronze
+
+Luồng chuẩn: **lấy link** (`tools/link_crawler/`) → **chọn link** → **clip thành markdown** (`tools/clipper/`) →
+**kiểm 3 tầng** → **compile**. Chạy lệnh từ gốc vault; script Python chạy với `python -I`.
+
+### 1. Lấy link — `tools/link_crawler/crawl_links.py`
+
+BFS từ một URL, chỉ mở trang cùng domain và dưới path của URL gốc, nhưng ghi lại mọi link tìm thấy.
+Tôn trọng `robots.txt`, có delay, ghi dần ra file (Ctrl+C vẫn giữ phần đã crawl).
+
+```
+python -I tools/link_crawler/crawl_links.py --url https://docs.databricks.com/aws/en --sitemap --depth 10 --out <scratchpad>/crawl
+```
+
+| tuỳ chọn | ý nghĩa |
+| --- | --- |
+| `--depth N` | độ sâu tối đa (mặc định 10) |
+| `--sitemap` | nạp thêm URL từ `sitemap.xml` — lấy được nhiều trang nhất, kể cả trang không ai link tới |
+| `--prefix /` | crawl cả domain thay vì chỉ path của `--url` |
+| `--max-pages N` | giới hạn số trang (chạy thử: `--max-pages 50 --depth 2`) |
+| `--workers`, `--delay` | tốc độ (mặc định 6 luồng, 0.1 s) |
+
+Kết quả trong `--out`: `pages.csv` (url, depth, status, title, parent), `edges.csv` (mọi link), `all_links.txt`.
+Ghi ra scratchpad, không ghi vào vault. Site có link đổi ngôn ngữ/cloud dạng tương đối (`/aws/en/gcp/en/...`) đã được bỏ qua;
+site khác có kiểu URL ảo tương tự thì hàng đợi phình to — dừng khi trang thật (sitemap) đã tải xong.
+
+`tools/link_crawler/map_exam_links.py --crawl <out> --out <prefix>`: gán trang đã crawl vào các mục tiêu của một đề cương
+(bảng `EXAM` trong script, regex trên path) → `<prefix>_links.md` / `.csv`. Muốn dùng cho đề / chủ đề khác: sửa bảng `EXAM`.
+Sau đó **chọn lọc** bằng tay (bỏ legacy, Beta, trang quá ngách) trước khi clip.
+
+### 2. Clip thành markdown — `tools/clipper/clip.mjs`
+
+Qua MCP: `kb_clip` (mặc định `dry_run=true`) và `kb_clip_check` — xem "Chạy công cụ qua MCP `kb-tools`".
+Hướng dẫn đầy đủ: `tools/clipper/README.md`; luật chất lượng: `tools/clipper/CONSTITUTION.md`. Cài một lần:
+`cd tools/clipper && npm install` (tự vá Defuddle qua `postinstall`).
+
+```
+node tools/clipper/clip.mjs -f urls.txt --out bronze/<collection> --tag <tag>
+```
+
+- Front matter giống Obsidian Web Clipper; ảnh luôn vào `bronze/attachments/` (kể cả khi `--out` là thư mục con).
+- Bỏ qua URL đã có trong bronze (so `source:`); `--new-version` để clip bản mới; `--dry-run` để thử.
+- Lint tầng 2 tự chạy sau mỗi trang (`⚠` + exit 1 khi vi phạm); `--strict` để không ghi trang vi phạm.
+- Clip một bộ lớn vào **thư mục con** của bronze (vd `bronze/databricks-docs-de-associate/`).
+
+### 3. Kiểm 3 tầng trước khi compile (bắt buộc với đợt clip lớn)
+
+```
+cd tools/clipper && npm run check -- ../../bronze/<collection>
+cd tools/clipper && npm run verify -- ../../bronze/<collection> --cache <scratchpad>/htmlcache
+cd tools/clipper && npm test
+```
+
+- `check` (tầng 2, offline): phải 0 vi phạm mới. Vi phạm cũ nằm trong `lint-baseline.json`, chỉ được rút ngắn.
+- `verify` (tầng 3, tải lại trang gốc): so số khối code, callout, tab, icon, cấp danh sách. Đây là tầng bắt được lỗi mất nội dung
+  mà spot check bằng tay bỏ sót — chạy trước khi compile.
+- Gặp lỗi mới: theo vòng lặp trong `tools/clipper/CONSTITUTION.md` (lưu HTML vào `test/fixtures/`, viết test, sửa ở tầng rẻ nhất,
+  ghi "Kiểm bởi"). Case study: [[ai-coding-agents/case-study-kb-clipper-vong-lap]].
+- Không sửa file bronze đã clip để "chữa" lỗi format: sửa clipper rồi clip lại (chỉ khi file chưa compile).
+
+### 4. Compile một bộ docs lớn
+
+`python -I tools/compile_dbx_docs.py` — compile `bronze/databricks-docs-de-associate/` thành `silver/databricks-docs/` và
+`gold/databricks-docs/` (mỗi trang một bài, giữ nguyên nội dung gốc, heading kèm `^[doc_id#sN]`). Bộ docs khác cùng kiểu có thể
+dùng lại script (đổi `BRONZE_DIR`, `TOPIC`, file mapping). Sau đó chạy `python -I tools/kb_audit.py`.
+
+## Answering questions
+
+**Grounding rule (strict): every answer is built only from gold data. No inference, no invention.**
+- Every fact, number, table/column name, rule, step, relationship and example in the answer must be stated
+  in a gold heading (or its `^[doc_id#sN]` source in silver/bronze). If it is not written there, it does not
+  go in the answer.
+- Do not infer what the source does not say: no guessing which table/dim is joined at which step, what a
+  status code means, why a rule exists, or how two documents relate, even if it looks obvious.
+- Do not fill gaps from general knowledge, memory or the web. General terms may be explained in plain
+  words (e.g. what a percentile is) only to make a gold fact readable, never to add a new fact.
+- When gold is silent or ambiguous, say so explicitly in the answer ("Gold không ghi ...") and name the
+  bronze material that would cover it, instead of filling the gap.
+- Diagrams follow the same rule: draw only nodes and edges that gold states.
+
+1. Check `serving/_index.md` for a saved answer to the same question; reuse it if not stale.
+2. Otherwise call `kb_retrieve(question, kind=…)`. Pick `kind` from the question: `definition` ("X là gì"),
+   `comparison` ("X khác Y"), `example` ("ví dụ"), `how_it_works` ("chạy ra sao, dùng gì"); leave it empty when
+   unsure.
+   - `status = no_entry_point`: gold has nothing that matches — answer "Gold không ghi …" and name the bronze
+     material that would cover it. Do not answer from memory.
+   - `stale` not empty: say the graph is older than those articles (or run `kb_graph_build(apply=true)` first).
+   - A hit with `truncated = true`: call again with a larger `max_chars`, or read that heading in the article,
+     before using facts from its tail.
+   - When `kb_retrieve` is not available (no `kb-tools`, or it returns an error), read `gold/_master-index.md`,
+     then the topic `_index.md`, then the articles, as before.
+3. Read the returned headings (their `text` is gold verbatim). If the answer needs a heading that was not
+   returned, follow `## Liên kết` (sections inside an article) and `## Liên quan` (other articles, other topics)
+   of the returned articles, or call `kb_retrieve` again with a narrower question.
+4. When exact wording, numbers or code matter, follow `^[doc_id#sN]` to the silver index and read those
+   lines in the bronze file.
+5. Answer in chat, citing the gold headings; offer to save it under serving/. Before saving, run
+   `kb_graph.py check-serving serving/<slug>.md`: every heading in `## Dựa trên` must be in the retrieval result
+   for the page's `question`, or the page must say why it was added by hand (C19).

@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-diagnose-lakeflow-jobs-performance",
+ "bronze": "bronze/databricks-docs-de-associate/Diagnose Lakeflow Jobs performance.md",
+ "bronze_sha1": "c27b6abfec42",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "36745dc33a7a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 33,
+   "sha1": "630822b4ab87"
+  },
+  "s2": {
+   "start": 34,
+   "end": 47,
+   "sha1": "59105d57b39d"
+  },
+  "s3": {
+   "start": 48,
+   "end": 56,
+   "sha1": "9f58814b1979"
+  },
+  "s4": {
+   "start": 57,
+   "end": 65,
+   "sha1": "54ce27204a71"
+  },
+  "s5": {
+   "start": 66,
+   "end": 83,
+   "sha1": "283e035c5978"
+  },
+  "s6": {
+   "start": 84,
+   "end": 111,
+   "sha1": "7e79da496004"
+  },
+  "s7": {
+   "start": 112,
+   "end": 118,
+   "sha1": "ef884990c124"
+  },
+  "s8": {
+   "start": 119,
+   "end": 174,
+   "sha1": "10ef66703d63"
+  },
+  "s9": {
+   "start": 175,
+   "end": 179,
+   "sha1": "e3c70b592e4c"
+  }
+ }
+}

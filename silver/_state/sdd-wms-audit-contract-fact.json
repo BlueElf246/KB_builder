@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "sdd-wms-audit-contract-fact",
+ "bronze": "bronze/sdd-wms-audit-trail/sdd-wms-audit-contract-fact.md",
+ "bronze_sha1": "1b2f3ac5421c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 4,
+   "sha1": "7e566be9a032"
+  },
+  "s2": {
+   "start": 5,
+   "end": 14,
+   "sha1": "eeaddb86d39f"
+  },
+  "s3": {
+   "start": 15,
+   "end": 25,
+   "sha1": "36a07878bb19"
+  },
+  "s4": {
+   "start": 26,
+   "end": 32,
+   "sha1": "5f5acccd29ba"
+  }
+ }
+}

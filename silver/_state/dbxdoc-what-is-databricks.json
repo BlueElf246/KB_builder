@@ -1,0 +1,70 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-what-is-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/What is Databricks.md",
+ "bronze_sha1": "9d948344b730",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "f302b38e3888"
+  },
+  "s1": {
+   "start": 22,
+   "end": 31,
+   "sha1": "cabfd659b7a7"
+  },
+  "s2": {
+   "start": 32,
+   "end": 35,
+   "sha1": "968de49e27ed"
+  },
+  "s3": {
+   "start": 36,
+   "end": 39,
+   "sha1": "b6238cd8cfd3"
+  },
+  "s4": {
+   "start": 40,
+   "end": 47,
+   "sha1": "364c040a2280"
+  },
+  "s5": {
+   "start": 48,
+   "end": 51,
+   "sha1": "a131ac3bfbe4"
+  },
+  "s6": {
+   "start": 52,
+   "end": 59,
+   "sha1": "09e2a071eb5e"
+  },
+  "s7": {
+   "start": 60,
+   "end": 65,
+   "sha1": "8d2b721e06c0"
+  },
+  "s8": {
+   "start": 66,
+   "end": 73,
+   "sha1": "5b732d02abbf"
+  },
+  "s9": {
+   "start": 74,
+   "end": 81,
+   "sha1": "71010195214c"
+  },
+  "s10": {
+   "start": 82,
+   "end": 85,
+   "sha1": "efd996f6d472"
+  },
+  "s11": {
+   "start": 86,
+   "end": 88,
+   "sha1": "1d5568a27d3e"
+  }
+ }
+}

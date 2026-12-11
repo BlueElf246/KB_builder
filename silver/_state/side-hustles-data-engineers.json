@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "side-hustles-data-engineers",
+ "bronze": "bronze/15 'Snappy' Side Hustles for Data Engineers - Dataflow to Cashflow.md",
+ "bronze_sha1": "115391387f06",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 24,
+   "sha1": "5cddc93ea5d1"
+  },
+  "s1": {
+   "start": 25,
+   "end": 43,
+   "sha1": "e72280003ce9"
+  },
+  "s2": {
+   "start": 44,
+   "end": 47,
+   "sha1": "c6685a6c1ba3"
+  },
+  "s3": {
+   "start": 48,
+   "end": 67,
+   "sha1": "1504d0383c52"
+  },
+  "s4": {
+   "start": 68,
+   "end": 89,
+   "sha1": "8419664ecbb5"
+  },
+  "s5": {
+   "start": 90,
+   "end": 110,
+   "sha1": "2ffd9d55e503"
+  },
+  "s6": {
+   "start": 111,
+   "end": 130,
+   "sha1": "b6e7705e3d7a"
+  },
+  "s7": {
+   "start": 131,
+   "end": 140,
+   "sha1": "ef92489cc0da"
+  },
+  "s8": {
+   "start": 141,
+   "end": 160,
+   "sha1": "e236e471f42f"
+  },
+  "s9": {
+   "start": 161,
+   "end": 178,
+   "sha1": "e21f9e155ed1"
+  },
+  "s10": {
+   "start": 179,
+   "end": 194,
+   "sha1": "bdbe626c7614"
+  },
+  "s11": {
+   "start": 195,
+   "end": 212,
+   "sha1": "c4a125ff22d3"
+  },
+  "s12": {
+   "start": 213,
+   "end": 232,
+   "sha1": "5e18b4475940"
+  },
+  "s13": {
+   "start": 233,
+   "end": 248,
+   "sha1": "d65b0285c500"
+  },
+  "s14": {
+   "start": 249,
+   "end": 270,
+   "sha1": "592d796131fa"
+  },
+  "s15": {
+   "start": 271,
+   "end": 290,
+   "sha1": "3e0931d8ca69"
+  },
+  "s16": {
+   "start": 291,
+   "end": 314,
+   "sha1": "a5887feb0845"
+  },
+  "s17": {
+   "start": 315,
+   "end": 330,
+   "sha1": "76313e8aa3dc"
+  },
+  "s18": {
+   "start": 331,
+   "end": 345,
+   "sha1": "ea404769467b"
+  }
+ }
+}

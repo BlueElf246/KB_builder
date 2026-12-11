@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-materialized-view",
+ "bronze": "bronze/databricks-docs-de-associate/CREATE MATERIALIZED VIEW.md",
+ "bronze_sha1": "9332fe1aeb09",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 25,
+   "sha1": "045427f8f5e4"
+  },
+  "s1": {
+   "start": 26,
+   "end": 64,
+   "sha1": "a5c40995bcf2"
+  },
+  "s2": {
+   "start": 65,
+   "end": 154,
+   "sha1": "f58754e43a07"
+  },
+  "s3": {
+   "start": 155,
+   "end": 174,
+   "sha1": "923ddc145565"
+  },
+  "s4": {
+   "start": 175,
+   "end": 182,
+   "sha1": "fe7ba139a958"
+  },
+  "s5": {
+   "start": 183,
+   "end": 186,
+   "sha1": "f020b18111e4"
+  },
+  "s6": {
+   "start": 187,
+   "end": 191,
+   "sha1": "6e18e74ca555"
+  },
+  "s7": {
+   "start": 192,
+   "end": 195,
+   "sha1": "6aade681e5e6"
+  },
+  "s8": {
+   "start": 196,
+   "end": 206,
+   "sha1": "23f5baa50f86"
+  },
+  "s9": {
+   "start": 207,
+   "end": 269,
+   "sha1": "1a75170f89d0"
+  },
+  "s10": {
+   "start": 270,
+   "end": 278,
+   "sha1": "5a1dd9d9f4fe"
+  }
+ }
+}

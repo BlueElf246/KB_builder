@@ -1,0 +1,90 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-postgresql-connector-limitations",
+ "bronze": "bronze/databricks-docs-de-associate/PostgreSQL connector limitations.md",
+ "bronze_sha1": "25812509cfa0",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "6bbf14434265"
+  },
+  "s1": {
+   "start": 18,
+   "end": 35,
+   "sha1": "0470e1b82ab3"
+  },
+  "s2": {
+   "start": 36,
+   "end": 39,
+   "sha1": "978b40b8093d"
+  },
+  "s3": {
+   "start": 40,
+   "end": 44,
+   "sha1": "a80a092b1a08"
+  },
+  "s4": {
+   "start": 45,
+   "end": 50,
+   "sha1": "c9b7060eaab1"
+  },
+  "s5": {
+   "start": 51,
+   "end": 58,
+   "sha1": "283bf9021324"
+  },
+  "s6": {
+   "start": 59,
+   "end": 69,
+   "sha1": "50b145d70a9f"
+  },
+  "s7": {
+   "start": 70,
+   "end": 77,
+   "sha1": "820726170783"
+  },
+  "s8": {
+   "start": 78,
+   "end": 81,
+   "sha1": "53a0ba28b60e"
+  },
+  "s9": {
+   "start": 82,
+   "end": 89,
+   "sha1": "dae3267ab668"
+  },
+  "s10": {
+   "start": 90,
+   "end": 105,
+   "sha1": "597d9b09dd8d"
+  },
+  "s11": {
+   "start": 106,
+   "end": 115,
+   "sha1": "dfbc2c451fd5"
+  },
+  "s12": {
+   "start": 116,
+   "end": 117,
+   "sha1": "ec1b60716c7f"
+  },
+  "s13": {
+   "start": 118,
+   "end": 121,
+   "sha1": "4be3dde02d12"
+  },
+  "s14": {
+   "start": 122,
+   "end": 128,
+   "sha1": "4a8dcfc4f957"
+  },
+  "s15": {
+   "start": 129,
+   "end": 132,
+   "sha1": "f6a9504ce4d5"
+  }
+ }
+}

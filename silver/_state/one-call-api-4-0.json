@@ -1,0 +1,300 @@
+{
+ "layout": "standard",
+ "doc_id": "one-call-api-4-0",
+ "bronze": "bronze/openweathermap/One Call API 4.0.md",
+ "bronze_sha1": "27e3b8ae1e6a",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "d8e73f05571a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 34,
+   "sha1": "b2da1b6eb998"
+  },
+  "s2": {
+   "start": 35,
+   "end": 40,
+   "sha1": "e5b7d1838d3d"
+  },
+  "s3": {
+   "start": 41,
+   "end": 65,
+   "sha1": "9f335936d9f7"
+  },
+  "s4": {
+   "start": 66,
+   "end": 77,
+   "sha1": "0fb2072e723f"
+  },
+  "s5": {
+   "start": 78,
+   "end": 91,
+   "sha1": "8600e9d768ad"
+  },
+  "s6": {
+   "start": 92,
+   "end": 93,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s7": {
+   "start": 94,
+   "end": 107,
+   "sha1": "351e38b10fc1"
+  },
+  "s8": {
+   "start": 108,
+   "end": 111,
+   "sha1": "82d16dc0131d"
+  },
+  "s9": {
+   "start": 112,
+   "end": 117,
+   "sha1": "cffcbf3efc9f"
+  },
+  "s10": {
+   "start": 118,
+   "end": 158,
+   "sha1": "abed6fd43151"
+  },
+  "s11": {
+   "start": 159,
+   "end": 196,
+   "sha1": "4f88a7348cbc"
+  },
+  "s12": {
+   "start": 197,
+   "end": 198,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s13": {
+   "start": 199,
+   "end": 212,
+   "sha1": "d60d10a549b4"
+  },
+  "s14": {
+   "start": 213,
+   "end": 214,
+   "sha1": "cf0135eda563"
+  },
+  "s15": {
+   "start": 215,
+   "end": 220,
+   "sha1": "ab56c0be361d"
+  },
+  "s16": {
+   "start": 221,
+   "end": 245,
+   "sha1": "48ebaf48f1cd"
+  },
+  "s17": {
+   "start": 246,
+   "end": 259,
+   "sha1": "41ad1a177d06"
+  },
+  "s18": {
+   "start": 260,
+   "end": 261,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s19": {
+   "start": 262,
+   "end": 275,
+   "sha1": "521038aa7ab7"
+  },
+  "s20": {
+   "start": 276,
+   "end": 277,
+   "sha1": "cf0135eda563"
+  },
+  "s21": {
+   "start": 278,
+   "end": 283,
+   "sha1": "200cebe6a245"
+  },
+  "s22": {
+   "start": 284,
+   "end": 327,
+   "sha1": "0bccc35f857d"
+  },
+  "s23": {
+   "start": 328,
+   "end": 368,
+   "sha1": "6b0dfe8803a4"
+  },
+  "s24": {
+   "start": 369,
+   "end": 370,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s25": {
+   "start": 371,
+   "end": 384,
+   "sha1": "3a0273eb1c90"
+  },
+  "s26": {
+   "start": 385,
+   "end": 386,
+   "sha1": "cf0135eda563"
+  },
+  "s27": {
+   "start": 387,
+   "end": 392,
+   "sha1": "915ed04078aa"
+  },
+  "s28": {
+   "start": 393,
+   "end": 400,
+   "sha1": "a6448ef28515"
+  },
+  "s29": {
+   "start": 401,
+   "end": 437,
+   "sha1": "2693d6da64fc"
+  },
+  "s30": {
+   "start": 438,
+   "end": 439,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s31": {
+   "start": 440,
+   "end": 453,
+   "sha1": "e99bc85dc65f"
+  },
+  "s32": {
+   "start": 454,
+   "end": 455,
+   "sha1": "cf0135eda563"
+  },
+  "s33": {
+   "start": 456,
+   "end": 461,
+   "sha1": "80914531117e"
+  },
+  "s34": {
+   "start": 462,
+   "end": 518,
+   "sha1": "9db42907e5d6"
+  },
+  "s35": {
+   "start": 519,
+   "end": 557,
+   "sha1": "01327edb2a1d"
+  },
+  "s36": {
+   "start": 558,
+   "end": 559,
+   "sha1": "8b47a5d16e9d"
+  },
+  "s37": {
+   "start": 560,
+   "end": 570,
+   "sha1": "e1c3a3b2db39"
+  },
+  "s38": {
+   "start": 571,
+   "end": 572,
+   "sha1": "cf0135eda563"
+  },
+  "s39": {
+   "start": 573,
+   "end": 578,
+   "sha1": "9abba016bd74"
+  },
+  "s40": {
+   "start": 579,
+   "end": 603,
+   "sha1": "16b08f3874e7"
+  },
+  "s41": {
+   "start": 604,
+   "end": 623,
+   "sha1": "c19b7af79086"
+  },
+  "s42": {
+   "start": 624,
+   "end": 627,
+   "sha1": "6cb29a5030bb"
+  },
+  "s43": {
+   "start": 628,
+   "end": 633,
+   "sha1": "e1dfc27f8ba7"
+  },
+  "s44": {
+   "start": 634,
+   "end": 651,
+   "sha1": "ca21f80a4830"
+  },
+  "s45": {
+   "start": 652,
+   "end": 653,
+   "sha1": "4a652943bfb9"
+  },
+  "s46": {
+   "start": 654,
+   "end": 659,
+   "sha1": "c015e71899a0"
+  },
+  "s47": {
+   "start": 660,
+   "end": 665,
+   "sha1": "f4a660a8e59d"
+  },
+  "s48": {
+   "start": 666,
+   "end": 671,
+   "sha1": "206f037e4186"
+  },
+  "s49": {
+   "start": 672,
+   "end": 677,
+   "sha1": "fdca8d6dceec"
+  },
+  "s50": {
+   "start": 678,
+   "end": 687,
+   "sha1": "a4e94791d781"
+  },
+  "s51": {
+   "start": 688,
+   "end": 747,
+   "sha1": "309b90809f16"
+  },
+  "s52": {
+   "start": 748,
+   "end": 862,
+   "sha1": "a096280d16ed"
+  },
+  "s53": {
+   "start": 863,
+   "end": 866,
+   "sha1": "cf47926884fd"
+  },
+  "s54": {
+   "start": 867,
+   "end": 874,
+   "sha1": "41191218522a"
+  },
+  "s55": {
+   "start": 875,
+   "end": 878,
+   "sha1": "ee3b3da1bebc"
+  },
+  "s56": {
+   "start": 879,
+   "end": 890,
+   "sha1": "49a1b0d763df"
+  },
+  "s57": {
+   "start": 891,
+   "end": 898,
+   "sha1": "910edde807e9"
+  }
+ }
+}

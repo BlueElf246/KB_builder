@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-optimize-data-file-layout",
+ "bronze": "bronze/databricks-docs-de-associate/Optimize data file layout.md",
+ "bronze_sha1": "dd98c051c210",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "95e319703549"
+  },
+  "s1": {
+   "start": 24,
+   "end": 92,
+   "sha1": "daa879f70545"
+  },
+  "s2": {
+   "start": 93,
+   "end": 100,
+   "sha1": "55655844cd3d"
+  },
+  "s3": {
+   "start": 101,
+   "end": 105,
+   "sha1": "09c75d4e6c66"
+  }
+ }
+}

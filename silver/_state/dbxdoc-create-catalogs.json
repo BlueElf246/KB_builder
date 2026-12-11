@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-catalogs",
+ "bronze": "bronze/databricks-docs-de-associate/Create catalogs.md",
+ "bronze_sha1": "bf0c5dd4a575",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "31eba867b054"
+  },
+  "s1": {
+   "start": 20,
+   "end": 41,
+   "sha1": "d2c7f2b135d9"
+  },
+  "s2": {
+   "start": 42,
+   "end": 147,
+   "sha1": "8a618da454da"
+  },
+  "s3": {
+   "start": 148,
+   "end": 152,
+   "sha1": "6694025e97d8"
+  }
+ }
+}

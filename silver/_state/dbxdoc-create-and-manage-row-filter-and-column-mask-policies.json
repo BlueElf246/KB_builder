@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-and-manage-row-filter-and-column-mask-policies",
+ "bronze": "bronze/databricks-docs-de-associate/Create and manage row filter and column mask policies.md",
+ "bronze_sha1": "c1cbd6875bbd",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "9871a1226ffb"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "7ce811fb6c71"
+  },
+  "s2": {
+   "start": 23,
+   "end": 234,
+   "sha1": "8712a15f86e9"
+  },
+  "s3": {
+   "start": 235,
+   "end": 281,
+   "sha1": "9c2c6ac89df1"
+  },
+  "s4": {
+   "start": 282,
+   "end": 320,
+   "sha1": "664acd869ff9"
+  },
+  "s5": {
+   "start": 321,
+   "end": 343,
+   "sha1": "f06ee2182dd2"
+  },
+  "s6": {
+   "start": 344,
+   "end": 371,
+   "sha1": "b53d7cd1e45c"
+  },
+  "s7": {
+   "start": 372,
+   "end": 395,
+   "sha1": "28139df6c84c"
+  },
+  "s8": {
+   "start": 396,
+   "end": 434,
+   "sha1": "c38c649667a0"
+  },
+  "s9": {
+   "start": 435,
+   "end": 442,
+   "sha1": "a866e07f5102"
+  }
+ }
+}

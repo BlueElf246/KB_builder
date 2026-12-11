@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-serverless-vs-classic-compute-for-pipelines",
+ "bronze": "bronze/databricks-docs-de-associate/Serverless vs. classic compute for pipelines.md",
+ "bronze_sha1": "e52d087cf8ca",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "a182ded766e5"
+  },
+  "s1": {
+   "start": 20,
+   "end": 36,
+   "sha1": "a3958297f987"
+  },
+  "s2": {
+   "start": 37,
+   "end": 46,
+   "sha1": "560238ef347a"
+  },
+  "s3": {
+   "start": 47,
+   "end": 58,
+   "sha1": "25e3b712cf26"
+  },
+  "s4": {
+   "start": 59,
+   "end": 65,
+   "sha1": "2fcce4ddefff"
+  },
+  "s5": {
+   "start": 66,
+   "end": 70,
+   "sha1": "c1b62cd0d993"
+  }
+ }
+}

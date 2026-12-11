@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-notebook-scoped-python-libraries",
+ "bronze": "bronze/databricks-docs-de-associate/Notebook-scoped Python libraries.md",
+ "bronze_sha1": "f3f0e68b41d3",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 26,
+   "sha1": "c4af5876b7ab"
+  },
+  "s1": {
+   "start": 27,
+   "end": 30,
+   "sha1": "d10ff01a2090"
+  },
+  "s2": {
+   "start": 31,
+   "end": 67,
+   "sha1": "24318eb927ed"
+  },
+  "s3": {
+   "start": 68,
+   "end": 87,
+   "sha1": "48bea33acda4"
+  },
+  "s4": {
+   "start": 88,
+   "end": 94,
+   "sha1": "58ad79dd6430"
+  },
+  "s5": {
+   "start": 95,
+   "end": 102,
+   "sha1": "09d234b81246"
+  },
+  "s6": {
+   "start": 103,
+   "end": 108,
+   "sha1": "23795bc59b90"
+  },
+  "s7": {
+   "start": 109,
+   "end": 114,
+   "sha1": "174e9337ce0c"
+  },
+  "s8": {
+   "start": 115,
+   "end": 125,
+   "sha1": "e4618a03d161"
+  },
+  "s9": {
+   "start": 126,
+   "end": 133,
+   "sha1": "69bf295f1928"
+  },
+  "s10": {
+   "start": 134,
+   "end": 155,
+   "sha1": "63ff06fec910"
+  },
+  "s11": {
+   "start": 156,
+   "end": 168,
+   "sha1": "5d7b520a86c4"
+  },
+  "s12": {
+   "start": 169,
+   "end": 181,
+   "sha1": "1eb3ae30ce59"
+  },
+  "s13": {
+   "start": 182,
+   "end": 189,
+   "sha1": "6debd676c302"
+  },
+  "s14": {
+   "start": 190,
+   "end": 197,
+   "sha1": "d6d525683821"
+  },
+  "s15": {
+   "start": 198,
+   "end": 210,
+   "sha1": "d4b63acc3aba"
+  },
+  "s16": {
+   "start": 211,
+   "end": 221,
+   "sha1": "bce9fa811293"
+  },
+  "s17": {
+   "start": 222,
+   "end": 227,
+   "sha1": "c9afc9ea4417"
+  },
+  "s18": {
+   "start": 228,
+   "end": 230,
+   "sha1": "455d1d769c25"
+  }
+ }
+}

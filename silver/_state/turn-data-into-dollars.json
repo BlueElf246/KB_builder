@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "turn-data-into-dollars",
+ "bronze": "bronze/Turn Data into Dollars Top No-Cost Data Engineering Projects for Online Income.md",
+ "bronze_sha1": "77498a34ff46",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 18,
+   "sha1": "8c92a29e5cc9"
+  },
+  "s1": {
+   "start": 19,
+   "end": 22,
+   "sha1": "0693fa3cf8fc"
+  },
+  "s2": {
+   "start": 23,
+   "end": 47,
+   "sha1": "7da1aa281dcd"
+  },
+  "s3": {
+   "start": 48,
+   "end": 78,
+   "sha1": "5668a9df5df7"
+  },
+  "s4": {
+   "start": 79,
+   "end": 84,
+   "sha1": "245f52f845d1"
+  },
+  "s5": {
+   "start": 85,
+   "end": 116,
+   "sha1": "ab6095921bb8"
+  },
+  "s6": {
+   "start": 117,
+   "end": 120,
+   "sha1": "61db9286121b"
+  },
+  "s7": {
+   "start": 121,
+   "end": 133,
+   "sha1": "b7b331abbb12"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "layout": "preamble_in_s1",
+ "doc_id": "all-code-is-slop-except-mine",
+ "bronze": "bronze/All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI.md",
+ "bronze_sha1": "00699c313aa2",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 33,
+   "sha1": "9de64565fbbd"
+  },
+  "s2": {
+   "start": 34,
+   "end": 63,
+   "sha1": "32dce5776c54"
+  },
+  "s3": {
+   "start": 64,
+   "end": 103,
+   "sha1": "c9dc62804962"
+  },
+  "s4": {
+   "start": 104,
+   "end": 133,
+   "sha1": "a55459496de0"
+  },
+  "s5": {
+   "start": 134,
+   "end": 167,
+   "sha1": "c0c8470afbbb"
+  },
+  "s6": {
+   "start": 168,
+   "end": 183,
+   "sha1": "ea4201cc3514"
+  },
+  "s7": {
+   "start": 184,
+   "end": 203,
+   "sha1": "cda735b8762d"
+  },
+  "s8": {
+   "start": 204,
+   "end": 229,
+   "sha1": "21d73d8f6702"
+  },
+  "s9": {
+   "start": 230,
+   "end": 251,
+   "sha1": "5a025e85f9e5"
+  },
+  "s10": {
+   "start": 252,
+   "end": 276,
+   "sha1": "2d2fef6a0774"
+  }
+ }
+}

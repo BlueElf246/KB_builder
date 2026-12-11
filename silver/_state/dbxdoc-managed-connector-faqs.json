@@ -1,0 +1,115 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-managed-connector-faqs",
+ "bronze": "bronze/databricks-docs-de-associate/Managed connector FAQs.md",
+ "bronze_sha1": "639dbe381533",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "348984f64930"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "42d1ca76e198"
+  },
+  "s2": {
+   "start": 19,
+   "end": 28,
+   "sha1": "9c53807af605"
+  },
+  "s3": {
+   "start": 29,
+   "end": 41,
+   "sha1": "b0a35472b831"
+  },
+  "s4": {
+   "start": 42,
+   "end": 45,
+   "sha1": "ae2eea153987"
+  },
+  "s5": {
+   "start": 46,
+   "end": 58,
+   "sha1": "ba351c534b7a"
+  },
+  "s6": {
+   "start": 59,
+   "end": 62,
+   "sha1": "0386625c209e"
+  },
+  "s7": {
+   "start": 63,
+   "end": 66,
+   "sha1": "23515245ee78"
+  },
+  "s8": {
+   "start": 67,
+   "end": 70,
+   "sha1": "afaa08e4e7cf"
+  },
+  "s9": {
+   "start": 71,
+   "end": 76,
+   "sha1": "1b67cbd6c58e"
+  },
+  "s10": {
+   "start": 77,
+   "end": 82,
+   "sha1": "c1557af080fe"
+  },
+  "s11": {
+   "start": 83,
+   "end": 86,
+   "sha1": "8a552438e10e"
+  },
+  "s12": {
+   "start": 87,
+   "end": 90,
+   "sha1": "11c01cea6a02"
+  },
+  "s13": {
+   "start": 91,
+   "end": 94,
+   "sha1": "402913c9cf1d"
+  },
+  "s14": {
+   "start": 95,
+   "end": 124,
+   "sha1": "672a2c5fa812"
+  },
+  "s15": {
+   "start": 125,
+   "end": 134,
+   "sha1": "5992fee9e7f8"
+  },
+  "s16": {
+   "start": 135,
+   "end": 138,
+   "sha1": "aa7f46be71fd"
+  },
+  "s17": {
+   "start": 139,
+   "end": 142,
+   "sha1": "f7dc87fedaac"
+  },
+  "s18": {
+   "start": 143,
+   "end": 151,
+   "sha1": "7776e546d683"
+  },
+  "s19": {
+   "start": 152,
+   "end": 155,
+   "sha1": "e5298cdd6d8f"
+  },
+  "s20": {
+   "start": 156,
+   "end": 223,
+   "sha1": "c25319e93d97"
+  }
+ }
+}

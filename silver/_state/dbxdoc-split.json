@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-split",
+ "bronze": "bronze/databricks-docs-de-associate/split.md",
+ "bronze_sha1": "5b9747454628",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "4989f7368768"
+  },
+  "s1": {
+   "start": 17,
+   "end": 24,
+   "sha1": "05634ded0508"
+  },
+  "s2": {
+   "start": 25,
+   "end": 32,
+   "sha1": "6080741c07ae"
+  },
+  "s3": {
+   "start": 33,
+   "end": 36,
+   "sha1": "e0f32426f13c"
+  },
+  "s4": {
+   "start": 37,
+   "end": 51,
+   "sha1": "b761876d5efa"
+  }
+ }
+}

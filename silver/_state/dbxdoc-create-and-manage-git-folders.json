@@ -1,0 +1,175 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-and-manage-git-folders",
+ "bronze": "bronze/databricks-docs-de-associate/Create and manage Git folders.md",
+ "bronze_sha1": "4a8fde33919c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 20,
+   "sha1": "8454f3458b1f"
+  },
+  "s1": {
+   "start": 21,
+   "end": 28,
+   "sha1": "cf988b75bb67"
+  },
+  "s2": {
+   "start": 29,
+   "end": 41,
+   "sha1": "d86ac23aebd3"
+  },
+  "s3": {
+   "start": 42,
+   "end": 57,
+   "sha1": "7f29d295320d"
+  },
+  "s4": {
+   "start": 58,
+   "end": 70,
+   "sha1": "a7348edfe16a"
+  },
+  "s5": {
+   "start": 71,
+   "end": 87,
+   "sha1": "639e2282af80"
+  },
+  "s6": {
+   "start": 88,
+   "end": 100,
+   "sha1": "3dd5493d5fec"
+  },
+  "s7": {
+   "start": 101,
+   "end": 122,
+   "sha1": "f46cd45aea29"
+  },
+  "s8": {
+   "start": 123,
+   "end": 129,
+   "sha1": "7cfad126474c"
+  },
+  "s9": {
+   "start": 130,
+   "end": 135,
+   "sha1": "68c73d555d3d"
+  },
+  "s10": {
+   "start": 136,
+   "end": 162,
+   "sha1": "e500467a4388"
+  },
+  "s11": {
+   "start": 163,
+   "end": 174,
+   "sha1": "a47c44c98271"
+  },
+  "s12": {
+   "start": 175,
+   "end": 190,
+   "sha1": "e492ed758bf9"
+  },
+  "s13": {
+   "start": 191,
+   "end": 204,
+   "sha1": "bfe3710366f1"
+  },
+  "s14": {
+   "start": 205,
+   "end": 213,
+   "sha1": "60e56ef6307c"
+  },
+  "s15": {
+   "start": 214,
+   "end": 235,
+   "sha1": "90e0e32ad98d"
+  },
+  "s16": {
+   "start": 236,
+   "end": 248,
+   "sha1": "e018b412f8dd"
+  },
+  "s17": {
+   "start": 249,
+   "end": 255,
+   "sha1": "d3e5e49ef726"
+  },
+  "s18": {
+   "start": 256,
+   "end": 270,
+   "sha1": "31ceb865a251"
+  },
+  "s19": {
+   "start": 271,
+   "end": 279,
+   "sha1": "7170e937d02e"
+  },
+  "s20": {
+   "start": 280,
+   "end": 292,
+   "sha1": "4a6f527a05dd"
+  },
+  "s21": {
+   "start": 293,
+   "end": 303,
+   "sha1": "21ab431738f9"
+  },
+  "s22": {
+   "start": 304,
+   "end": 312,
+   "sha1": "51ead6a21631"
+  },
+  "s23": {
+   "start": 313,
+   "end": 318,
+   "sha1": "35fc1d5250c2"
+  },
+  "s24": {
+   "start": 319,
+   "end": 336,
+   "sha1": "b4112ff4bdf8"
+  },
+  "s25": {
+   "start": 337,
+   "end": 347,
+   "sha1": "0af7d65c5fd0"
+  },
+  "s26": {
+   "start": 348,
+   "end": 367,
+   "sha1": "c95e1d4cd1db"
+  },
+  "s27": {
+   "start": 368,
+   "end": 378,
+   "sha1": "e8ce9aca977a"
+  },
+  "s28": {
+   "start": 379,
+   "end": 384,
+   "sha1": "7a0f27654acb"
+  },
+  "s29": {
+   "start": 385,
+   "end": 389,
+   "sha1": "b265063f82cc"
+  },
+  "s30": {
+   "start": 390,
+   "end": 393,
+   "sha1": "b73cfd15ba3b"
+  },
+  "s31": {
+   "start": 394,
+   "end": 400,
+   "sha1": "7d90c58237ad"
+  },
+  "s32": {
+   "start": 401,
+   "end": 405,
+   "sha1": "74831db9ec18"
+  }
+ }
+}

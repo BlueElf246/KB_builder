@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-batch-vs-streaming-data-processing-in-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Batch vs. streaming data processing in Databricks.md",
+ "bronze_sha1": "f5cab3a2dab1",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "551ce7bf1a3b"
+  },
+  "s1": {
+   "start": 24,
+   "end": 32,
+   "sha1": "af6e90c1aa8e"
+  },
+  "s2": {
+   "start": 33,
+   "end": 39,
+   "sha1": "f60dae55fec2"
+  },
+  "s3": {
+   "start": 40,
+   "end": 48,
+   "sha1": "521ce9a17941"
+  },
+  "s4": {
+   "start": 49,
+   "end": 68,
+   "sha1": "a8da4257a1c1"
+  },
+  "s5": {
+   "start": 69,
+   "end": 77,
+   "sha1": "f28a466d5f80"
+  }
+ }
+}

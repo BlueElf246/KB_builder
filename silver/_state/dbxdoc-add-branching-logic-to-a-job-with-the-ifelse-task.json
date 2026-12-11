@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-add-branching-logic-to-a-job-with-the-ifelse-task",
+ "bronze": "bronze/databricks-docs-de-associate/Add branching logic to a job with the Ifelse task.md",
+ "bronze_sha1": "1fbf1e2c7dd2",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 24,
+   "sha1": "a666e3e9bddf"
+  },
+  "s1": {
+   "start": 25,
+   "end": 42,
+   "sha1": "724d17ff9c32"
+  },
+  "s2": {
+   "start": 43,
+   "end": 55,
+   "sha1": "032b05529192"
+  },
+  "s3": {
+   "start": 56,
+   "end": 60,
+   "sha1": "e225bc843c87"
+  }
+ }
+}

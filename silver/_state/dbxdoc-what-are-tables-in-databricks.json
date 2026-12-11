@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-what-are-tables-in-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/What are tables in Databricks.md",
+ "bronze_sha1": "921a8da6dd69",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 24,
+   "sha1": "3539e0a16f05"
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-schema-enforcement",
+ "bronze": "bronze/databricks-docs-de-associate/Schema enforcement.md",
+ "bronze_sha1": "9ed0edc966af",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "875454784bc2"
+  },
+  "s1": {
+   "start": 15,
+   "end": 24,
+   "sha1": "879a47a376b9"
+  },
+  "s2": {
+   "start": 25,
+   "end": 44,
+   "sha1": "f969bfb64ade"
+  },
+  "s3": {
+   "start": 45,
+   "end": 54,
+   "sha1": "a19709ea9135"
+  },
+  "s4": {
+   "start": 55,
+   "end": 83,
+   "sha1": "6fc2559f9dc9"
+  },
+  "s5": {
+   "start": 84,
+   "end": 110,
+   "sha1": "764422566c6b"
+  },
+  "s6": {
+   "start": 111,
+   "end": 115,
+   "sha1": "b64f1b1ce811"
+  }
+ }
+}

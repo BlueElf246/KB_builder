@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-work-with-joins-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Work with joins on Databricks.md",
+ "bronze_sha1": "c22193517d87",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "f04314a94294"
+  },
+  "s1": {
+   "start": 18,
+   "end": 27,
+   "sha1": "3d00c4b3bdd9"
+  },
+  "s2": {
+   "start": 28,
+   "end": 34,
+   "sha1": "f23d2463479c"
+  },
+  "s3": {
+   "start": 35,
+   "end": 52,
+   "sha1": "bbc1303526a9"
+  },
+  "s4": {
+   "start": 53,
+   "end": 89,
+   "sha1": "f73f549f0e5b"
+  },
+  "s5": {
+   "start": 90,
+   "end": 94,
+   "sha1": "03825965bf88"
+  }
+ }
+}

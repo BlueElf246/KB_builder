@@ -1,0 +1,100 @@
+{
+ "layout": "standard",
+ "doc_id": "graph-rag-explained-how-knowledge-graphs-improve-ai-retrieval",
+ "bronze": "bronze/Graph RAG Explained How Knowledge Graphs Improve AI Retrieval.md",
+ "bronze_sha1": "beb104427ecb",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 22,
+   "sha1": "2e241788f42d"
+  },
+  "s2": {
+   "start": 23,
+   "end": 28,
+   "sha1": "cf469e209b56"
+  },
+  "s3": {
+   "start": 29,
+   "end": 32,
+   "sha1": "2318a7eb98c1"
+  },
+  "s4": {
+   "start": 33,
+   "end": 45,
+   "sha1": "21a445ea50ee"
+  },
+  "s5": {
+   "start": 46,
+   "end": 52,
+   "sha1": "5ddec54066c5"
+  },
+  "s6": {
+   "start": 53,
+   "end": 66,
+   "sha1": "4607f228c4d3"
+  },
+  "s7": {
+   "start": 67,
+   "end": 76,
+   "sha1": "6cce011e48cd"
+  },
+  "s8": {
+   "start": 77,
+   "end": 83,
+   "sha1": "f7ceb3607e53"
+  },
+  "s9": {
+   "start": 84,
+   "end": 87,
+   "sha1": "3f5cc4ac8a1c"
+  },
+  "s10": {
+   "start": 88,
+   "end": 95,
+   "sha1": "bcc3fc5e46af"
+  },
+  "s11": {
+   "start": 96,
+   "end": 101,
+   "sha1": "aadbb1acd880"
+  },
+  "s12": {
+   "start": 102,
+   "end": 107,
+   "sha1": "f680e3029362"
+  },
+  "s13": {
+   "start": 108,
+   "end": 113,
+   "sha1": "33de740c26ed"
+  },
+  "s14": {
+   "start": 114,
+   "end": 121,
+   "sha1": "d2005bf700e8"
+  },
+  "s15": {
+   "start": 122,
+   "end": 131,
+   "sha1": "3b091c2e5424"
+  },
+  "s16": {
+   "start": 132,
+   "end": 135,
+   "sha1": "35e38e287bb5"
+  },
+  "s17": {
+   "start": 136,
+   "end": 137,
+   "sha1": "0bb8bb6873a6"
+  },
+  "s18": {
+   "start": 138,
+   "end": 154,
+   "sha1": "4ab01f1ec2bd"
+  }
+ }
+}

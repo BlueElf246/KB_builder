@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-trigger-jobs-when-source-tables-are-updated",
+ "bronze": "bronze/databricks-docs-de-associate/Trigger jobs when source tables are updated.md",
+ "bronze_sha1": "f6e75d876cc8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "0b101f35ece3"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "97a89d579551"
+  },
+  "s2": {
+   "start": 23,
+   "end": 32,
+   "sha1": "b32d5a8657e0"
+  },
+  "s3": {
+   "start": 33,
+   "end": 57,
+   "sha1": "056b205207b0"
+  },
+  "s4": {
+   "start": 58,
+   "end": 72,
+   "sha1": "54c28a5bfc29"
+  },
+  "s5": {
+   "start": 73,
+   "end": 84,
+   "sha1": "29a1a765852f"
+  },
+  "s6": {
+   "start": 85,
+   "end": 96,
+   "sha1": "b32abd1b5d64"
+  },
+  "s7": {
+   "start": 97,
+   "end": 100,
+   "sha1": "14a9e7fbc9bd"
+  },
+  "s8": {
+   "start": 101,
+   "end": 120,
+   "sha1": "2868268748cc"
+  },
+  "s9": {
+   "start": 121,
+   "end": 128,
+   "sha1": "b41948b78ff0"
+  }
+ }
+}

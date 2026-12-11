@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-data-modeling",
+ "bronze": "bronze/databricks-docs-de-associate/Data modeling.md",
+ "bronze_sha1": "a474a9297857",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "f99af38be6a5"
+  },
+  "s1": {
+   "start": 20,
+   "end": 23,
+   "sha1": "392e6f4b5ce8"
+  },
+  "s2": {
+   "start": 24,
+   "end": 29,
+   "sha1": "7e67615f2535"
+  },
+  "s3": {
+   "start": 30,
+   "end": 33,
+   "sha1": "5bfd94e6b187"
+  },
+  "s4": {
+   "start": 34,
+   "end": 42,
+   "sha1": "da8376243d4c"
+  },
+  "s5": {
+   "start": 43,
+   "end": 46,
+   "sha1": "b44f9afff732"
+  },
+  "s6": {
+   "start": 47,
+   "end": 53,
+   "sha1": "0ed6823e1fef"
+  }
+ }
+}

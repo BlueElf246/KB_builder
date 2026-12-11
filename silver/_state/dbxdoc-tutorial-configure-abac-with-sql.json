@@ -1,0 +1,95 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-tutorial-configure-abac-with-sql",
+ "bronze": "bronze/databricks-docs-de-associate/Tutorial Configure ABAC with SQL.md",
+ "bronze_sha1": "6b3c97520946",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 30,
+   "sha1": "9e1f38e17ee7"
+  },
+  "s1": {
+   "start": 31,
+   "end": 39,
+   "sha1": "698f43c5049a"
+  },
+  "s2": {
+   "start": 40,
+   "end": 61,
+   "sha1": "fd1008486413"
+  },
+  "s3": {
+   "start": 62,
+   "end": 107,
+   "sha1": "ae44175ad5fc"
+  },
+  "s4": {
+   "start": 108,
+   "end": 131,
+   "sha1": "b01ba58bdf56"
+  },
+  "s5": {
+   "start": 132,
+   "end": 154,
+   "sha1": "53d3f6ba6731"
+  },
+  "s6": {
+   "start": 155,
+   "end": 170,
+   "sha1": "b96679dcaaea"
+  },
+  "s7": {
+   "start": 171,
+   "end": 180,
+   "sha1": "83c76ceb4f11"
+  },
+  "s8": {
+   "start": 181,
+   "end": 190,
+   "sha1": "12bd4e6649a9"
+  },
+  "s9": {
+   "start": 191,
+   "end": 204,
+   "sha1": "d6643449f183"
+  },
+  "s10": {
+   "start": 205,
+   "end": 214,
+   "sha1": "f6ab5f27ced1"
+  },
+  "s11": {
+   "start": 215,
+   "end": 218,
+   "sha1": "31e30d616788"
+  },
+  "s12": {
+   "start": 219,
+   "end": 233,
+   "sha1": "9c177272e1ea"
+  },
+  "s13": {
+   "start": 234,
+   "end": 252,
+   "sha1": "90e967c3c6ed"
+  },
+  "s14": {
+   "start": 253,
+   "end": 275,
+   "sha1": "46d9a37fadda"
+  },
+  "s15": {
+   "start": 276,
+   "end": 283,
+   "sha1": "b04eecc3bcd5"
+  },
+  "s16": {
+   "start": 284,
+   "end": 299,
+   "sha1": "dfdc597539b3"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-auto-loader-streams-in-file-notification-mode",
+ "bronze": "bronze/databricks-docs-de-associate/Configure Auto Loader streams in file notification mode.md",
+ "bronze_sha1": "1555c749c0e6",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "b1161ede1b46"
+  },
+  "s1": {
+   "start": 22,
+   "end": 35,
+   "sha1": "9a3e60a0ad02"
+  },
+  "s2": {
+   "start": 36,
+   "end": 39,
+   "sha1": "a44b55c520e8"
+  },
+  "s3": {
+   "start": 40,
+   "end": 50,
+   "sha1": "4e7e570cfe64"
+  },
+  "s4": {
+   "start": 51,
+   "end": 84,
+   "sha1": "b4b6b9c689fe"
+  },
+  "s5": {
+   "start": 85,
+   "end": 99,
+   "sha1": "4789e12412ef"
+  },
+  "s6": {
+   "start": 100,
+   "end": 105,
+   "sha1": "4009afbd306a"
+  },
+  "s7": {
+   "start": 106,
+   "end": 124,
+   "sha1": "ded21ddf05ce"
+  },
+  "s8": {
+   "start": 125,
+   "end": 143,
+   "sha1": "aad972e4cb6d"
+  },
+  "s9": {
+   "start": 144,
+   "end": 158,
+   "sha1": "e08a8d231fd1"
+  },
+  "s10": {
+   "start": 159,
+   "end": 206,
+   "sha1": "a8d7a0ce064b"
+  },
+  "s11": {
+   "start": 207,
+   "end": 279,
+   "sha1": "1206bb46978b"
+  },
+  "s12": {
+   "start": 280,
+   "end": 331,
+   "sha1": "284835d8bbfb"
+  },
+  "s13": {
+   "start": 332,
+   "end": 341,
+   "sha1": "9f8889d08867"
+  },
+  "s14": {
+   "start": 342,
+   "end": 364,
+   "sha1": "21f78f37d8c8"
+  },
+  "s15": {
+   "start": 365,
+   "end": 371,
+   "sha1": "ee4ebd387699"
+  },
+  "s16": {
+   "start": 372,
+   "end": 378,
+   "sha1": "c608b96f81a4"
+  },
+  "s17": {
+   "start": 379,
+   "end": 385,
+   "sha1": "5607103afc2c"
+  },
+  "s18": {
+   "start": 386,
+   "end": 551,
+   "sha1": "d404d47e0809"
+  },
+  "s19": {
+   "start": 552,
+   "end": 595,
+   "sha1": "0b1b46cf55d3"
+  },
+  "s20": {
+   "start": 596,
+   "end": 599,
+   "sha1": "b6489798e0ff"
+  },
+  "s21": {
+   "start": 600,
+   "end": 603,
+   "sha1": "a6f8b793dac9"
+  },
+  "s22": {
+   "start": 604,
+   "end": 617,
+   "sha1": "c1694cd1ac0c"
+  },
+  "s23": {
+   "start": 618,
+   "end": 625,
+   "sha1": "2ed88104c5ed"
+  },
+  "s24": {
+   "start": 626,
+   "end": 629,
+   "sha1": "9f24685af009"
+  },
+  "s25": {
+   "start": 630,
+   "end": 633,
+   "sha1": "e3bf5741b8e1"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-get-started-using-copy-into-to-load-data",
+ "bronze": "bronze/databricks-docs-de-associate/Get started using COPY INTO to load data.md",
+ "bronze_sha1": "7584a8b7e037",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "0af9c332ac7b"
+  },
+  "s1": {
+   "start": 28,
+   "end": 31,
+   "sha1": "f0c511809ecd"
+  },
+  "s2": {
+   "start": 32,
+   "end": 109,
+   "sha1": "490d33d7eca9"
+  },
+  "s3": {
+   "start": 110,
+   "end": 245,
+   "sha1": "dca7b625f834"
+  },
+  "s4": {
+   "start": 246,
+   "end": 249,
+   "sha1": "960aa1d4fdf0"
+  },
+  "s5": {
+   "start": 250,
+   "end": 254,
+   "sha1": "88a60e412789"
+  }
+ }
+}

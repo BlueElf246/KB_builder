@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "don-t-forget-to-connect-improving-rag-with-graph-based-reranking",
+ "bronze": "bronze/graphrag-retrieval-strategies/Don't Forget to Connect! Improving RAG with Graph-based Reranking.md",
+ "bronze_sha1": "33f947064094",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 15,
+   "sha1": "7fba08aa07d4"
+  },
+  "s1": {
+   "start": 16,
+   "end": 18,
+   "sha1": "2f8c190d220d"
+  }
+ }
+}

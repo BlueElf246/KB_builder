@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-sql-warehouse-sizing-scaling-and-queuing-behavior",
+ "bronze": "bronze/databricks-docs-de-associate/SQL warehouse sizing, scaling, and queuing behavior.md",
+ "bronze_sha1": "52510359c064",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "9390ddf86984"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "124bbf513ad9"
+  },
+  "s2": {
+   "start": 19,
+   "end": 34,
+   "sha1": "b420f15e5553"
+  },
+  "s3": {
+   "start": 35,
+   "end": 47,
+   "sha1": "4ae547180448"
+  },
+  "s4": {
+   "start": 48,
+   "end": 55,
+   "sha1": "71f0b5f74eb0"
+  },
+  "s5": {
+   "start": 56,
+   "end": 63,
+   "sha1": "32ee1bc5e914"
+  },
+  "s6": {
+   "start": 64,
+   "end": 67,
+   "sha1": "ec26510d906a"
+  },
+  "s7": {
+   "start": 68,
+   "end": 89,
+   "sha1": "9d3565bfb760"
+  },
+  "s8": {
+   "start": 90,
+   "end": 96,
+   "sha1": "1a9285f5775a"
+  },
+  "s9": {
+   "start": 97,
+   "end": 109,
+   "sha1": "93843042d91f"
+  }
+ }
+}

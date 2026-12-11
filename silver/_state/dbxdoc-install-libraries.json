@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-install-libraries",
+ "bronze": "bronze/databricks-docs-de-associate/Install libraries.md",
+ "bronze_sha1": "be0ed24870c7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "ddb99499a4e7"
+  },
+  "s1": {
+   "start": 20,
+   "end": 40,
+   "sha1": "92be02c2d507"
+  },
+  "s2": {
+   "start": 41,
+   "end": 55,
+   "sha1": "588d344a5490"
+  },
+  "s3": {
+   "start": 56,
+   "end": 72,
+   "sha1": "2d0b5de0d95e"
+  },
+  "s4": {
+   "start": 73,
+   "end": 89,
+   "sha1": "05cf4e02c253"
+  },
+  "s5": {
+   "start": 90,
+   "end": 97,
+   "sha1": "61e23226c84f"
+  },
+  "s6": {
+   "start": 98,
+   "end": 105,
+   "sha1": "aa7e7448c9d1"
+  },
+  "s7": {
+   "start": 106,
+   "end": 118,
+   "sha1": "c81c2b412ed9"
+  },
+  "s8": {
+   "start": 119,
+   "end": 131,
+   "sha1": "1a5e0dc3690a"
+  },
+  "s9": {
+   "start": 132,
+   "end": 148,
+   "sha1": "b69a41b09894"
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-common-data-loading-patterns-using-copy-into",
+ "bronze": "bronze/databricks-docs-de-associate/Common data loading patterns using COPY INTO.md",
+ "bronze_sha1": "9cb520754e8b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "06f64f75f99a"
+  },
+  "s1": {
+   "start": 19,
+   "end": 31,
+   "sha1": "b4461c05f906"
+  },
+  "s2": {
+   "start": 32,
+   "end": 48,
+   "sha1": "6720661da8be"
+  },
+  "s3": {
+   "start": 49,
+   "end": 59,
+   "sha1": "95343cd28e91"
+  },
+  "s4": {
+   "start": 60,
+   "end": 80,
+   "sha1": "6832fe2fcf6f"
+  },
+  "s5": {
+   "start": 81,
+   "end": 84,
+   "sha1": "a66fb0054738"
+  },
+  "s6": {
+   "start": 85,
+   "end": 105,
+   "sha1": "e9e0f637025c"
+  },
+  "s7": {
+   "start": 106,
+   "end": 123,
+   "sha1": "450b9ed6b626"
+  },
+  "s8": {
+   "start": 124,
+   "end": 141,
+   "sha1": "8a4aa8166a13"
+  }
+ }
+}

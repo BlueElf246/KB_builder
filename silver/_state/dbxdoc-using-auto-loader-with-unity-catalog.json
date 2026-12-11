@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-using-auto-loader-with-unity-catalog",
+ "bronze": "bronze/databricks-docs-de-associate/Using Auto Loader with Unity Catalog.md",
+ "bronze_sha1": "274cf233617a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "b50a312a1b3a"
+  },
+  "s1": {
+   "start": 20,
+   "end": 23,
+   "sha1": "240c26bc35a4"
+  },
+  "s2": {
+   "start": 24,
+   "end": 32,
+   "sha1": "869b691aa3e7"
+  },
+  "s3": {
+   "start": 33,
+   "end": 64,
+   "sha1": "1793b9931b7d"
+  },
+  "s4": {
+   "start": 65,
+   "end": 91,
+   "sha1": "1afa322f1625"
+  }
+ }
+}

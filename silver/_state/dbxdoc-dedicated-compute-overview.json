@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-dedicated-compute-overview",
+ "bronze": "bronze/databricks-docs-de-associate/Dedicated compute overview.md",
+ "bronze_sha1": "f795320c268b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "b686e5ce2678"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "da6bde95233a"
+  },
+  "s2": {
+   "start": 19,
+   "end": 24,
+   "sha1": "5664274aa845"
+  },
+  "s3": {
+   "start": 25,
+   "end": 35,
+   "sha1": "8bf3e0cd0b54"
+  },
+  "s4": {
+   "start": 36,
+   "end": 44,
+   "sha1": "599a7cfc2359"
+  },
+  "s5": {
+   "start": 45,
+   "end": 47,
+   "sha1": "e08f77c6440d"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "advanced-retriever-techniques-to-improve-your-rags",
+ "bronze": "bronze/Advanced Retriever Techniques to Improve Your RAGs.md",
+ "bronze_sha1": "8d8f7d522008",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 15,
+   "sha1": "a9729e247301"
+  },
+  "s2": {
+   "start": 16,
+   "end": 21,
+   "sha1": "f31c0d9afbf7"
+  },
+  "s3": {
+   "start": 22,
+   "end": 75,
+   "sha1": "69bb324c6111"
+  },
+  "s4": {
+   "start": 76,
+   "end": 147,
+   "sha1": "4efb235fa3c9"
+  },
+  "s5": {
+   "start": 148,
+   "end": 265,
+   "sha1": "2c84023f66b7"
+  },
+  "s6": {
+   "start": 266,
+   "end": 373,
+   "sha1": "06d0c55e0b82"
+  },
+  "s7": {
+   "start": 374,
+   "end": 404,
+   "sha1": "a2239862ad46"
+  },
+  "s8": {
+   "start": 405,
+   "end": 420,
+   "sha1": "08b74b588f7b"
+  },
+  "s9": {
+   "start": 421,
+   "end": 531,
+   "sha1": "378db48f531d"
+  },
+  "s10": {
+   "start": 532,
+   "end": 629,
+   "sha1": "31faf28f8e0d"
+  },
+  "s11": {
+   "start": 630,
+   "end": 648,
+   "sha1": "8dbc3fbb0639"
+  }
+ }
+}

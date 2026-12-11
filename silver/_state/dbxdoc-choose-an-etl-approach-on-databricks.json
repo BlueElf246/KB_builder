@@ -1,0 +1,25 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-choose-an-etl-approach-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Choose an ETL approach on Databricks.md",
+ "bronze_sha1": "55d92987720f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "9b6de5c9c6f2"
+  },
+  "s1": {
+   "start": 15,
+   "end": 25,
+   "sha1": "d51f658e41b6"
+  },
+  "s2": {
+   "start": 26,
+   "end": 32,
+   "sha1": "c2bf375f6603"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-aggregate-data-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Aggregate data on Databricks.md",
+ "bronze_sha1": "df960764fa5a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "025b9d808c8c"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "ef27f910571f"
+  },
+  "s2": {
+   "start": 23,
+   "end": 32,
+   "sha1": "7cda4b5382ed"
+  },
+  "s3": {
+   "start": 33,
+   "end": 36,
+   "sha1": "7feb4ea12250"
+  },
+  "s4": {
+   "start": 37,
+   "end": 50,
+   "sha1": "9556cfbf7453"
+  },
+  "s5": {
+   "start": 51,
+   "end": 53,
+   "sha1": "1d5317559113"
+  }
+ }
+}

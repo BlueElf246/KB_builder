@@ -1,0 +1,19 @@
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2078_956)">
+<path d="M136.8 71.3799C136.8 65.8299 122.07 61.3199 103.91 61.3199C85.75 61.3199 71.02 65.8199 71.02 71.3799" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M136.8 89.6799C136.8 95.2299 122.07 99.7399 103.91 99.7399C85.75 99.7399 71.02 95.2399 71.02 89.6799" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M136.8 89.68V71.37C136.8 76.92 122.07 81.43 103.91 81.43C85.75 81.43 71.02 76.93 71.02 71.37" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M98.6501 23.78C98.6501 18.81 94.6201 14.78 89.6501 14.78H19.9801V28.28H12.8501" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M12.8501 112.27H19.9801V125.77" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M12.8501 39.92H19.9801V100.63H12.8501" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M12.8501 28.28H19.9801V14.78H89.6501C94.6201 14.78 98.6501 18.81 98.6501 23.78V54" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M12.8501 112.27H19.9801V125.77H71.0201C71.0201 131.32 85.7501 135.83 103.91 135.83C122.07 135.83 136.8 131.33 136.8 125.77V107.46C136.8 113.01 122.07 117.52 103.91 117.52C85.7501 117.52 71.0201 113.02 71.0201 107.46V89.6801" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M34.25 39.92H83.75" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+<path d="M34.25 54H83.75" stroke="#FF5F46" stroke-width="3" stroke-miterlimit="3" stroke-linecap="square"/>
+</g>
+<defs>
+<clipPath id="clip0_2078_956">
+<rect width="150" height="150" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-standard-compute-overview",
+ "bronze": "bronze/databricks-docs-de-associate/Standard compute overview.md",
+ "bronze_sha1": "02f847a7569f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "ca11ab44d08b"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "146f731f9f56"
+  },
+  "s2": {
+   "start": 21,
+   "end": 26,
+   "sha1": "5664274aa845"
+  },
+  "s3": {
+   "start": 27,
+   "end": 37,
+   "sha1": "8109762798df"
+  },
+  "s4": {
+   "start": 38,
+   "end": 46,
+   "sha1": "e277dcd4cb1b"
+  },
+  "s5": {
+   "start": 47,
+   "end": 51,
+   "sha1": "42fc1316f3e6"
+  }
+ }
+}

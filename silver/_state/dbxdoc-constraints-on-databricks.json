@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-constraints-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Constraints on Databricks.md",
+ "bronze_sha1": "cc4e7f600ff8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "ea288a807b91"
+  },
+  "s1": {
+   "start": 22,
+   "end": 31,
+   "sha1": "7cf24d35f207"
+  },
+  "s2": {
+   "start": 32,
+   "end": 57,
+   "sha1": "0fab915f3fb8"
+  },
+  "s3": {
+   "start": 58,
+   "end": 69,
+   "sha1": "6f107edac612"
+  },
+  "s4": {
+   "start": 70,
+   "end": 80,
+   "sha1": "22a8796a5035"
+  },
+  "s5": {
+   "start": 81,
+   "end": 92,
+   "sha1": "981aaea26c6d"
+  },
+  "s6": {
+   "start": 93,
+   "end": 98,
+   "sha1": "150c73dab0e5"
+  },
+  "s7": {
+   "start": 99,
+   "end": 107,
+   "sha1": "36eeb9bcaef2"
+  },
+  "s8": {
+   "start": 108,
+   "end": 134,
+   "sha1": "6e9bb1b33481"
+  },
+  "s9": {
+   "start": 135,
+   "end": 148,
+   "sha1": "61acb6cebcef"
+  },
+  "s10": {
+   "start": 149,
+   "end": 155,
+   "sha1": "3ca6e2c76e24"
+  }
+ }
+}

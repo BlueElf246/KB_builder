@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-manually-apply-row-filters-and-column-masks",
+ "bronze": "bronze/databricks-docs-de-associate/Manually apply row filters and column masks.md",
+ "bronze_sha1": "4a6ff656d762",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "3f2364b3289a"
+  },
+  "s1": {
+   "start": 17,
+   "end": 47,
+   "sha1": "6c5ee60cd014"
+  },
+  "s2": {
+   "start": 48,
+   "end": 111,
+   "sha1": "a01e1ff701f9"
+  },
+  "s3": {
+   "start": 112,
+   "end": 142,
+   "sha1": "5252f0b5eb94"
+  },
+  "s4": {
+   "start": 143,
+   "end": 206,
+   "sha1": "4e420fd5ecc9"
+  },
+  "s5": {
+   "start": 207,
+   "end": 251,
+   "sha1": "3312b8631d33"
+  },
+  "s6": {
+   "start": 252,
+   "end": 287,
+   "sha1": "733ca6b883f3"
+  },
+  "s7": {
+   "start": 288,
+   "end": 348,
+   "sha1": "9aaebe18882a"
+  },
+  "s8": {
+   "start": 349,
+   "end": 408,
+   "sha1": "b32673ef12b0"
+  },
+  "s9": {
+   "start": 409,
+   "end": 420,
+   "sha1": "74803c578c9b"
+  },
+  "s10": {
+   "start": 421,
+   "end": 503,
+   "sha1": "2a2316e00305"
+  }
+ }
+}

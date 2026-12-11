@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-what-are-declarative-automation-bundles",
+ "bronze": "bronze/databricks-docs-de-associate/What are Declarative Automation Bundles.md",
+ "bronze_sha1": "e1596af8ecee",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 26,
+   "sha1": "af61fc25fbba"
+  },
+  "s1": {
+   "start": 27,
+   "end": 32,
+   "sha1": "bd3211214920"
+  },
+  "s2": {
+   "start": 33,
+   "end": 43,
+   "sha1": "3be91242d812"
+  },
+  "s3": {
+   "start": 44,
+   "end": 51,
+   "sha1": "8a8f26aaca48"
+  },
+  "s4": {
+   "start": 52,
+   "end": 68,
+   "sha1": "bb7953fcd1fc"
+  },
+  "s5": {
+   "start": 69,
+   "end": 81,
+   "sha1": "38cf9de4d0c4"
+  },
+  "s6": {
+   "start": 82,
+   "end": 92,
+   "sha1": "4ab284698970"
+  }
+ }
+}

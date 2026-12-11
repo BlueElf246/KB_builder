@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-auto-loader-streams-in-directory-listing-mode",
+ "bronze": "bronze/databricks-docs-de-associate/Configure Auto Loader streams in directory listing mode.md",
+ "bronze_sha1": "db161ed4b5a8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "41b1f3131b99"
+  },
+  "s1": {
+   "start": 22,
+   "end": 37,
+   "sha1": "3c924e38c88f"
+  },
+  "s2": {
+   "start": 38,
+   "end": 51,
+   "sha1": "278b8cc14949"
+  },
+  "s3": {
+   "start": 52,
+   "end": 57,
+   "sha1": "1bc683fadd93"
+  },
+  "s4": {
+   "start": 58,
+   "end": 76,
+   "sha1": "908dea84d84b"
+  },
+  "s5": {
+   "start": 77,
+   "end": 101,
+   "sha1": "1794f5dc13fb"
+  },
+  "s6": {
+   "start": 102,
+   "end": 110,
+   "sha1": "14d79c2c0dc6"
+  },
+  "s7": {
+   "start": 111,
+   "end": 114,
+   "sha1": "1d8d0520b8ed"
+  }
+ }
+}

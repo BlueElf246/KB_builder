@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-dropduplicates",
+ "bronze": "bronze/databricks-docs-de-associate/dropDuplicates.md",
+ "bronze_sha1": "a5d93b30ac4d",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "3394842c2524"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "36e42e1204db"
+  },
+  "s2": {
+   "start": 21,
+   "end": 26,
+   "sha1": "93c0b2469984"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "e588d99c752e"
+  },
+  "s4": {
+   "start": 31,
+   "end": 34,
+   "sha1": "fc5ae19ff56b"
+  },
+  "s5": {
+   "start": 35,
+   "end": 59,
+   "sha1": "1ae768353e42"
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "sdd-wms-audit-research",
+ "bronze": "bronze/sdd-wms-audit-trail/sdd-wms-audit-research.md",
+ "bronze_sha1": "1124efd9347b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 6,
+   "sha1": "48a29dbf44ae"
+  },
+  "s2": {
+   "start": 7,
+   "end": 21,
+   "sha1": "31cdbdbc5924"
+  },
+  "s3": {
+   "start": 22,
+   "end": 34,
+   "sha1": "74b7ece4e754"
+  },
+  "s4": {
+   "start": 35,
+   "end": 46,
+   "sha1": "f4c265df2a1b"
+  },
+  "s5": {
+   "start": 47,
+   "end": 63,
+   "sha1": "d2cf287d40b4"
+  },
+  "s6": {
+   "start": 64,
+   "end": 73,
+   "sha1": "3851439bf87c"
+  },
+  "s7": {
+   "start": 74,
+   "end": 86,
+   "sha1": "d5be7961e704"
+  },
+  "s8": {
+   "start": 87,
+   "end": 100,
+   "sha1": "08ee1e02b360"
+  },
+  "s9": {
+   "start": 101,
+   "end": 109,
+   "sha1": "e100bc34568b"
+  },
+  "s10": {
+   "start": 110,
+   "end": 117,
+   "sha1": "4b60409928ff"
+  },
+  "s11": {
+   "start": 118,
+   "end": 125,
+   "sha1": "20e72ff8324a"
+  },
+  "s12": {
+   "start": 126,
+   "end": 133,
+   "sha1": "39f2e73bd3e3"
+  },
+  "s13": {
+   "start": 134,
+   "end": 145,
+   "sha1": "593c3f3654b8"
+  }
+ }
+}

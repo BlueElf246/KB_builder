@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-structured-streaming-trigger-intervals",
+ "bronze": "bronze/databricks-docs-de-associate/Configure Structured Streaming trigger intervals.md",
+ "bronze_sha1": "2ca03b0c7fdc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "1a8329a79f1f"
+  },
+  "s1": {
+   "start": 20,
+   "end": 38,
+   "sha1": "f5b52b7668eb"
+  },
+  "s2": {
+   "start": 39,
+   "end": 44,
+   "sha1": "c654b942ec7b"
+  },
+  "s3": {
+   "start": 45,
+   "end": 51,
+   "sha1": "1e2355c337f3"
+  },
+  "s4": {
+   "start": 52,
+   "end": 64,
+   "sha1": "64ce92a99d68"
+  },
+  "s5": {
+   "start": 65,
+   "end": 73,
+   "sha1": "c77190a73e90"
+  },
+  "s6": {
+   "start": 74,
+   "end": 79,
+   "sha1": "52c22500ea5e"
+  },
+  "s7": {
+   "start": 80,
+   "end": 83,
+   "sha1": "cd81758b4eec"
+  },
+  "s8": {
+   "start": 84,
+   "end": 90,
+   "sha1": "68d1298bbf34"
+  },
+  "s9": {
+   "start": 91,
+   "end": 95,
+   "sha1": "e0a3351a3e4c"
+  }
+ }
+}

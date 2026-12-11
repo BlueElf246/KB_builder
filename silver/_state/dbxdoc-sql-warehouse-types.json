@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-sql-warehouse-types",
+ "bronze": "bronze/databricks-docs-de-associate/SQL warehouse types.md",
+ "bronze_sha1": "fb47abc25de0",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "87cb79bec275"
+  },
+  "s1": {
+   "start": 17,
+   "end": 34,
+   "sha1": "d62ea8353c44"
+  },
+  "s2": {
+   "start": 35,
+   "end": 38,
+   "sha1": "a5178044c009"
+  },
+  "s3": {
+   "start": 39,
+   "end": 58,
+   "sha1": "e295ba804dd3"
+  },
+  "s4": {
+   "start": 59,
+   "end": 67,
+   "sha1": "ee124c3ff910"
+  },
+  "s5": {
+   "start": 68,
+   "end": 76,
+   "sha1": "0fceb30e5e97"
+  },
+  "s6": {
+   "start": 77,
+   "end": 85,
+   "sha1": "8938c55f2738"
+  },
+  "s7": {
+   "start": 86,
+   "end": 89,
+   "sha1": "9905a2efe140"
+  },
+  "s8": {
+   "start": 90,
+   "end": 105,
+   "sha1": "3b6342c732c9"
+  }
+ }
+}

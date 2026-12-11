@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-is-account-group-member-function",
+ "bronze": "bronze/databricks-docs-de-associate/is_account_group_member function.md",
+ "bronze_sha1": "884be591753e",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "50cefc088ac1"
+  },
+  "s1": {
+   "start": 17,
+   "end": 22,
+   "sha1": "a29494679bb5"
+  },
+  "s2": {
+   "start": 23,
+   "end": 26,
+   "sha1": "788d1313443f"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "ece3de70b62f"
+  },
+  "s4": {
+   "start": 31,
+   "end": 40,
+   "sha1": "348cb6c95cc5"
+  },
+  "s5": {
+   "start": 41,
+   "end": 45,
+   "sha1": "0102907aa6da"
+  }
+ }
+}

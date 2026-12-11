@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "graph-retrieval-augmented-generation-a-survey",
+ "bronze": "bronze/graphrag-retrieval-strategies/Graph Retrieval-Augmented Generation A Survey.md",
+ "bronze_sha1": "ef0ac367f473",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 15,
+   "sha1": "37d75f92a6c0"
+  },
+  "s1": {
+   "start": 16,
+   "end": 18,
+   "sha1": "543e74b91f72"
+  }
+ }
+}

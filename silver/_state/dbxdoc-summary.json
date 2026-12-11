@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-summary",
+ "bronze": "bronze/databricks-docs-de-associate/summary.md",
+ "bronze_sha1": "1415fffc5396",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "0ad7f4b87895"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "e37d0d488a6f"
+  },
+  "s2": {
+   "start": 21,
+   "end": 26,
+   "sha1": "03446bd2df7b"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "888e997dcccb"
+  },
+  "s4": {
+   "start": 31,
+   "end": 34,
+   "sha1": "95da8c7d1209"
+  },
+  "s5": {
+   "start": 35,
+   "end": 66,
+   "sha1": "f8c37bc1b58b"
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-securable-objects-reference",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog securable objects reference.md",
+ "bronze_sha1": "ef729164f274",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "e2921f900ddb"
+  },
+  "s1": {
+   "start": 15,
+   "end": 58,
+   "sha1": "b95ce9588552"
+  },
+  "s2": {
+   "start": 59,
+   "end": 70,
+   "sha1": "8e20ae109efb"
+  },
+  "s3": {
+   "start": 71,
+   "end": 87,
+   "sha1": "12d3950cfd27"
+  },
+  "s4": {
+   "start": 88,
+   "end": 102,
+   "sha1": "0a63a9d63eb7"
+  },
+  "s5": {
+   "start": 103,
+   "end": 120,
+   "sha1": "3de3ce549aeb"
+  },
+  "s6": {
+   "start": 121,
+   "end": 133,
+   "sha1": "96576314ddc6"
+  },
+  "s7": {
+   "start": 134,
+   "end": 141,
+   "sha1": "5d318c7efb08"
+  },
+  "s8": {
+   "start": 142,
+   "end": 149,
+   "sha1": "5641f08ed090"
+  },
+  "s9": {
+   "start": 150,
+   "end": 168,
+   "sha1": "8e87f270fc0d"
+  },
+  "s10": {
+   "start": 169,
+   "end": 185,
+   "sha1": "4911bfa1f03a"
+  },
+  "s11": {
+   "start": 186,
+   "end": 201,
+   "sha1": "90ad6308b385"
+  },
+  "s12": {
+   "start": 202,
+   "end": 214,
+   "sha1": "f17b3e7853ef"
+  },
+  "s13": {
+   "start": 215,
+   "end": 233,
+   "sha1": "d9063c2a5292"
+  },
+  "s14": {
+   "start": 234,
+   "end": 247,
+   "sha1": "f74d8e3d8851"
+  },
+  "s15": {
+   "start": 248,
+   "end": 264,
+   "sha1": "042bfb7776dd"
+  },
+  "s16": {
+   "start": 265,
+   "end": 274,
+   "sha1": "ae8973c1491c"
+  },
+  "s17": {
+   "start": 275,
+   "end": 284,
+   "sha1": "aa39c20c3801"
+  },
+  "s18": {
+   "start": 285,
+   "end": 292,
+   "sha1": "66f90491af03"
+  },
+  "s19": {
+   "start": 293,
+   "end": 302,
+   "sha1": "0b5fa51b131c"
+  },
+  "s20": {
+   "start": 303,
+   "end": 318,
+   "sha1": "a191604e6e4b"
+  },
+  "s21": {
+   "start": 319,
+   "end": 326,
+   "sha1": "89e2faa688b8"
+  },
+  "s22": {
+   "start": 327,
+   "end": 334,
+   "sha1": "e8e3a76e3e86"
+  },
+  "s23": {
+   "start": 335,
+   "end": 342,
+   "sha1": "4fc213bdea4f"
+  },
+  "s24": {
+   "start": 343,
+   "end": 351,
+   "sha1": "656cca041b24"
+  }
+ }
+}

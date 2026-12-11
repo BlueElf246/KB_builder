@@ -1,0 +1,115 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-choose-a-performance-mode-for-serverless-jobs-and-pipelines",
+ "bronze": "bronze/databricks-docs-de-associate/Choose a performance mode for serverless jobs and pipelines.md",
+ "bronze_sha1": "aa60ca24a3d4",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 24,
+   "sha1": "f7ae340ef0a6"
+  },
+  "s1": {
+   "start": 25,
+   "end": 39,
+   "sha1": "31c9fdeb4fe0"
+  },
+  "s2": {
+   "start": 40,
+   "end": 64,
+   "sha1": "a7f3c5345485"
+  },
+  "s3": {
+   "start": 65,
+   "end": 75,
+   "sha1": "b1c15dc78810"
+  },
+  "s4": {
+   "start": 76,
+   "end": 95,
+   "sha1": "2f69a5cd7316"
+  },
+  "s5": {
+   "start": 96,
+   "end": 224,
+   "sha1": "7b9f848b3bd3"
+  },
+  "s6": {
+   "start": 225,
+   "end": 247,
+   "sha1": "6307985aa2dd"
+  },
+  "s7": {
+   "start": 248,
+   "end": 255,
+   "sha1": "6dc3b9c061b6"
+  },
+  "s8": {
+   "start": 256,
+   "end": 259,
+   "sha1": "216ae3d28cb0"
+  },
+  "s9": {
+   "start": 260,
+   "end": 296,
+   "sha1": "b08eb44cbbc5"
+  },
+  "s10": {
+   "start": 297,
+   "end": 322,
+   "sha1": "fe0344c04b67"
+  },
+  "s11": {
+   "start": 323,
+   "end": 324,
+   "sha1": "6c377f8d53ef"
+  },
+  "s12": {
+   "start": 325,
+   "end": 328,
+   "sha1": "09ead0aca837"
+  },
+  "s13": {
+   "start": 329,
+   "end": 332,
+   "sha1": "4309da2be86d"
+  },
+  "s14": {
+   "start": 333,
+   "end": 336,
+   "sha1": "5dac5449dc0b"
+  },
+  "s15": {
+   "start": 337,
+   "end": 340,
+   "sha1": "104cc923158c"
+  },
+  "s16": {
+   "start": 341,
+   "end": 344,
+   "sha1": "416a8df2831c"
+  },
+  "s17": {
+   "start": 345,
+   "end": 348,
+   "sha1": "a836576898a1"
+  },
+  "s18": {
+   "start": 349,
+   "end": 352,
+   "sha1": "3231409cd490"
+  },
+  "s19": {
+   "start": 353,
+   "end": 356,
+   "sha1": "a27f617e44a0"
+  },
+  "s20": {
+   "start": 357,
+   "end": 363,
+   "sha1": "1c8b50fa8d09"
+  }
+ }
+}

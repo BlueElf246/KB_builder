@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-clean-and-validate-data-with-batch-or-stream-processing",
+ "bronze": "bronze/databricks-docs-de-associate/Clean and validate data with batch or stream processing.md",
+ "bronze_sha1": "4e4dac2e7492",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "e294c4bd226b"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "118b7f491c4f"
+  },
+  "s2": {
+   "start": 23,
+   "end": 34,
+   "sha1": "8ba728b8c6f1"
+  },
+  "s3": {
+   "start": 35,
+   "end": 38,
+   "sha1": "06aa1cf55b00"
+  },
+  "s4": {
+   "start": 39,
+   "end": 52,
+   "sha1": "9fb5a24be2c9"
+  },
+  "s5": {
+   "start": 53,
+   "end": 66,
+   "sha1": "58a5901adc1a"
+  },
+  "s6": {
+   "start": 67,
+   "end": 70,
+   "sha1": "8fdbffb91a87"
+  },
+  "s7": {
+   "start": 71,
+   "end": 74,
+   "sha1": "ccbb7a9ac7c9"
+  },
+  "s8": {
+   "start": 75,
+   "end": 84,
+   "sha1": "dda66d921b15"
+  },
+  "s9": {
+   "start": 85,
+   "end": 117,
+   "sha1": "cb9a3af06134"
+  }
+ }
+}

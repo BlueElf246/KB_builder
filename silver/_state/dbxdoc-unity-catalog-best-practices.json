@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-best-practices",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog best practices.md",
+ "bronze_sha1": "0da15190718b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "49b9bf9c988d"
+  },
+  "s1": {
+   "start": 15,
+   "end": 30,
+   "sha1": "877499a5084d"
+  },
+  "s2": {
+   "start": 31,
+   "end": 41,
+   "sha1": "35adce3a2423"
+  },
+  "s3": {
+   "start": 42,
+   "end": 71,
+   "sha1": "1f0ee315fccc"
+  },
+  "s4": {
+   "start": 72,
+   "end": 82,
+   "sha1": "7a07a9e415f5"
+  },
+  "s5": {
+   "start": 83,
+   "end": 95,
+   "sha1": "307d876af92e"
+  },
+  "s6": {
+   "start": 96,
+   "end": 108,
+   "sha1": "70c5b4ab9b6b"
+  },
+  "s7": {
+   "start": 109,
+   "end": 142,
+   "sha1": "4769b103a323"
+  },
+  "s8": {
+   "start": 143,
+   "end": 168,
+   "sha1": "2ac4e7c39044"
+  },
+  "s9": {
+   "start": 169,
+   "end": 197,
+   "sha1": "48cd8d8a69d0"
+  },
+  "s10": {
+   "start": 198,
+   "end": 201,
+   "sha1": "498dbee084dc"
+  },
+  "s11": {
+   "start": 202,
+   "end": 216,
+   "sha1": "df6a79867882"
+  },
+  "s12": {
+   "start": 217,
+   "end": 224,
+   "sha1": "4cd57cc8a0d9"
+  },
+  "s13": {
+   "start": 225,
+   "end": 233,
+   "sha1": "0f296aee0137"
+  }
+ }
+}

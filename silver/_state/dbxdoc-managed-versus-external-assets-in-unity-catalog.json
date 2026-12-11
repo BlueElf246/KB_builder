@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-managed-versus-external-assets-in-unity-catalog",
+ "bronze": "bronze/databricks-docs-de-associate/Managed versus external assets in Unity Catalog.md",
+ "bronze_sha1": "516139c1be3f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "1ffe05843629"
+  },
+  "s1": {
+   "start": 24,
+   "end": 34,
+   "sha1": "daa565d98de4"
+  },
+  "s2": {
+   "start": 35,
+   "end": 53,
+   "sha1": "dedb555c93dd"
+  },
+  "s3": {
+   "start": 54,
+   "end": 63,
+   "sha1": "2678e4fee82f"
+  },
+  "s4": {
+   "start": 64,
+   "end": 70,
+   "sha1": "c20fc998689f"
+  }
+ }
+}

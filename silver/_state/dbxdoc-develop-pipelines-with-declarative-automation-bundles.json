@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-develop-pipelines-with-declarative-automation-bundles",
+ "bronze": "bronze/databricks-docs-de-associate/Develop pipelines with Declarative Automation Bundles.md",
+ "bronze_sha1": "687831f976a0",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "08158ff8476b"
+  },
+  "s1": {
+   "start": 20,
+   "end": 26,
+   "sha1": "65864b58ad0d"
+  },
+  "s2": {
+   "start": 27,
+   "end": 32,
+   "sha1": "ce318b1c8e37"
+  },
+  "s3": {
+   "start": 33,
+   "end": 53,
+   "sha1": "ee544d67aa18"
+  },
+  "s4": {
+   "start": 54,
+   "end": 67,
+   "sha1": "b9b1e64f2857"
+  },
+  "s5": {
+   "start": 68,
+   "end": 102,
+   "sha1": "b081088e675a"
+  },
+  "s6": {
+   "start": 103,
+   "end": 112,
+   "sha1": "3a6dbd9251ae"
+  },
+  "s7": {
+   "start": 113,
+   "end": 136,
+   "sha1": "24ebeefb48fe"
+  },
+  "s8": {
+   "start": 137,
+   "end": 149,
+   "sha1": "cb3347212642"
+  },
+  "s9": {
+   "start": 150,
+   "end": 176,
+   "sha1": "927fe0c0e9d1"
+  },
+  "s10": {
+   "start": 177,
+   "end": 186,
+   "sha1": "ec838b941f7d"
+  }
+ }
+}

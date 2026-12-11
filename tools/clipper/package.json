@@ -1,0 +1,17 @@
+{
+  "name": "kb-clipper",
+  "private": true,
+  "type": "module",
+  "description": "Batch web clipper for research_space bronze/ (Obsidian Web Clipper-compatible front matter)",
+  "bin": { "kb-clip": "clip.mjs" },
+  "scripts": {
+    "postinstall": "node patch-defuddle.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "node check.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "defuddle": "0.19.6",
+    "jsdom": "31.0.1"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-databricks-cli",
+ "bronze": "bronze/databricks-docs-de-associate/Databricks CLI.md",
+ "bronze_sha1": "65e9a2009114",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "cbcab077d6ce"
+  },
+  "s1": {
+   "start": 22,
+   "end": 39,
+   "sha1": "ccae22d698b7"
+  },
+  "s2": {
+   "start": 40,
+   "end": 47,
+   "sha1": "2f5d8129b517"
+  },
+  "s3": {
+   "start": 48,
+   "end": 55,
+   "sha1": "2152b5531e81"
+  },
+  "s4": {
+   "start": 56,
+   "end": 63,
+   "sha1": "cefc98389d48"
+  }
+ }
+}

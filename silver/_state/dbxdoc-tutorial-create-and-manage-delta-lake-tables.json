@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-tutorial-create-and-manage-delta-lake-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Tutorial Create and manage Delta Lake tables.md",
+ "bronze_sha1": "2a4b3bcc4de0",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "11266813cf6c"
+  },
+  "s1": {
+   "start": 15,
+   "end": 45,
+   "sha1": "0b1913fd5984"
+  },
+  "s2": {
+   "start": 46,
+   "end": 180,
+   "sha1": "f78ecc96552e"
+  },
+  "s3": {
+   "start": 181,
+   "end": 317,
+   "sha1": "6117dcb906bb"
+  },
+  "s4": {
+   "start": 318,
+   "end": 341,
+   "sha1": "8f64d2e6880d"
+  },
+  "s5": {
+   "start": 342,
+   "end": 440,
+   "sha1": "e032cc53428e"
+  },
+  "s6": {
+   "start": 441,
+   "end": 514,
+   "sha1": "f3e8ccb4f26f"
+  },
+  "s7": {
+   "start": 515,
+   "end": 569,
+   "sha1": "ce87e10a416a"
+  },
+  "s8": {
+   "start": 570,
+   "end": 597,
+   "sha1": "539a3fa1aa97"
+  },
+  "s9": {
+   "start": 598,
+   "end": 691,
+   "sha1": "54705c6bdc07"
+  },
+  "s10": {
+   "start": 692,
+   "end": 722,
+   "sha1": "66746e3976ac"
+  },
+  "s11": {
+   "start": 723,
+   "end": 747,
+   "sha1": "f55bb1575955"
+  },
+  "s12": {
+   "start": 748,
+   "end": 777,
+   "sha1": "a1cc79c13a8e"
+  },
+  "s13": {
+   "start": 778,
+   "end": 782,
+   "sha1": "669fae89d8de"
+  }
+ }
+}

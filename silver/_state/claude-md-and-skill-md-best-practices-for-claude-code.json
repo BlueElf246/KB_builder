@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "claude-md-and-skill-md-best-practices-for-claude-code",
+ "bronze": "bronze/CLAUDE.md and SKILL.md Best Practices for Claude Code.md",
+ "bronze_sha1": "b46c2ec4ed75",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 41,
+   "sha1": "e391cb457d1d"
+  },
+  "s2": {
+   "start": 42,
+   "end": 89,
+   "sha1": "dab6406ce8b6"
+  },
+  "s3": {
+   "start": 90,
+   "end": 116,
+   "sha1": "a459d77878c6"
+  },
+  "s4": {
+   "start": 117,
+   "end": 146,
+   "sha1": "e489144b9ba1"
+  },
+  "s5": {
+   "start": 147,
+   "end": 163,
+   "sha1": "b3973dc0155b"
+  },
+  "s6": {
+   "start": 164,
+   "end": 207,
+   "sha1": "a042483703c4"
+  },
+  "s7": {
+   "start": 208,
+   "end": 235,
+   "sha1": "b4e54698a995"
+  },
+  "s8": {
+   "start": 236,
+   "end": 265,
+   "sha1": "a0c8aad3649c"
+  },
+  "s9": {
+   "start": 266,
+   "end": 300,
+   "sha1": "a57faa19c8ff"
+  },
+  "s10": {
+   "start": 301,
+   "end": 328,
+   "sha1": "c0cbe7487df5"
+  },
+  "s11": {
+   "start": 329,
+   "end": 358,
+   "sha1": "19f5a226aeab"
+  }
+ }
+}

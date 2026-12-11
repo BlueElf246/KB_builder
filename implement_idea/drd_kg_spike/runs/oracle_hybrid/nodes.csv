@@ -1,0 +1,144 @@
+﻿doc,node_id,type,name,text
+GORIC-2641_DRD_341382952,lc_poms_purchaseorder,TABLE,lc_poms_purchaseorder,
+GORIC-2641_DRD_341382952,lc_poms_purchaseorderdetails,TABLE,lc_poms_purchaseorderdetails,
+GORIC-2641_DRD_341382952,lc_poms_goodsreceiptpo,TABLE,lc_poms_goodsreceiptpo,
+GORIC-2641_DRD_341382952,lc_poms_goodsreceiptpodetails,TABLE,lc_poms_goodsreceiptpodetails,
+GORIC-2641_DRD_341382952,lc_dw.fact_purchase_order_transaction_flc,TABLE,fact_purchase_order_transaction_flc,
+GORIC-2641_DRD_341382952,lc_dw.fact_stockprice_grpo_grepo_transaction,TABLE,fact_stockprice_grpo_grepo_transaction,
+GORIC-2641_DRD_341382952,lc_dw.dim_vendor,TABLE,dim_vendor,
+GORIC-2641_DRD_341382952,lc_dw.dim_products_stockprice,TABLE,dim_products_stockprice,
+GORIC-2641_DRD_341382952,lc_dw.dim_shop,TABLE,dim_shop,
+GORIC-2641_DRD_341382952,lc_dw.dim_date,TABLE,dim_date,
+GORIC-2641_DRD_341382952,mrp_dw.config_adhoc,TABLE,config_adhoc,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime,TABLE,fact_supplier_delivery_leadtime,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline,TABLE,serv_supplier_leadtime_baseline,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.po_code,COLUMN,po_code,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.po_code,COLUMN,po_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_purchase_order_transaction_flc.po_detail_id,COLUMN,po_detail_id,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.po_detail_id,COLUMN,po_detail_id,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.root_po_code,COLUMN,root_po_code,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.root_po_code,COLUMN,root_po_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.supplier_code,COLUMN,supplier_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.supplier_name,COLUMN,supplier_name,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.supplier_acronym_name,COLUMN,supplier_acronym_name,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.warehouse_id,COLUMN,warehouse_id,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.warehouse_name,COLUMN,warehouse_name,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.sku_code,COLUMN,sku_code,
+GORIC-2641_DRD_341382952,lc_dw.dim_products_stockprice.industry_code,COLUMN,industry_code,
+GORIC-2641_DRD_341382952,lc_dw.dim_products_stockprice.industry_name,COLUMN,industry_name,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.grpo_code,COLUMN,grpo_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.po_created_date,COLUMN,po_created_date,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.po_created_date,COLUMN,po_created_date,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.expected_delivery_date,COLUMN,expected_delivery_date,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.actual_delivery_date,COLUMN,actual_delivery_date,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.received_qty,COLUMN,received_qty,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.lead_time_days,COLUMN,lead_time_days,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.po_type,COLUMN,po_type,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.po_type,COLUMN,po_type,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.delivery_status,COLUMN,delivery_status,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.etl_date,COLUMN,etl_date,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.etl_by,COLUMN,etl_by,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.checksums,COLUMN,checksums,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.Sku,COLUMN,Sku,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.SkuName,COLUMN,SkuName,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.CardCode,COLUMN,CardCode,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.CardName,COLUMN,CardName,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.ShopCode,COLUMN,ShopCode,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.ShopName,COLUMN,ShopName,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.IndustryCode,COLUMN,IndustryCode,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.LeadTimeSku,COLUMN,LeadTimeSku,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.PoCountSku,COLUMN,PoCountSku,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.LeadTimeIndustry,COLUMN,LeadTimeIndustry,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.PoCountIndustry,COLUMN,PoCountIndustry,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.LeadTimeSupplier,COLUMN,LeadTimeSupplier,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.PoCountSupplier,COLUMN,PoCountSupplier,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.EffectiveMonth,COLUMN,EffectiveMonth,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.SyncedAt,COLUMN,SyncedAt,
+GORIC-2641_DRD_341382952,lc_dw.fact_purchase_order_transaction_flc.parent_code,COLUMN,parent_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.parent_code,COLUMN,parent_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_purchase_order_transaction_flc.status,COLUMN,status,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.status,COLUMN,status,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.status,COLUMN,status,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.sku,COLUMN,sku,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.sku,COLUMN,sku,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.bill_to_shop_code,COLUMN,bill_to_shop_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.shop_code,COLUMN,shop_code,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.creation_time,COLUMN,creation_time,
+GORIC-2641_DRD_341382952,lc_dw.fact_stockprice_grpo_grepo_transaction.item_group_id,COLUMN,item_group_id,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.item_group_id,COLUMN,item_group_id,
+GORIC-2641_DRD_341382952,lc_dw.fact_stockprice_grpo_grepo_transaction.lot_number,COLUMN,lot_number,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.grpo_type,COLUMN,grpo_type,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.trans_date,COLUMN,trans_date,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.quantity_trans,COLUMN,quantity_trans,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.shop_type,COLUMN,shop_type,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.code,COLUMN,code,
+GORIC-2641_DRD_341382952,lc_dw.dim_date.day_of_week_name,COLUMN,day_of_week_name,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.day_of_week_name,COLUMN,day_of_week_name,
+GORIC-2641_DRD_341382952,lc_dw.dim_date.is_bo_holiday,COLUMN,is_bo_holiday,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.is_bo_holiday,COLUMN,is_bo_holiday,
+GORIC-2641_DRD_341382952,lc_dw.fact_purchase_order_transaction_flc.type,COLUMN,type,
+GORIC-2641_DRD_341382952,lc_dw.fact_stockprice_grpo_grepo_transaction.type,COLUMN,type,
+GORIC-2641_DRD_341382952,lc_dw.dim_vendor.type,COLUMN,type,
+GORIC-2641_DRD_341382952,lc_dw.dim_products_stockprice.type,COLUMN,type,
+GORIC-2641_DRD_341382952,mrp_dw.config_adhoc.type,COLUMN,type,
+GORIC-2641_DRD_341382952,lc_dw.fact_supplier_delivery_leadtime.type,COLUMN,type,
+GORIC-2641_DRD_341382952,lc_serving.serv_supplier_leadtime_baseline.type,COLUMN,type,
+GORIC-2641_DRD_341382952,B:18:7,BUSINESS,business,"PO header/detail (ngày PO, NCC, kho đặt, SKU, status, po_detail_id, parent_code)"
+GORIC-2641_DRD_341382952,B:19:10,BUSINESS,business,"Chứng từ nhập thực tế (GRPO) — ngày nhập, SL nhập, kho, item_group_id, lot_number"
+GORIC-2641_DRD_341382952,B:20:13,BUSINESS,business,Thông tin NCC
+GORIC-2641_DRD_341382952,B:21:16,BUSINESS,business,Thông tin SKU + ngành hàng
+GORIC-2641_DRD_341382952,B:22:20,BUSINESS,business,Thông tin kho tổng / điểm nhận hàng
+GORIC-2641_DRD_341382952,B:23:24,BUSINESS,business,Lịch ngày + cờ Chủ nhật (day_of_week_name) & nghỉ lễ (is_bo_holiday)
+GORIC-2641_DRD_341382952,B:24:27,BUSINESS,business,Danh sách NCC nội bộ loại trừ (type=24)
+GORIC-2641_DRD_341382952,B:25:60,BUSINESS,business,Lịch sử giao hàng NCC theo PO/phiếu nhập
+GORIC-2641_DRD_341382952,B:26:92,BUSINESS,business,3 cột leadtime P75 độc lập theo level (SKU/Ngành/NCC)
+GORIC-2641_DRD_341382952,B:28:103,BUSINESS,business,Mã PO
+GORIC-2641_DRD_341382952,B:29:111,BUSINESS,business,Dòng chi tiết PO (lần vận chuyển)
+GORIC-2641_DRD_341382952,B:30:128,BUSINESS,business,PO gốc của PO logic
+GORIC-2641_DRD_341382952,B:31:130,BUSINESS,business,Mã NCC
+GORIC-2641_DRD_341382952,B:50:131,BUSINESS,business,Mã NCC
+GORIC-2641_DRD_341382952,B:32:133,BUSINESS,business,Tên NCC
+GORIC-2641_DRD_341382952,B:51:134,BUSINESS,business,Tên NCC
+GORIC-2641_DRD_341382952,B:33:139,BUSINESS,business,Kho tổng (kho đặt hàng)
+GORIC-2641_DRD_341382952,B:34:141,BUSINESS,business,Tên kho tổng
+GORIC-2641_DRD_341382952,B:53:142,BUSINESS,business,Tên kho tổng
+GORIC-2641_DRD_341382952,B:35:146,BUSINESS,business,Mã SKU
+GORIC-2641_DRD_341382952,B:48:147,BUSINESS,business,Mã SKU
+GORIC-2641_DRD_341382952,B:36:149,BUSINESS,business,Ngành hàng
+GORIC-2641_DRD_341382952,B:37:155,BUSINESS,business,Mã chứng từ nhập
+GORIC-2641_DRD_341382952,B:38:159,BUSINESS,business,Ngày PO duyệt
+GORIC-2641_DRD_341382952,B:107:160,BUSINESS,business,Ngày PO duyệt
+GORIC-2641_DRD_341382952,B:39:163,BUSINESS,business,Ngày giao dự kiến cũ
+GORIC-2641_DRD_341382952,B:40:165,BUSINESS,business,Ngày nhập kho thực tế
+GORIC-2641_DRD_341382952,B:41:167,BUSINESS,business,SL thực nhận (đã SUM lô)
+GORIC-2641_DRD_341382952,B:42:170,BUSINESS,business,Số ngày lịch thô
+GORIC-2641_DRD_341382952,B:43:173,BUSINESS,business,Loại PO
+GORIC-2641_DRD_341382952,B:43:175,BUSINESS,business,trạng thái
+GORIC-2641_DRD_341382952,B:63:176,BUSINESS,business,trạng thái
+GORIC-2641_DRD_341382952,B:78:180,BUSINESS,business,trạng thái
+GORIC-2641_DRD_341382952,B:79:181,BUSINESS,business,trạng thái
+GORIC-2641_DRD_341382952,B:44:183,BUSINESS,business,Metadata
+GORIC-2641_DRD_341382952,F:68:188,FORMULA,formula,"root_po_code = COALESCE(cha, chính nó)"
+GORIC-2641_DRD_341382952,F:31:189,FORMULA,formula,"COALESCE(PO, GRPO)"
+GORIC-2641_DRD_341382952,F:33:190,FORMULA,formula,"COALESCE(bill_to_shop_code, shop_code)"
+GORIC-2641_DRD_341382952,F:63:191,FORMULA,formula,"COALESCE(bill_to_shop_code, shop_code)"
+GORIC-2641_DRD_341382952,F:39:192,FORMULA,formula,"theo PO gốc, nullable"
+GORIC-2641_DRD_341382952,F:40:193,FORMULA,formula,trans_date GRPO
+GORIC-2641_DRD_341382952,F:42:195,FORMULA,formula,actual − po_created (chưa trừ CN/lễ)
+GORIC-2641_DRD_341382952,B:48:198,BUSINESS,business,Mã SKU (5 ngành)
+GORIC-2641_DRD_341382952,B:49:200,BUSINESS,business,Tên sản phẩm
+GORIC-2641_DRD_341382952,B:52:210,BUSINESS,business,Kho tổng (80001/80002)
+GORIC-2641_DRD_341382952,B:54:216,BUSINESS,business,Mã ngành hàng
+GORIC-2641_DRD_341382952,B:55:223,BUSINESS,business,Leadtime theo SKU (Level 1: SKU+NCC+Kho)
+GORIC-2641_DRD_341382952,B:56:225,BUSINESS,business,Số PO logic mẫu Level 1
+GORIC-2641_DRD_341382952,B:57:230,BUSINESS,business,Leadtime theo Ngành (Level 2: NCC+Ngành+Kho)
+GORIC-2641_DRD_341382952,B:58:232,BUSINESS,business,Số PO logic mẫu Level 2
+GORIC-2641_DRD_341382952,B:59:236,BUSINESS,business,Leadtime theo NCC (Level 3: NCC+Kho)
+GORIC-2641_DRD_341382952,B:60:238,BUSINESS,business,Số PO logic mẫu Level 3
+GORIC-2641_DRD_341382952,B:61:240,BUSINESS,business,Tháng hiệu lực
+GORIC-2641_DRD_341382952,B:62:242,BUSINESS,business,Thời điểm job ghi
+GORIC-2641_DRD_341382952,B:54:243,BUSINESS,business,dùng cho LeadTimeIndustry
+GORIC-2641_DRD_341382952,B:113:244,BUSINESS,business,"simulation, chưa trả POMS"
+GORIC-2641_DRD_341382952,F:88:246,FORMULA,formula,"P75 theo (warehouse, supplier, sku)"
+GORIC-2641_DRD_341382952,F:89:247,FORMULA,formula,"P75 theo (warehouse, supplier, industry)"
+GORIC-2641_DRD_341382952,F:90:248,FORMULA,formula,"P75 theo (warehouse, supplier)"

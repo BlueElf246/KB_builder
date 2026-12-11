@@ -1,0 +1,130 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-update-table-schemas-with-schema-evolution",
+ "bronze": "bronze/databricks-docs-de-associate/Update table schemas with schema evolution.md",
+ "bronze_sha1": "c446ad7fffdf",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 26,
+   "sha1": "e2943b4180e9"
+  },
+  "s1": {
+   "start": 27,
+   "end": 30,
+   "sha1": "54785d0625a5"
+  },
+  "s2": {
+   "start": 31,
+   "end": 42,
+   "sha1": "892b61322958"
+  },
+  "s3": {
+   "start": 43,
+   "end": 90,
+   "sha1": "9212af193883"
+  },
+  "s4": {
+   "start": 91,
+   "end": 98,
+   "sha1": "b7fff93b824b"
+  },
+  "s5": {
+   "start": 99,
+   "end": 126,
+   "sha1": "deb298e1a3db"
+  },
+  "s6": {
+   "start": 127,
+   "end": 134,
+   "sha1": "83aa4b92ed55"
+  },
+  "s7": {
+   "start": 135,
+   "end": 164,
+   "sha1": "d21228cdfadd"
+  },
+  "s8": {
+   "start": 165,
+   "end": 174,
+   "sha1": "f71781b0a7fe"
+  },
+  "s9": {
+   "start": 175,
+   "end": 210,
+   "sha1": "08f8d896fa8e"
+  },
+  "s10": {
+   "start": 211,
+   "end": 232,
+   "sha1": "9769106b0295"
+  },
+  "s11": {
+   "start": 233,
+   "end": 260,
+   "sha1": "8250f4d421b0"
+  },
+  "s12": {
+   "start": 261,
+   "end": 275,
+   "sha1": "a8d2ac1b3c11"
+  },
+  "s13": {
+   "start": 276,
+   "end": 285,
+   "sha1": "6a0474217e61"
+  },
+  "s14": {
+   "start": 286,
+   "end": 300,
+   "sha1": "926ad88b2eec"
+  },
+  "s15": {
+   "start": 301,
+   "end": 327,
+   "sha1": "824285480eb5"
+  },
+  "s16": {
+   "start": 328,
+   "end": 345,
+   "sha1": "431bd380dcde"
+  },
+  "s17": {
+   "start": 346,
+   "end": 394,
+   "sha1": "4084008fe6ae"
+  },
+  "s18": {
+   "start": 395,
+   "end": 444,
+   "sha1": "efef060e579c"
+  },
+  "s19": {
+   "start": 445,
+   "end": 457,
+   "sha1": "8e9e6ac88dbd"
+  },
+  "s20": {
+   "start": 458,
+   "end": 465,
+   "sha1": "280e7112e217"
+  },
+  "s21": {
+   "start": 466,
+   "end": 474,
+   "sha1": "804212483437"
+  },
+  "s22": {
+   "start": 475,
+   "end": 506,
+   "sha1": "6898c0c9e8fe"
+  },
+  "s23": {
+   "start": 507,
+   "end": 518,
+   "sha1": "9de63d87213e"
+  }
+ }
+}

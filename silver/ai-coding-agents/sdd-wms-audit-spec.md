@@ -1,0 +1,37 @@
+---
+doc_id: sdd-wms-audit-spec
+title: "Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving"
+bronze: "bronze/sdd-wms-audit-trail/sdd-wms-audit-spec.md"
+bronze_sha1: 08c91cceaddf
+source_url: "file:///C:/Users/DatLM11/Documents/poc/specs/001-wms-audit-trail/spec.md"
+doc_type: note
+topic: ai-coding-agents
+topics_secondary: [drd-fpt-retail]
+language: vi
+indexed: 2026-11-26
+---
+
+# Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving
+
+Spec Spec Kit của feature 001-wms-audit-trail (GORIC-3687): 3 user story, 7 edge case, FR-001–FR-021 viết theo EARS cho fact, dim, view và vận hành, SC-001–SC-007, constitution check và câu hỏi mở. Đã cập nhật theo DRD v11 và template Excel 7 cột. Bản chụp từ repo `poc` ngày 2026-11-26, use-case áp dụng SDD (Spec Kit) cùng tháp niềm tin cho feature audit trail WMS.
+
+## Sections
+
+| id | section | lines | content | description | gold |
+| --- | --- | --- | --- | --- | --- |
+| s1 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving | L1-18 | prose, table | Đầu spec: nhánh `001-wms-audit-trail`, trạng thái Draft, đầu vào là 3 bảng fact/dim/view; bảng tài liệu nguồn gồm DRD GORIC-3687 v11, file Excel template 7 cột, design `lc-wms-audit-log` 1.1, NSC-4653 và constitution 1.1.0. | [[sdd-wms-audit-spec#Spec]] |
+| s2 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Thay đổi so với bản trước của spec (theo DRD v9–v11) | L19-30 | table | Bảng 7 thay đổi theo DRD v9–v11: nguồn đổi sang `lc_stg.lc_audit_log_audit_log`, template 7 cột, đổi giờ VN ở fact, fact còn 11 cột, Số chứng từ = `rootDoc.no` (Q11), Q1 định dạng giờ đã chốt, stg lưu UTC (Q8). | [[sdd-wms-audit-spec#Spec: Thay đổi so với bản trước của spec (theo DRD v9–v11)]] |
+| s3 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > User Scenarios & Testing *(mandatory)* | L31-32 | — | Nhóm kịch bản người dùng: 3 user story P1–P3 và các edge case. | [[sdd-wms-audit-spec#Spec: User Scenarios & Testing (mandatory)]] |
+| s4 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > User Scenarios & Testing *(mandatory)* > User Story 1 - Xem toàn bộ thao tác của một giao dịch theo số chứng từ (Priority: P1) | L33-49 | prose | User Story 1 (P1, MVP): QA tra mọi thao tác của một giao dịch theo số chứng từ, 7 cột template; 4 kịch bản chấp nhận (dòng REPRINT_LABEL ra `345-Lê Nguyễn Thanh Trúc`, `2026-12-01 10:00:00`; LCNB hiện Số YCĐC; in 2 lần ra 2 dòng; trùng giờ sắp theo `trace.seq`). | [[sdd-wms-audit-spec#Spec: User Story 1 - Xem toàn bộ thao tác của một giao dịch theo số chứng từ (Priority: P1)]] |
+| s5 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > User Scenarios & Testing *(mandatory)* > User Story 2 - Lọc theo luồng, thao tác, người, kho, khoảng thời gian (Priority: P2) | L50-64 | prose | User Story 2 (P2): lọc theo luồng, thao tác, người, kho, thời gian; lọc `warehouse_code` kèm tên kho; thao tác SYSTEM/JOB hiện `system`. | [[sdd-wms-audit-spec#Spec: User Story 2 - Lọc theo luồng, thao tác, người, kho, khoảng thời gian (Priority: P2)]] |
+| s6 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > User Scenarios & Testing *(mandatory)* > User Story 3 - Thao tác mới chưa có nhãn vẫn được ghi nhận (Priority: P3) | L65-78 | prose | User Story 3 (P3): cặp (`flow`, `action`) chưa có trong dim vẫn có dòng ở fact và view, hiện mã thô thay nhãn. | [[sdd-wms-audit-spec#Spec: User Story 3 - Thao tác mới chưa có nhãn vẫn được ghi nhận (Priority: P3)]] |
+| s7 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > User Scenarios & Testing *(mandatory)* > Edge Cases | L79-88 | prose | 7 edge case: Số chứng từ là chứng từ gốc nên LCNB hiện Số YCĐC; `rootDoc.no` rỗng (RISK-03, Q2); stg UTC nhưng nguồn A có thể gửi GMT+7 (RISK-02); kho không khớp; `schemaVersion` mới; key mới ở stg; cửa sổ rỗng. | [[sdd-wms-audit-spec#Spec: Edge Cases]] |
+| s8 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Requirements *(mandatory)* | L89-90 | — | Nhóm yêu cầu: functional requirements và key entities. | [[sdd-wms-audit-spec#Spec: Requirements (mandatory)]] |
+| s9 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Requirements *(mandatory)* > Functional Requirements | L91-149 | prose, table | FR-001–FR-021 viết theo EARS: fact (1 dòng/_id, lọc `ingestedAt [fromDate,toDate)`, trùng khóa thì báo lỗi C9, 11 cột, `from_utc_timestamp` sang `Asia/Ho_Chi_Minh`, upsert + checksum); dim (60 cặp, nhãn, `ref01_stt`, `is_bu_required`); view (bảng 7 cột template, cột lọc, sắp xếp, không bỏ dòng, không dùng `shop_type`, phân quyền kho Q3); vận hành (config_table, `load_table`, thứ tự chạy). | [[sdd-wms-audit-spec#Spec: Functional Requirements]] |
+| s10 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Requirements *(mandatory)* > Key Entities *(include if feature involves data)* | L150-166 | prose, table | Key entities: thao tác (fact), loại thao tác (dim), kho `lc_dw.dim_warehouse`, bản ghi stg 20 cột thiếu `subject`/`reason`/`related`/`origin.endpoint`/`origin.ip`; bảng chứng từ gốc của 6 luồng (YCDC chờ Q4). | [[sdd-wms-audit-spec#Spec: Key Entities (include if feature involves data)]] |
+| s11 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Success Criteria *(mandatory)* | L167-168 | — | Nhóm tiêu chí thành công đo được. | [[sdd-wms-audit-spec#Spec: Success Criteria (mandatory)]] |
+| s12 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Success Criteria *(mandatory)* > Measurable Outcomes | L169-178 | prose | SC-001–SC-007: số thao tác ngày × luồng bằng nhau Mongo/stg/fact/view; 0 trùng khóa; dim đúng 60 dòng; 10 chứng từ mẫu khớp Mongo; tỷ lệ kho không khớp (Q6); giờ khớp màn hình WMS; chạy lại không đổi `record_checksum`. | [[sdd-wms-audit-spec#Spec: Measurable Outcomes]] |
+| s13 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Assumptions | L179-187 | prose | Giả định: stg có sẵn và chỉ đọc, grain 1 dòng/_id, stg lưu UTC (Q8), mã kho 8 số, không retention trên Databricks (Q7), UAT mới có PO_RECEIPT nguồn A với 2 thao tác. | [[sdd-wms-audit-spec#Spec: Assumptions]] |
+| s14 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Ngoài phạm vi | L188-195 | prose | Ngoài phạm vi: worker/MongoDB/Kafka và nạp stg; các cột REF-01 không có trong template; dashboard và xuất Excel; truy vấn ngược barcode; trigger RSA/mRSA/wra/HUB. | [[sdd-wms-audit-spec#Spec: Ngoài phạm vi]] |
+| s15 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Constitution Check | L196-212 | table, prose | Constitution Check: bảng ánh xạ C1–C11 sang FR (gold đọc `lc_stg`, view đọc `lc_dw` không bị cấm), "Chưa quy định" #3 (PK, partition) và #5 (họ tên nhân viên); không có ngoại lệ. | [[sdd-wms-audit-spec#Spec: Constitution Check]] |
+| s16 | Feature Specification: Audit trail giao dịch Kho Tổng Vaccine — tầng dw và serving > Câu hỏi mở | L213-227 | prose, table | Câu hỏi mở Q2–Q7, Q9, Q10 kèm người hỏi và phạm vi ảnh hưởng; ghi Q1, Q8, Q11 đã đóng (Q8 stg UTC, Q11 Số chứng từ = `rootDoc.no`). | [[sdd-wms-audit-spec#Spec: Câu hỏi mở]] |

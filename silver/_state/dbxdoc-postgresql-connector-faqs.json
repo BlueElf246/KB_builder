@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-postgresql-connector-faqs",
+ "bronze": "bronze/databricks-docs-de-associate/PostgreSQL connector FAQs.md",
+ "bronze_sha1": "7bcb143e2fdd",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "93579a9cee39"
+  },
+  "s1": {
+   "start": 18,
+   "end": 21,
+   "sha1": "c29ed179821f"
+  },
+  "s2": {
+   "start": 22,
+   "end": 25,
+   "sha1": "d5343c64beb0"
+  },
+  "s3": {
+   "start": 26,
+   "end": 29,
+   "sha1": "1eb610056e03"
+  },
+  "s4": {
+   "start": 30,
+   "end": 33,
+   "sha1": "e3fade6a7e50"
+  },
+  "s5": {
+   "start": 34,
+   "end": 37,
+   "sha1": "715baa56cfda"
+  },
+  "s6": {
+   "start": 38,
+   "end": 41,
+   "sha1": "e7ebd194d515"
+  },
+  "s7": {
+   "start": 42,
+   "end": 45,
+   "sha1": "1e551218b2da"
+  },
+  "s8": {
+   "start": 46,
+   "end": 53,
+   "sha1": "c56f887001a5"
+  },
+  "s9": {
+   "start": 54,
+   "end": 57,
+   "sha1": "6b6e28e61943"
+  },
+  "s10": {
+   "start": 58,
+   "end": 61,
+   "sha1": "2f931f271d78"
+  },
+  "s11": {
+   "start": 62,
+   "end": 65,
+   "sha1": "0180d311a42e"
+  },
+  "s12": {
+   "start": 66,
+   "end": 69,
+   "sha1": "bd0b5d46bb4b"
+  },
+  "s13": {
+   "start": 70,
+   "end": 73,
+   "sha1": "4ce3d84befaf"
+  },
+  "s14": {
+   "start": 74,
+   "end": 77,
+   "sha1": "d7348ee0f0e4"
+  },
+  "s15": {
+   "start": 78,
+   "end": 81,
+   "sha1": "b04f68dc874c"
+  },
+  "s16": {
+   "start": 82,
+   "end": 85,
+   "sha1": "5aef5269339b"
+  },
+  "s17": {
+   "start": 86,
+   "end": 96,
+   "sha1": "c8d6b7796a28"
+  },
+  "s18": {
+   "start": 97,
+   "end": 99,
+   "sha1": "01e99f4f7a4e"
+  }
+ }
+}

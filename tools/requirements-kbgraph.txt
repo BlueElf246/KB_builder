@@ -1,0 +1,4 @@
+# Phụ thuộc bắt buộc của tools/kb_graph.py (spec 002-kb-graph-retrieval), ghim 2026-12-08 (T003).
+# Dùng qua uv, không cài vào Python hệ thống (PEP 668):
+#   uv run --no-project --with-requirements tools/requirements-kbgraph.txt python3 -I tools/kb_graph.py <lệnh>
+fastembed==0.9.1

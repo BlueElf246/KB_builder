@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-connect-to-serverless-compute",
+ "bronze": "bronze/databricks-docs-de-associate/Connect to serverless compute.md",
+ "bronze_sha1": "ce68471ca582",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "658e35a1208f"
+  },
+  "s1": {
+   "start": 15,
+   "end": 27,
+   "sha1": "3be5b6ac35c2"
+  },
+  "s2": {
+   "start": 28,
+   "end": 40,
+   "sha1": "2bc707c5c9b7"
+  },
+  "s3": {
+   "start": 41,
+   "end": 49,
+   "sha1": "28c8da904900"
+  },
+  "s4": {
+   "start": 50,
+   "end": 55,
+   "sha1": "6c56b57db7de"
+  },
+  "s5": {
+   "start": 56,
+   "end": 59,
+   "sha1": "c88433e59e02"
+  },
+  "s6": {
+   "start": 60,
+   "end": 74,
+   "sha1": "45b473e4d810"
+  },
+  "s7": {
+   "start": 75,
+   "end": 78,
+   "sha1": "128365a2fe39"
+  },
+  "s8": {
+   "start": 79,
+   "end": 82,
+   "sha1": "7f6dc65fcd05"
+  },
+  "s9": {
+   "start": 83,
+   "end": 88,
+   "sha1": "dc35ae484b3c"
+  },
+  "s10": {
+   "start": 89,
+   "end": 92,
+   "sha1": "19ec3bee1452"
+  },
+  "s11": {
+   "start": 93,
+   "end": 96,
+   "sha1": "66e2a2c82225"
+  },
+  "s12": {
+   "start": 97,
+   "end": 100,
+   "sha1": "4359e35248f6"
+  },
+  "s13": {
+   "start": 101,
+   "end": 104,
+   "sha1": "7e5635362a19"
+  },
+  "s14": {
+   "start": 105,
+   "end": 108,
+   "sha1": "2e9a29bd621a"
+  },
+  "s15": {
+   "start": 109,
+   "end": 112,
+   "sha1": "9ec9fee9ec9a"
+  },
+  "s16": {
+   "start": 113,
+   "end": 116,
+   "sha1": "5a1596de4b64"
+  },
+  "s17": {
+   "start": 117,
+   "end": 120,
+   "sha1": "bd4dc2e03f9b"
+  },
+  "s18": {
+   "start": 121,
+   "end": 123,
+   "sha1": "921719095da3"
+  }
+ }
+}

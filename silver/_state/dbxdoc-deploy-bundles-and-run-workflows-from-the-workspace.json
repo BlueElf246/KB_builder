@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-deploy-bundles-and-run-workflows-from-the-workspace",
+ "bronze": "bronze/databricks-docs-de-associate/Deploy bundles and run workflows from the workspace.md",
+ "bronze_sha1": "a02501d411b7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "adab9c2db8e5"
+  },
+  "s1": {
+   "start": 19,
+   "end": 36,
+   "sha1": "01f644994902"
+  },
+  "s2": {
+   "start": 37,
+   "end": 57,
+   "sha1": "17b26fcdcae7"
+  },
+  "s3": {
+   "start": 58,
+   "end": 77,
+   "sha1": "a3e43911d614"
+  },
+  "s4": {
+   "start": 78,
+   "end": 90,
+   "sha1": "38aafca2cc89"
+  },
+  "s5": {
+   "start": 91,
+   "end": 100,
+   "sha1": "25298765a3b7"
+  }
+ }
+}

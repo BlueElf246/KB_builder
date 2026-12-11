@@ -1,0 +1,70 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-github-actions",
+ "bronze": "bronze/databricks-docs-de-associate/GitHub Actions.md",
+ "bronze_sha1": "8309b15438cb",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "b558ba94922a"
+  },
+  "s1": {
+   "start": 24,
+   "end": 37,
+   "sha1": "ae27cbe979f9"
+  },
+  "s2": {
+   "start": 38,
+   "end": 41,
+   "sha1": "4344c612d7c6"
+  },
+  "s3": {
+   "start": 42,
+   "end": 50,
+   "sha1": "c487813f1af1"
+  },
+  "s4": {
+   "start": 51,
+   "end": 88,
+   "sha1": "d249a3e6f371"
+  },
+  "s5": {
+   "start": 89,
+   "end": 92,
+   "sha1": "f7e7b36b56d1"
+  },
+  "s6": {
+   "start": 93,
+   "end": 171,
+   "sha1": "dc82ac3b057e"
+  },
+  "s7": {
+   "start": 172,
+   "end": 307,
+   "sha1": "a89418ac96c6"
+  },
+  "s8": {
+   "start": 308,
+   "end": 311,
+   "sha1": "09b2409aab25"
+  },
+  "s9": {
+   "start": 312,
+   "end": 319,
+   "sha1": "55f09e91ddf8"
+  },
+  "s10": {
+   "start": 320,
+   "end": 402,
+   "sha1": "0d0dfcc29761"
+  },
+  "s11": {
+   "start": 403,
+   "end": 407,
+   "sha1": "07396c67f4eb"
+  }
+ }
+}

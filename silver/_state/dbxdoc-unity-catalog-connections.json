@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-connections",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog connections.md",
+ "bronze_sha1": "7656676e3713",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "494dc2d806d7"
+  },
+  "s1": {
+   "start": 22,
+   "end": 25,
+   "sha1": "819b7b007fb7"
+  },
+  "s2": {
+   "start": 26,
+   "end": 31,
+   "sha1": "67556c18cb5f"
+  },
+  "s3": {
+   "start": 32,
+   "end": 37,
+   "sha1": "10d6ee8401ef"
+  },
+  "s4": {
+   "start": 38,
+   "end": 43,
+   "sha1": "2b6c572ace62"
+  },
+  "s5": {
+   "start": 44,
+   "end": 49,
+   "sha1": "54c22b66d2a5"
+  },
+  "s6": {
+   "start": 50,
+   "end": 55,
+   "sha1": "8965990179cc"
+  },
+  "s7": {
+   "start": 56,
+   "end": 67,
+   "sha1": "ddbf7df8d4d3"
+  },
+  "s8": {
+   "start": 68,
+   "end": 75,
+   "sha1": "f7e5d8907c9d"
+  },
+  "s9": {
+   "start": 76,
+   "end": 81,
+   "sha1": "76bfb782d21d"
+  }
+ }
+}

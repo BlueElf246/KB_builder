@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "lakebase-endpoint-disabled-cach-bat-lai-2026-12-03",
+ "bronze": "bronze/Lakebase endpoint disabled - cach bat lai 2026-12-03.md",
+ "bronze_sha1": "86fbea1bd572",
+ "parser_version": 1,
+ "written": "2026-12-03",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 13,
+   "sha1": "353177b399ac"
+  },
+  "s2": {
+   "start": 14,
+   "end": 23,
+   "sha1": "fde8ca1a79ab"
+  },
+  "s3": {
+   "start": 24,
+   "end": 36,
+   "sha1": "01c43b50ddfa"
+  },
+  "s4": {
+   "start": 37,
+   "end": 44,
+   "sha1": "9f562e044df3"
+  },
+  "s5": {
+   "start": 45,
+   "end": 64,
+   "sha1": "beb7caee6bc4"
+  },
+  "s6": {
+   "start": 65,
+   "end": 68,
+   "sha1": "d92759957f09"
+  },
+  "s7": {
+   "start": 69,
+   "end": 77,
+   "sha1": "a9ccce5bfade"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-when-to-use-abac-vs-table-level-row-filters-and-column-masks",
+ "bronze": "bronze/databricks-docs-de-associate/When to use ABAC vs table-level row filters and column masks.md",
+ "bronze_sha1": "a0ffac4b214a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "7d9806b19040"
+  },
+  "s1": {
+   "start": 19,
+   "end": 46,
+   "sha1": "434da177fe0d"
+  },
+  "s2": {
+   "start": 47,
+   "end": 57,
+   "sha1": "520d4e9b8cc5"
+  },
+  "s3": {
+   "start": 58,
+   "end": 90,
+   "sha1": "2ecbd2212a81"
+  }
+ }
+}

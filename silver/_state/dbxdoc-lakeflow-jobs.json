@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-lakeflow-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Lakeflow Jobs.md",
+ "bronze_sha1": "2412af5bb225",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "eb0cf3f13118"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "7db6777bb078"
+  },
+  "s2": {
+   "start": 21,
+   "end": 37,
+   "sha1": "5323963c0ab0"
+  },
+  "s3": {
+   "start": 38,
+   "end": 58,
+   "sha1": "dc949960e41e"
+  },
+  "s4": {
+   "start": 59,
+   "end": 70,
+   "sha1": "861eff4ec7d5"
+  },
+  "s5": {
+   "start": 71,
+   "end": 80,
+   "sha1": "d251956c860a"
+  },
+  "s6": {
+   "start": 81,
+   "end": 93,
+   "sha1": "da1a51169eca"
+  }
+ }
+}

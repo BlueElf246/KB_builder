@@ -1,0 +1,125 @@
+{
+ "layout": "preamble_in_s1",
+ "doc_id": "robert-mcdermott-ai-knowledge-graph",
+ "bronze": "bronze/robert-mcdermottai-knowledge-graph AI Powered Knowledge Graph Generator.md",
+ "bronze_sha1": "c5e99fd65fbc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 11,
+   "end": 24,
+   "sha1": "10713aa65900"
+  },
+  "s2": {
+   "start": 25,
+   "end": 37,
+   "sha1": "0232441f4e1c"
+  },
+  "s3": {
+   "start": 38,
+   "end": 44,
+   "sha1": "b1597358022f"
+  },
+  "s4": {
+   "start": 45,
+   "end": 46,
+   "sha1": "ce92bed95a0f"
+  },
+  "s5": {
+   "start": 47,
+   "end": 56,
+   "sha1": "e5aa14c14328"
+  },
+  "s6": {
+   "start": 57,
+   "end": 68,
+   "sha1": "9d7e96ae36cc"
+  },
+  "s7": {
+   "start": 69,
+   "end": 78,
+   "sha1": "61b945ef0862"
+  },
+  "s8": {
+   "start": 79,
+   "end": 84,
+   "sha1": "23884e6ce0a1"
+  },
+  "s9": {
+   "start": 85,
+   "end": 93,
+   "sha1": "3f4a5bd94f40"
+  },
+  "s10": {
+   "start": 94,
+   "end": 163,
+   "sha1": "88d8d2252bc4"
+  },
+  "s11": {
+   "start": 164,
+   "end": 185,
+   "sha1": "94e1cfdb9019"
+  },
+  "s12": {
+   "start": 186,
+   "end": 189,
+   "sha1": "c06ec64dc68f"
+  },
+  "s13": {
+   "start": 190,
+   "end": 205,
+   "sha1": "fec781451a58"
+  },
+  "s14": {
+   "start": 206,
+   "end": 267,
+   "sha1": "11a771982c14"
+  },
+  "s15": {
+   "start": 268,
+   "end": 349,
+   "sha1": "eb85c4e0d1cf"
+  },
+  "s16": {
+   "start": 350,
+   "end": 361,
+   "sha1": "a2255ce84036"
+  },
+  "s17": {
+   "start": 362,
+   "end": 381,
+   "sha1": "9c504574115a"
+  },
+  "s18": {
+   "start": 382,
+   "end": 401,
+   "sha1": "4ae8943b5151"
+  },
+  "s19": {
+   "start": 402,
+   "end": 421,
+   "sha1": "2ff73c99e455"
+  },
+  "s20": {
+   "start": 422,
+   "end": 445,
+   "sha1": "5474e767582f"
+  },
+  "s21": {
+   "start": 446,
+   "end": 464,
+   "sha1": "7409e6535a5f"
+  },
+  "s22": {
+   "start": 465,
+   "end": 501,
+   "sha1": "56ce7c5bf8af"
+  },
+  "s23": {
+   "start": 502,
+   "end": 508,
+   "sha1": "22e14d371b5a"
+  }
+ }
+}

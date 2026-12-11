@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-connect-to-external-databases-and-catalogs",
+ "bronze": "bronze/databricks-docs-de-associate/Connect to external databases and catalogs.md",
+ "bronze_sha1": "a64c4f8a571c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "d855582f908c"
+  },
+  "s1": {
+   "start": 15,
+   "end": 23,
+   "sha1": "abcf6e45ce52"
+  },
+  "s2": {
+   "start": 24,
+   "end": 29,
+   "sha1": "13d62091160f"
+  },
+  "s3": {
+   "start": 30,
+   "end": 38,
+   "sha1": "7fd7dec752d6"
+  },
+  "s4": {
+   "start": 39,
+   "end": 64,
+   "sha1": "4e7b0332a1e0"
+  },
+  "s5": {
+   "start": 65,
+   "end": 72,
+   "sha1": "4271570d4357"
+  },
+  "s6": {
+   "start": 73,
+   "end": 77,
+   "sha1": "20bd286d588d"
+  }
+ }
+}

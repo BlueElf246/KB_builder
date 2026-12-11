@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-substitutions-and-variables-in-declarative-automation-bundles",
+ "bronze": "bronze/databricks-docs-de-associate/Substitutions and variables in Declarative Automation Bundles.md",
+ "bronze_sha1": "a57c83293ce5",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "61152d7a76a3"
+  },
+  "s1": {
+   "start": 18,
+   "end": 72,
+   "sha1": "29f2f97099b3"
+  },
+  "s2": {
+   "start": 73,
+   "end": 90,
+   "sha1": "033e10a104f5"
+  },
+  "s3": {
+   "start": 91,
+   "end": 106,
+   "sha1": "d412f8dbb9c1"
+  },
+  "s4": {
+   "start": 107,
+   "end": 171,
+   "sha1": "24b68a0aa5f7"
+  },
+  "s5": {
+   "start": 172,
+   "end": 181,
+   "sha1": "0b4363e4c11c"
+  },
+  "s6": {
+   "start": 182,
+   "end": 226,
+   "sha1": "6c0d38b7df0a"
+  },
+  "s7": {
+   "start": 227,
+   "end": 260,
+   "sha1": "25b12f325ff6"
+  },
+  "s8": {
+   "start": 261,
+   "end": 331,
+   "sha1": "1d689ae4c70a"
+  }
+ }
+}

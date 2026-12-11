@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-materialized-views",
+ "bronze": "bronze/Materialized views  Databricks on AWS.md",
+ "bronze_sha1": "7412badeab08",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s0": {
+   "start": 11,
+   "end": 26,
+   "sha1": "b0953f78a96f"
+  },
+  "s1": {
+   "start": 27,
+   "end": 65,
+   "sha1": "61f87d365393"
+  },
+  "s2": {
+   "start": 66,
+   "end": 76,
+   "sha1": "cd2af2d8ef4e"
+  },
+  "s3": {
+   "start": 77,
+   "end": 87,
+   "sha1": "ef7a9703c0e2"
+  },
+  "s4": {
+   "start": 88,
+   "end": 92,
+   "sha1": "d4b6fa7558c0"
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-attribute-based-access-control-in-unity-catalog",
+ "bronze": "bronze/databricks-docs-de-associate/Attribute-based access control in Unity Catalog.md",
+ "bronze_sha1": "a4ec6aee5e08",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 33,
+   "sha1": "9859d44014de"
+  }
+ }
+}

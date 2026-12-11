@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-ingest-data-from-an-api-in-pipelines",
+ "bronze": "bronze/databricks-docs-de-associate/Ingest data from an API in pipelines.md",
+ "bronze_sha1": "b5ac52e4561a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "e21c37a822c7"
+  },
+  "s1": {
+   "start": 18,
+   "end": 24,
+   "sha1": "09809bb9d44f"
+  },
+  "s2": {
+   "start": 25,
+   "end": 34,
+   "sha1": "ce7d698071a4"
+  },
+  "s3": {
+   "start": 35,
+   "end": 103,
+   "sha1": "c9d71fe3f6aa"
+  },
+  "s4": {
+   "start": 104,
+   "end": 122,
+   "sha1": "b8da67683bac"
+  },
+  "s5": {
+   "start": 123,
+   "end": 158,
+   "sha1": "a4f21056d73a"
+  },
+  "s6": {
+   "start": 159,
+   "end": 164,
+   "sha1": "12e054fffc27"
+  },
+  "s7": {
+   "start": 165,
+   "end": 170,
+   "sha1": "28a1423da7a6"
+  }
+ }
+}

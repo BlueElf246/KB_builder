@@ -1,0 +1,280 @@
+{
+ "layout": "preamble_in_s1",
+ "doc_id": "spec-driven-development-2026-guide",
+ "bronze": "bronze/Spec-Driven Development (SDD) The Definitive 2026 Guide.md",
+ "bronze_sha1": "fa38af0343bb",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 26,
+   "sha1": "25c8dfd02903"
+  },
+  "s2": {
+   "start": 27,
+   "end": 40,
+   "sha1": "d616142350d4"
+  },
+  "s3": {
+   "start": 41,
+   "end": 44,
+   "sha1": "f12c1442cb10"
+  },
+  "s4": {
+   "start": 45,
+   "end": 54,
+   "sha1": "09bae234f78d"
+  },
+  "s5": {
+   "start": 55,
+   "end": 60,
+   "sha1": "e04837bfaf7c"
+  },
+  "s6": {
+   "start": 61,
+   "end": 77,
+   "sha1": "f182c142e885"
+  },
+  "s7": {
+   "start": 78,
+   "end": 97,
+   "sha1": "7f6b5ad09274"
+  },
+  "s8": {
+   "start": 98,
+   "end": 101,
+   "sha1": "911a963c380e"
+  },
+  "s9": {
+   "start": 102,
+   "end": 113,
+   "sha1": "c22c62aa2c60"
+  },
+  "s10": {
+   "start": 114,
+   "end": 125,
+   "sha1": "5e4c0c8ae11f"
+  },
+  "s11": {
+   "start": 126,
+   "end": 136,
+   "sha1": "9d1dd726ae2d"
+  },
+  "s12": {
+   "start": 137,
+   "end": 142,
+   "sha1": "d1cc8fde07fc"
+  },
+  "s13": {
+   "start": 143,
+   "end": 163,
+   "sha1": "0e0889598d94"
+  },
+  "s14": {
+   "start": 164,
+   "end": 167,
+   "sha1": "9183a6ece4d9"
+  },
+  "s15": {
+   "start": 168,
+   "end": 177,
+   "sha1": "0316066f3e95"
+  },
+  "s16": {
+   "start": 178,
+   "end": 186,
+   "sha1": "a60aeac2cd96"
+  },
+  "s17": {
+   "start": 187,
+   "end": 194,
+   "sha1": "53efed0f3a24"
+  },
+  "s18": {
+   "start": 195,
+   "end": 203,
+   "sha1": "6902d85d91c5"
+  },
+  "s19": {
+   "start": 204,
+   "end": 210,
+   "sha1": "bc07173e99ec"
+  },
+  "s20": {
+   "start": 211,
+   "end": 217,
+   "sha1": "c41b9ca68d20"
+  },
+  "s21": {
+   "start": 218,
+   "end": 224,
+   "sha1": "bc0eed28a6d5"
+  },
+  "s22": {
+   "start": 225,
+   "end": 230,
+   "sha1": "209da71ad2fb"
+  },
+  "s23": {
+   "start": 231,
+   "end": 242,
+   "sha1": "b44b7263a031"
+  },
+  "s24": {
+   "start": 243,
+   "end": 246,
+   "sha1": "2a8484e21baf"
+  },
+  "s25": {
+   "start": 247,
+   "end": 254,
+   "sha1": "4051c5b52d4f"
+  },
+  "s26": {
+   "start": 255,
+   "end": 262,
+   "sha1": "a2b6af732ae1"
+  },
+  "s27": {
+   "start": 263,
+   "end": 266,
+   "sha1": "1e3b349bbf2e"
+  },
+  "s28": {
+   "start": 267,
+   "end": 272,
+   "sha1": "52f05e812ac0"
+  },
+  "s29": {
+   "start": 273,
+   "end": 278,
+   "sha1": "f6b9622b0f7e"
+  },
+  "s30": {
+   "start": 279,
+   "end": 284,
+   "sha1": "7d70ef197eb8"
+  },
+  "s31": {
+   "start": 285,
+   "end": 292,
+   "sha1": "1c9c91b2a671"
+  },
+  "s32": {
+   "start": 293,
+   "end": 304,
+   "sha1": "7a15ed921834"
+  },
+  "s33": {
+   "start": 305,
+   "end": 314,
+   "sha1": "04a2a9b46ba2"
+  },
+  "s34": {
+   "start": 315,
+   "end": 318,
+   "sha1": "d1cf84981a03"
+  },
+  "s35": {
+   "start": 319,
+   "end": 320,
+   "sha1": "001ef0d8ca70"
+  },
+  "s36": {
+   "start": 321,
+   "end": 322,
+   "sha1": "fd03522adfb9"
+  },
+  "s37": {
+   "start": 323,
+   "end": 324,
+   "sha1": "0c5ccdf34032"
+  },
+  "s38": {
+   "start": 325,
+   "end": 328,
+   "sha1": "568f5142fbca"
+  },
+  "s39": {
+   "start": 329,
+   "end": 337,
+   "sha1": "487e5999a758"
+  },
+  "s40": {
+   "start": 338,
+   "end": 350,
+   "sha1": "aebcdf6ba3ae"
+  },
+  "s41": {
+   "start": 351,
+   "end": 360,
+   "sha1": "d2cc68df04a8"
+  },
+  "s42": {
+   "start": 361,
+   "end": 362,
+   "sha1": "61476118cbe1"
+  },
+  "s43": {
+   "start": 363,
+   "end": 366,
+   "sha1": "dc26ca0e2600"
+  },
+  "s44": {
+   "start": 367,
+   "end": 370,
+   "sha1": "588da414d296"
+  },
+  "s45": {
+   "start": 371,
+   "end": 374,
+   "sha1": "e75efb537904"
+  },
+  "s46": {
+   "start": 375,
+   "end": 378,
+   "sha1": "de661eba1b57"
+  },
+  "s47": {
+   "start": 379,
+   "end": 382,
+   "sha1": "8c52c3ac1e24"
+  },
+  "s48": {
+   "start": 383,
+   "end": 386,
+   "sha1": "d7994f1a4165"
+  },
+  "s49": {
+   "start": 387,
+   "end": 390,
+   "sha1": "686f207f5009"
+  },
+  "s50": {
+   "start": 391,
+   "end": 394,
+   "sha1": "c8f381b54557"
+  },
+  "s51": {
+   "start": 395,
+   "end": 400,
+   "sha1": "863f7a5f364a"
+  },
+  "s52": {
+   "start": 401,
+   "end": 406,
+   "sha1": "bd1bd3b8c2c9"
+  },
+  "s53": {
+   "start": 407,
+   "end": 412,
+   "sha1": "7f855fb9db64"
+  },
+  "s54": {
+   "start": 413,
+   "end": 417,
+   "sha1": "e9eb31613bd9"
+  }
+ }
+}

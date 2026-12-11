@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unionbyname",
+ "bronze": "bronze/databricks-docs-de-associate/unionByName.md",
+ "bronze_sha1": "6bda1d4097e4",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "1f248d4f3eba"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "8b4e823c6386"
+  },
+  "s2": {
+   "start": 21,
+   "end": 27,
+   "sha1": "104a713cb312"
+  },
+  "s3": {
+   "start": 28,
+   "end": 31,
+   "sha1": "e723ae3d00f3"
+  },
+  "s4": {
+   "start": 32,
+   "end": 35,
+   "sha1": "1223c02ed977"
+  },
+  "s5": {
+   "start": 36,
+   "end": 58,
+   "sha1": "4280c7e8489d"
+  }
+ }
+}

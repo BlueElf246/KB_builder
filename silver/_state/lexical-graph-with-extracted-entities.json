@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "lexical-graph-with-extracted-entities",
+ "bronze": "bronze/graphrag-retrieval-strategies/Lexical Graph with Extracted Entities.md",
+ "bronze_sha1": "c9d29b388984",
+ "parser_version": 1,
+ "written": "2026-12-10",
+ "sections": {
+  "s1": {
+   "start": 11,
+   "end": 14,
+   "sha1": "80b6783946df"
+  },
+  "s2": {
+   "start": 15,
+   "end": 19,
+   "sha1": "e984e74bc3b4"
+  },
+  "s3": {
+   "start": 20,
+   "end": 21,
+   "sha1": "f989675ce119"
+  },
+  "s4": {
+   "start": 22,
+   "end": 28,
+   "sha1": "0bc788710714"
+  },
+  "s5": {
+   "start": 29,
+   "end": 39,
+   "sha1": "59c618643630"
+  },
+  "s6": {
+   "start": 40,
+   "end": 43,
+   "sha1": "3942d2388248"
+  },
+  "s7": {
+   "start": 44,
+   "end": 46,
+   "sha1": "d9928054ae80"
+  }
+ }
+}

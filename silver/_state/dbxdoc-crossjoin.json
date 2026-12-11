@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-crossjoin",
+ "bronze": "bronze/databricks-docs-de-associate/crossJoin.md",
+ "bronze_sha1": "85bd65ea3146",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "4da5a45fd162"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "0a50b7390fbe"
+  },
+  "s2": {
+   "start": 21,
+   "end": 26,
+   "sha1": "edaad00c4a66"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "3caf80b58f37"
+  },
+  "s4": {
+   "start": 31,
+   "end": 51,
+   "sha1": "908ec2f53bc3"
+  }
+ }
+}

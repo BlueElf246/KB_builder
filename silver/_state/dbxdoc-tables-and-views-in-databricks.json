@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-tables-and-views-in-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Tables and views in Databricks.md",
+ "bronze_sha1": "3a342756ff73",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "eb16bf43bab7"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "95073423db18"
+  },
+  "s2": {
+   "start": 19,
+   "end": 22,
+   "sha1": "030e698dd2ea"
+  },
+  "s3": {
+   "start": 23,
+   "end": 26,
+   "sha1": "8516d5035b02"
+  },
+  "s4": {
+   "start": 27,
+   "end": 30,
+   "sha1": "5f560d1ef370"
+  },
+  "s5": {
+   "start": 31,
+   "end": 33,
+   "sha1": "5a141081ae0e"
+  }
+ }
+}

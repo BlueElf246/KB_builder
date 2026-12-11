@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-troubleshoot-and-repair-job-failures",
+ "bronze": "bronze/databricks-docs-de-associate/Troubleshoot and repair job failures.md",
+ "bronze_sha1": "4c2eac3cd1b7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "c3c4326f5624"
+  },
+  "s1": {
+   "start": 15,
+   "end": 25,
+   "sha1": "ddd6478de370"
+  },
+  "s2": {
+   "start": 26,
+   "end": 40,
+   "sha1": "7a9281d01198"
+  },
+  "s3": {
+   "start": 41,
+   "end": 65,
+   "sha1": "b792abd08549"
+  },
+  "s4": {
+   "start": 66,
+   "end": 75,
+   "sha1": "17c606522b62"
+  },
+  "s5": {
+   "start": 76,
+   "end": 86,
+   "sha1": "c36533944f08"
+  }
+ }
+}

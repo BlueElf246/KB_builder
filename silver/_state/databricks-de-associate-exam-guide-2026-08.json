@@ -1,0 +1,160 @@
+{
+ "layout": "standard",
+ "doc_id": "databricks-de-associate-exam-guide-2026-08",
+ "bronze": "bronze/Databricks Certified Data Engineer Associate Exam Guide - August 2026.md",
+ "bronze_sha1": "d17ff55ed814",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 14,
+   "end": 17,
+   "sha1": "654dac7d3368"
+  },
+  "s2": {
+   "start": 18,
+   "end": 26,
+   "sha1": "8a6eceff80fd"
+  },
+  "s3": {
+   "start": 27,
+   "end": 30,
+   "sha1": "c90111093635"
+  },
+  "s4": {
+   "start": 31,
+   "end": 34,
+   "sha1": "03d1d7e1b7a5"
+  },
+  "s5": {
+   "start": 35,
+   "end": 54,
+   "sha1": "f1de633b73b1"
+  },
+  "s6": {
+   "start": 55,
+   "end": 56,
+   "sha1": "76aa5a76dc59"
+  },
+  "s7": {
+   "start": 57,
+   "end": 66,
+   "sha1": "1cf0001a29da"
+  },
+  "s8": {
+   "start": 67,
+   "end": 70,
+   "sha1": "876d07472194"
+  },
+  "s9": {
+   "start": 71,
+   "end": 74,
+   "sha1": "6583e4a87604"
+  },
+  "s10": {
+   "start": 75,
+   "end": 78,
+   "sha1": "e78a21b52304"
+  },
+  "s11": {
+   "start": 79,
+   "end": 80,
+   "sha1": "e877379de1bc"
+  },
+  "s12": {
+   "start": 81,
+   "end": 85,
+   "sha1": "f2d5be8ffd10"
+  },
+  "s13": {
+   "start": 86,
+   "end": 95,
+   "sha1": "04142a525738"
+  },
+  "s14": {
+   "start": 96,
+   "end": 105,
+   "sha1": "eb22ab81c6cd"
+  },
+  "s15": {
+   "start": 106,
+   "end": 112,
+   "sha1": "e6380f0fc94d"
+  },
+  "s16": {
+   "start": 113,
+   "end": 119,
+   "sha1": "360e67654621"
+  },
+  "s17": {
+   "start": 120,
+   "end": 127,
+   "sha1": "b7b3de52ad1a"
+  },
+  "s18": {
+   "start": 128,
+   "end": 134,
+   "sha1": "a891e73d1284"
+  },
+  "s19": {
+   "start": 135,
+   "end": 138,
+   "sha1": "26c49e44cd7b"
+  },
+  "s20": {
+   "start": 139,
+   "end": 151,
+   "sha1": "7c05f59da3b7"
+  },
+  "s21": {
+   "start": 152,
+   "end": 164,
+   "sha1": "23f9cdb36680"
+  },
+  "s22": {
+   "start": 165,
+   "end": 177,
+   "sha1": "39bb068ef015"
+  },
+  "s23": {
+   "start": 178,
+   "end": 190,
+   "sha1": "6bad87b58cd0"
+  },
+  "s24": {
+   "start": 191,
+   "end": 203,
+   "sha1": "76259c6344d5"
+  },
+  "s25": {
+   "start": 204,
+   "end": 216,
+   "sha1": "71d27628a2d8"
+  },
+  "s26": {
+   "start": 217,
+   "end": 229,
+   "sha1": "471289bc37fe"
+  },
+  "s27": {
+   "start": 230,
+   "end": 242,
+   "sha1": "4bd56d37ee29"
+  },
+  "s28": {
+   "start": 243,
+   "end": 255,
+   "sha1": "47eaf1c76293"
+  },
+  "s29": {
+   "start": 256,
+   "end": 268,
+   "sha1": "cbfb69582a91"
+  },
+  "s30": {
+   "start": 269,
+   "end": 282,
+   "sha1": "95308ab50dec"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "hypothetical-question-retriever",
+ "bronze": "bronze/graphrag-retrieval-strategies/Hypothetical Question Retriever.md",
+ "bronze_sha1": "480711facb32",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 17,
+   "sha1": "e20337206f4b"
+  },
+  "s2": {
+   "start": 18,
+   "end": 21,
+   "sha1": "c02ce6e8e2ac"
+  },
+  "s3": {
+   "start": 22,
+   "end": 25,
+   "sha1": "1808bb2c5558"
+  },
+  "s4": {
+   "start": 26,
+   "end": 29,
+   "sha1": "6383a8aefec4"
+  },
+  "s5": {
+   "start": 30,
+   "end": 33,
+   "sha1": "278a8df1fe0a"
+  },
+  "s6": {
+   "start": 34,
+   "end": 41,
+   "sha1": "2a1d6936694e"
+  },
+  "s7": {
+   "start": 42,
+   "end": 45,
+   "sha1": "7eda8e03133b"
+  },
+  "s8": {
+   "start": 46,
+   "end": 49,
+   "sha1": "4f974ff52794"
+  },
+  "s9": {
+   "start": 50,
+   "end": 53,
+   "sha1": "db233c2ca1c1"
+  },
+  "s10": {
+   "start": 54,
+   "end": 56,
+   "sha1": "2677032f0798"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "layout": "standard",
+ "doc_id": "tp-hcm-du-kien-mien-ve-xe-buyt-cho-toan-dan-nam-2027",
+ "bronze": "bronze/TP HCM dự kiến miễn vé xe buýt cho toàn dân năm 2027.md",
+ "bronze_sha1": "7e14ebf2558c",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 47,
+   "sha1": "a8f7f4f1cdd2"
+  },
+  "s1": {
+   "start": 48,
+   "end": 54,
+   "sha1": "e09173c3fd52"
+  },
+  "s2": {
+   "start": 55,
+   "end": 57,
+   "sha1": "344fac66a371"
+  }
+ }
+}

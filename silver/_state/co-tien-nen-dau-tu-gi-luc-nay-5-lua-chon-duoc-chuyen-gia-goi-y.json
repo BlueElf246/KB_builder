@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "co-tien-nen-dau-tu-gi-luc-nay-5-lua-chon-duoc-chuyen-gia-goi-y",
+ "bronze": "bronze/Có tiền nên đầu tư gì lúc này 5 lựa chọn được chuyên gia gợi ý.md",
+ "bronze_sha1": "f6b4f608b2f0",
+ "parser_version": 1,
+ "written": "2026-12-03",
+ "sections": {
+  "s0": {
+   "start": 11,
+   "end": 14,
+   "sha1": "816f0b088287"
+  },
+  "s1": {
+   "start": 15,
+   "end": 26,
+   "sha1": "ad6990483ed7"
+  },
+  "s2": {
+   "start": 27,
+   "end": 45,
+   "sha1": "3889795687b3"
+  },
+  "s3": {
+   "start": 46,
+   "end": 64,
+   "sha1": "6860a7b4afac"
+  },
+  "s4": {
+   "start": 65,
+   "end": 77,
+   "sha1": "5f02f73807b5"
+  },
+  "s5": {
+   "start": 78,
+   "end": 90,
+   "sha1": "1a8eb3d5ad21"
+  },
+  "s6": {
+   "start": 91,
+   "end": 111,
+   "sha1": "552794fd7db8"
+  },
+  "s7": {
+   "start": 112,
+   "end": 225,
+   "sha1": "b2a2395ea84c"
+  }
+ }
+}

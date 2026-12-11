@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-explode",
+ "bronze": "bronze/databricks-docs-de-associate/explode.md",
+ "bronze_sha1": "0de04108c5cd",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "fe326d5c2682"
+  },
+  "s1": {
+   "start": 18,
+   "end": 25,
+   "sha1": "a53d08bb5cda"
+  },
+  "s2": {
+   "start": 26,
+   "end": 31,
+   "sha1": "6dfa7d9150c4"
+  },
+  "s3": {
+   "start": 32,
+   "end": 35,
+   "sha1": "975e9f72e75b"
+  },
+  "s4": {
+   "start": 36,
+   "end": 133,
+   "sha1": "b8f106e30b7b"
+  }
+ }
+}

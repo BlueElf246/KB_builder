@@ -1,0 +1,22 @@
+{
+  "articles": 7,
+  "sections": 15,
+  "section_edges": 4,
+  "section_edges_by_rel": {"DETAILS": 1, "EXAMPLE_OF": 1, "PREREQUISITE_OF": 1, "CONTRASTS_WITH": 1},
+  "article_edges": 9,
+  "article_edges_hub": 5,
+  "hub_degree": 3,
+  "hubs": ["alpha/hubby"],
+  "no_article_edge": ["beta/nolinks"],
+  "dropped": {
+    "endpoint_not_heading": 1,
+    "bad_relation_name": 1,
+    "article_not_found": 1,
+    "article_ambiguous": 1,
+    "self_link": 1,
+    "topic_link": 1
+  },
+  "duplicate_section_ids": ["alpha/guide#Lặp", "alpha/guide#Lặp~2"],
+  "two_cites_section": {"id": "alpha/intro#Ví dụ", "cites": ["doc-a#s3", "doc-a#s4"]},
+  "empty_desc_section": "alpha/intro#Mở rộng"
+}

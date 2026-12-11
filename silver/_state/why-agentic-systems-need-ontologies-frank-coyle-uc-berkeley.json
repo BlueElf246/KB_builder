@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "why-agentic-systems-need-ontologies-frank-coyle-uc-berkeley",
+ "bronze": "bronze/Why Agentic Systems Need Ontologies — Frank Coyle, UC Berkeley.md",
+ "bronze_sha1": "2b99e4bd4e75",
+ "parser_version": 1,
+ "written": "2026-12-10",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 49,
+   "sha1": "84f04b8f1338"
+  },
+  "s1": {
+   "start": 50,
+   "end": 51,
+   "sha1": "063a03cabf86"
+  },
+  "s2": {
+   "start": 52,
+   "end": 89,
+   "sha1": "7ab17c247ef5"
+  },
+  "s3": {
+   "start": 90,
+   "end": 101,
+   "sha1": "5818b65f0696"
+  },
+  "s4": {
+   "start": 102,
+   "end": 113,
+   "sha1": "36a57720efc4"
+  },
+  "s5": {
+   "start": 114,
+   "end": 119,
+   "sha1": "270e2fabe4fb"
+  },
+  "s6": {
+   "start": 120,
+   "end": 135,
+   "sha1": "5ed08f29ff48"
+  },
+  "s7": {
+   "start": 136,
+   "end": 149,
+   "sha1": "acd5e00cbf8f"
+  },
+  "s8": {
+   "start": 150,
+   "end": 173,
+   "sha1": "a68acede7323"
+  },
+  "s9": {
+   "start": 174,
+   "end": 211,
+   "sha1": "4256b09f7695"
+  },
+  "s10": {
+   "start": 212,
+   "end": 235,
+   "sha1": "586e9c4f7368"
+  },
+  "s11": {
+   "start": 236,
+   "end": 251,
+   "sha1": "9cf2568edc12"
+  },
+  "s12": {
+   "start": 252,
+   "end": 272,
+   "sha1": "3e135d0438e8"
+  }
+ }
+}

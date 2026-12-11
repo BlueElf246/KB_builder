@@ -1,0 +1,95 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-core-concepts-for-attribute-based-access-control-abac",
+ "bronze": "bronze/databricks-docs-de-associate/Core concepts for attribute-based access control (ABAC).md",
+ "bronze_sha1": "75e773520589",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "d409c41031d7"
+  },
+  "s1": {
+   "start": 17,
+   "end": 28,
+   "sha1": "5c523ca66696"
+  },
+  "s2": {
+   "start": 29,
+   "end": 43,
+   "sha1": "4cdabb0f844c"
+  },
+  "s3": {
+   "start": 44,
+   "end": 77,
+   "sha1": "c8ca46133b8b"
+  },
+  "s4": {
+   "start": 78,
+   "end": 81,
+   "sha1": "bd410a1c8ade"
+  },
+  "s5": {
+   "start": 82,
+   "end": 100,
+   "sha1": "b89dbe145d87"
+  },
+  "s6": {
+   "start": 101,
+   "end": 124,
+   "sha1": "165daf7b5003"
+  },
+  "s7": {
+   "start": 125,
+   "end": 130,
+   "sha1": "915bf3cdef8b"
+  },
+  "s8": {
+   "start": 131,
+   "end": 137,
+   "sha1": "6a3320c2196c"
+  },
+  "s9": {
+   "start": 138,
+   "end": 185,
+   "sha1": "c10dc4c0acf9"
+  },
+  "s10": {
+   "start": 186,
+   "end": 213,
+   "sha1": "e07d5b0de990"
+  },
+  "s11": {
+   "start": 214,
+   "end": 238,
+   "sha1": "467662dc33e4"
+  },
+  "s12": {
+   "start": 239,
+   "end": 242,
+   "sha1": "1465101a48ac"
+  },
+  "s13": {
+   "start": 243,
+   "end": 262,
+   "sha1": "bdbd14515c72"
+  },
+  "s14": {
+   "start": 263,
+   "end": 284,
+   "sha1": "9819f6b007c1"
+  },
+  "s15": {
+   "start": 285,
+   "end": 292,
+   "sha1": "ec0596aa2c68"
+  },
+  "s16": {
+   "start": 293,
+   "end": 300,
+   "sha1": "a08f2b8e5865"
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-automate-jobs-with-schedules-and-triggers",
+ "bronze": "bronze/databricks-docs-de-associate/Automate jobs with schedules and triggers.md",
+ "bronze_sha1": "b73ef9505f50",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "06c9b26dfcc9"
+  },
+  "s1": {
+   "start": 24,
+   "end": 39,
+   "sha1": "933602a9c5f2"
+  },
+  "s2": {
+   "start": 40,
+   "end": 50,
+   "sha1": "1cb5cba4a551"
+  },
+  "s3": {
+   "start": 51,
+   "end": 67,
+   "sha1": "6b775336ef15"
+  },
+  "s4": {
+   "start": 68,
+   "end": 82,
+   "sha1": "50d85c5cdfc7"
+  },
+  "s5": {
+   "start": 83,
+   "end": 95,
+   "sha1": "0048cabe3182"
+  },
+  "s6": {
+   "start": 96,
+   "end": 100,
+   "sha1": "0b47bdfdd989"
+  }
+ }
+}

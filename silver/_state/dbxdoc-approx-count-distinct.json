@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-approx-count-distinct",
+ "bronze": "bronze/databricks-docs-de-associate/approx_count_distinct.md",
+ "bronze_sha1": "6975c2053920",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "05c49635ee44"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "45296da2208b"
+  },
+  "s2": {
+   "start": 23,
+   "end": 29,
+   "sha1": "968c7fe7934b"
+  },
+  "s3": {
+   "start": 30,
+   "end": 33,
+   "sha1": "730f31e31a74"
+  },
+  "s4": {
+   "start": 34,
+   "end": 98,
+   "sha1": "9e3d94ef5023"
+  }
+ }
+}

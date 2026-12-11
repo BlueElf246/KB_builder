@@ -1,0 +1,145 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-jdbc-connection",
+ "bronze": "bronze/databricks-docs-de-associate/JDBC connection.md",
+ "bronze_sha1": "1442da184ec8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "99469c525853"
+  },
+  "s1": {
+   "start": 15,
+   "end": 23,
+   "sha1": "f0b9486644d3"
+  },
+  "s2": {
+   "start": 24,
+   "end": 41,
+   "sha1": "68783c19961c"
+  },
+  "s3": {
+   "start": 42,
+   "end": 61,
+   "sha1": "ed2c208e38d1"
+  },
+  "s4": {
+   "start": 62,
+   "end": 65,
+   "sha1": "079cc329d228"
+  },
+  "s5": {
+   "start": 66,
+   "end": 87,
+   "sha1": "f563b49aa4a0"
+  },
+  "s6": {
+   "start": 88,
+   "end": 102,
+   "sha1": "f3158c57ecc3"
+  },
+  "s7": {
+   "start": 103,
+   "end": 116,
+   "sha1": "1b471941cac2"
+  },
+  "s8": {
+   "start": 117,
+   "end": 272,
+   "sha1": "841459bc2f5b"
+  },
+  "s9": {
+   "start": 273,
+   "end": 286,
+   "sha1": "ca2ef3d769a2"
+  },
+  "s10": {
+   "start": 287,
+   "end": 310,
+   "sha1": "971f54584eb3"
+  },
+  "s11": {
+   "start": 311,
+   "end": 320,
+   "sha1": "22b7adbb83ff"
+  },
+  "s12": {
+   "start": 321,
+   "end": 361,
+   "sha1": "9381c29144a9"
+  },
+  "s13": {
+   "start": 362,
+   "end": 371,
+   "sha1": "610bb34e76fe"
+  },
+  "s14": {
+   "start": 372,
+   "end": 373,
+   "sha1": "78a827f2964d"
+  },
+  "s15": {
+   "start": 374,
+   "end": 382,
+   "sha1": "0d62ffe2a9aa"
+  },
+  "s16": {
+   "start": 383,
+   "end": 391,
+   "sha1": "26abd2906082"
+  },
+  "s17": {
+   "start": 392,
+   "end": 395,
+   "sha1": "52747475ab7d"
+  },
+  "s18": {
+   "start": 396,
+   "end": 401,
+   "sha1": "ace4fb531da6"
+  },
+  "s19": {
+   "start": 402,
+   "end": 406,
+   "sha1": "f5824cde3105"
+  },
+  "s20": {
+   "start": 407,
+   "end": 410,
+   "sha1": "6fc248425948"
+  },
+  "s21": {
+   "start": 411,
+   "end": 414,
+   "sha1": "0c47f26b97ba"
+  },
+  "s22": {
+   "start": 415,
+   "end": 423,
+   "sha1": "a3e397ed788e"
+  },
+  "s23": {
+   "start": 424,
+   "end": 427,
+   "sha1": "28572d592e5a"
+  },
+  "s24": {
+   "start": 428,
+   "end": 445,
+   "sha1": "bb6ed5f3b516"
+  },
+  "s25": {
+   "start": 446,
+   "end": 449,
+   "sha1": "5bce3619ba45"
+  },
+  "s26": {
+   "start": 450,
+   "end": 454,
+   "sha1": "5f83835e0c8b"
+  }
+ }
+}

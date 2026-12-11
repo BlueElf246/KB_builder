@@ -1,0 +1,95 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-work-with-table-history",
+ "bronze": "bronze/databricks-docs-de-associate/Work with table history.md",
+ "bronze_sha1": "66426d76d242",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "49a555fc4c39"
+  },
+  "s1": {
+   "start": 18,
+   "end": 40,
+   "sha1": "58e870ca346d"
+  },
+  "s2": {
+   "start": 41,
+   "end": 70,
+   "sha1": "cbe885b7d3be"
+  },
+  "s3": {
+   "start": 71,
+   "end": 84,
+   "sha1": "482b0376262a"
+  },
+  "s4": {
+   "start": 85,
+   "end": 98,
+   "sha1": "fa600fc07805"
+  },
+  "s5": {
+   "start": 99,
+   "end": 110,
+   "sha1": "cd9fc6e80ee6"
+  },
+  "s6": {
+   "start": 111,
+   "end": 125,
+   "sha1": "3cb320219088"
+  },
+  "s7": {
+   "start": 126,
+   "end": 137,
+   "sha1": "0876af0a554b"
+  },
+  "s8": {
+   "start": 138,
+   "end": 188,
+   "sha1": "bb5682061bf4"
+  },
+  "s9": {
+   "start": 189,
+   "end": 200,
+   "sha1": "bbca6b21a690"
+  },
+  "s10": {
+   "start": 201,
+   "end": 220,
+   "sha1": "8f4602966e3f"
+  },
+  "s11": {
+   "start": 221,
+   "end": 254,
+   "sha1": "65a5d7255783"
+  },
+  "s12": {
+   "start": 255,
+   "end": 262,
+   "sha1": "3ba88d37d9e2"
+  },
+  "s13": {
+   "start": 263,
+   "end": 281,
+   "sha1": "49c894240e77"
+  },
+  "s14": {
+   "start": 282,
+   "end": 298,
+   "sha1": "30bb2003fa21"
+  },
+  "s15": {
+   "start": 299,
+   "end": 311,
+   "sha1": "910d79777509"
+  },
+  "s16": {
+   "start": 312,
+   "end": 339,
+   "sha1": "23a4928ccfa0"
+  }
+ }
+}

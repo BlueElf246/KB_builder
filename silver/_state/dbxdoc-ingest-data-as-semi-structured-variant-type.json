@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-ingest-data-as-semi-structured-variant-type",
+ "bronze": "bronze/databricks-docs-de-associate/Ingest data as semi-structured variant type.md",
+ "bronze_sha1": "740c92d2be18",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 22,
+   "sha1": "68b5bd43d95a"
+  },
+  "s1": {
+   "start": 23,
+   "end": 46,
+   "sha1": "fb456bd14e45"
+  },
+  "s2": {
+   "start": 47,
+   "end": 72,
+   "sha1": "4a3fca07b64f"
+  },
+  "s3": {
+   "start": 73,
+   "end": 98,
+   "sha1": "ff4b6fd9e222"
+  },
+  "s4": {
+   "start": 99,
+   "end": 126,
+   "sha1": "fa51b74763d4"
+  },
+  "s5": {
+   "start": 127,
+   "end": 188,
+   "sha1": "a1877fceb35b"
+  },
+  "s6": {
+   "start": 189,
+   "end": 203,
+   "sha1": "1464324b8620"
+  },
+  "s7": {
+   "start": 204,
+   "end": 228,
+   "sha1": "79ddcb97a050"
+  },
+  "s8": {
+   "start": 229,
+   "end": 233,
+   "sha1": "532f986f84d6"
+  }
+ }
+}

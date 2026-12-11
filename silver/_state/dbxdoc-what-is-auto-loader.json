@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-what-is-auto-loader",
+ "bronze": "bronze/databricks-docs-de-associate/What is Auto Loader.md",
+ "bronze_sha1": "f419b171e3f7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "88ade6495609"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "50f4d17e724f"
+  },
+  "s2": {
+   "start": 21,
+   "end": 36,
+   "sha1": "72a863c47177"
+  },
+  "s3": {
+   "start": 37,
+   "end": 42,
+   "sha1": "17df57baa866"
+  },
+  "s4": {
+   "start": 43,
+   "end": 48,
+   "sha1": "6ef0c13f7bfb"
+  },
+  "s5": {
+   "start": 49,
+   "end": 56,
+   "sha1": "cd14be219223"
+  },
+  "s6": {
+   "start": 57,
+   "end": 60,
+   "sha1": "3b7190c9625b"
+  },
+  "s7": {
+   "start": 61,
+   "end": 64,
+   "sha1": "13dadd79e594"
+  },
+  "s8": {
+   "start": 65,
+   "end": 76,
+   "sha1": "9d4a23b9e545"
+  },
+  "s9": {
+   "start": 77,
+   "end": 83,
+   "sha1": "ec008f9092a9"
+  },
+  "s10": {
+   "start": 84,
+   "end": 87,
+   "sha1": "72cb1476d634"
+  },
+  "s11": {
+   "start": 88,
+   "end": 91,
+   "sha1": "374d0a14bd8d"
+  },
+  "s12": {
+   "start": 92,
+   "end": 98,
+   "sha1": "6ad3ce49278f"
+  },
+  "s13": {
+   "start": 99,
+   "end": 106,
+   "sha1": "a50b39cd5d52"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-create-a-query-based-ingestion-pipeline",
+ "bronze": "bronze/databricks-docs-de-associate/Create a query-based ingestion pipeline.md",
+ "bronze_sha1": "3021bea9892e",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "9c750be59e0a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 24,
+   "sha1": "8ac1bfc3a86d"
+  },
+  "s2": {
+   "start": 25,
+   "end": 191,
+   "sha1": "91718a0ab627"
+  },
+  "s3": {
+   "start": 192,
+   "end": 363,
+   "sha1": "b52f7bee23ed"
+  },
+  "s4": {
+   "start": 364,
+   "end": 376,
+   "sha1": "b69b3b8c0e38"
+  },
+  "s5": {
+   "start": 377,
+   "end": 380,
+   "sha1": "38a44ae88c7b"
+  },
+  "s6": {
+   "start": 381,
+   "end": 384,
+   "sha1": "14e1b1cf778a"
+  },
+  "s7": {
+   "start": 385,
+   "end": 389,
+   "sha1": "e17ac37131f3"
+  }
+ }
+}

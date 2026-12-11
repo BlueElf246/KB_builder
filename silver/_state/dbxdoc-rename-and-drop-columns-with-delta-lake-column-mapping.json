@@ -1,0 +1,85 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-rename-and-drop-columns-with-delta-lake-column-mapping",
+ "bronze": "bronze/databricks-docs-de-associate/Rename and drop columns with Delta Lake column mapping.md",
+ "bronze_sha1": "b5636fc06dd3",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "58b3ba6e9a69"
+  },
+  "s1": {
+   "start": 15,
+   "end": 23,
+   "sha1": "2493661cfc5f"
+  },
+  "s2": {
+   "start": 24,
+   "end": 48,
+   "sha1": "62a377a8e7d7"
+  },
+  "s3": {
+   "start": 49,
+   "end": 58,
+   "sha1": "19ec08db7009"
+  },
+  "s4": {
+   "start": 59,
+   "end": 69,
+   "sha1": "f3dd49296860"
+  },
+  "s5": {
+   "start": 70,
+   "end": 80,
+   "sha1": "2960f5a66d0d"
+  },
+  "s6": {
+   "start": 81,
+   "end": 84,
+   "sha1": "fe0c9e9d8b12"
+  },
+  "s7": {
+   "start": 85,
+   "end": 105,
+   "sha1": "417e4bd8f6e9"
+  },
+  "s8": {
+   "start": 106,
+   "end": 114,
+   "sha1": "c8e53247b3dd"
+  },
+  "s9": {
+   "start": 115,
+   "end": 118,
+   "sha1": "395ae53b5079"
+  },
+  "s10": {
+   "start": 119,
+   "end": 128,
+   "sha1": "6f0ff92aef18"
+  },
+  "s11": {
+   "start": 129,
+   "end": 139,
+   "sha1": "af6c0d89f536"
+  },
+  "s12": {
+   "start": 140,
+   "end": 155,
+   "sha1": "c5f5faa4b66b"
+  },
+  "s13": {
+   "start": 156,
+   "end": 163,
+   "sha1": "5cba853be73b"
+  },
+  "s14": {
+   "start": 164,
+   "end": 169,
+   "sha1": "fe3387c4858b"
+  }
+ }
+}

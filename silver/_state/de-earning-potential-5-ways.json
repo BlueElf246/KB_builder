@@ -1,0 +1,100 @@
+{
+ "layout": "standard",
+ "doc_id": "de-earning-potential-5-ways",
+ "bronze": "bronze/5 Unexpected Ways Data Engineers Can Increase Their Earning Potential.md",
+ "bronze_sha1": "2bcc799137f6",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 17,
+   "sha1": "4d7f89a52456"
+  },
+  "s1": {
+   "start": 18,
+   "end": 21,
+   "sha1": "f6eb4361f504"
+  },
+  "s2": {
+   "start": 22,
+   "end": 34,
+   "sha1": "d8d31735f4de"
+  },
+  "s3": {
+   "start": 35,
+   "end": 48,
+   "sha1": "48e4711746df"
+  },
+  "s4": {
+   "start": 49,
+   "end": 52,
+   "sha1": "8c96bac94631"
+  },
+  "s5": {
+   "start": 53,
+   "end": 66,
+   "sha1": "b96064d3233f"
+  },
+  "s6": {
+   "start": 67,
+   "end": 82,
+   "sha1": "99e1851af3e0"
+  },
+  "s7": {
+   "start": 83,
+   "end": 86,
+   "sha1": "e0aa572be8c9"
+  },
+  "s8": {
+   "start": 87,
+   "end": 100,
+   "sha1": "51afca80bb18"
+  },
+  "s9": {
+   "start": 101,
+   "end": 116,
+   "sha1": "9f84b7cc521d"
+  },
+  "s10": {
+   "start": 117,
+   "end": 120,
+   "sha1": "21c1c724c843"
+  },
+  "s11": {
+   "start": 121,
+   "end": 137,
+   "sha1": "8825a38975a7"
+  },
+  "s12": {
+   "start": 138,
+   "end": 148,
+   "sha1": "0202d57d414f"
+  },
+  "s13": {
+   "start": 149,
+   "end": 154,
+   "sha1": "3310bd8e410f"
+  },
+  "s14": {
+   "start": 155,
+   "end": 164,
+   "sha1": "dec7c056fbcc"
+  },
+  "s15": {
+   "start": 165,
+   "end": 172,
+   "sha1": "1fe71a7eaeb8"
+  },
+  "s16": {
+   "start": 173,
+   "end": 184,
+   "sha1": "3bc68ec60dea"
+  },
+  "s17": {
+   "start": 185,
+   "end": 223,
+   "sha1": "8b890d378939"
+  }
+ }
+}

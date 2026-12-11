@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-manage-privileges-in-unity-catalog",
+ "bronze": "bronze/databricks-docs-de-associate/Manage privileges in Unity Catalog.md",
+ "bronze_sha1": "ba69d323eefc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "e101c7ded6c6"
+  },
+  "s1": {
+   "start": 15,
+   "end": 29,
+   "sha1": "9f4c7c8d7489"
+  },
+  "s2": {
+   "start": 30,
+   "end": 37,
+   "sha1": "85716f65888d"
+  },
+  "s3": {
+   "start": 38,
+   "end": 48,
+   "sha1": "39312ea04e37"
+  },
+  "s4": {
+   "start": 49,
+   "end": 89,
+   "sha1": "56c70c53ade5"
+  },
+  "s5": {
+   "start": 90,
+   "end": 107,
+   "sha1": "724b5fe5bd7d"
+  },
+  "s6": {
+   "start": 108,
+   "end": 143,
+   "sha1": "7ae98a308e05"
+  },
+  "s7": {
+   "start": 144,
+   "end": 172,
+   "sha1": "7d97e269df1a"
+  },
+  "s8": {
+   "start": 173,
+   "end": 190,
+   "sha1": "0b68b48c14d3"
+  },
+  "s9": {
+   "start": 191,
+   "end": 211,
+   "sha1": "27639e507a92"
+  },
+  "s10": {
+   "start": 212,
+   "end": 230,
+   "sha1": "31c1685488f5"
+  },
+  "s11": {
+   "start": 231,
+   "end": 232,
+   "sha1": "372e382302f8"
+  },
+  "s12": {
+   "start": 233,
+   "end": 257,
+   "sha1": "cd140546e36f"
+  },
+  "s13": {
+   "start": 258,
+   "end": 299,
+   "sha1": "6fe4ce1c1afc"
+  }
+ }
+}

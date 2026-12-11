@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "ibm-what-is-data-architecture",
+ "bronze": "bronze/What Is Data Architecture.md",
+ "bronze_sha1": "d4aacd98c8bc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 22,
+   "sha1": "802b987e3410"
+  }
+ }
+}

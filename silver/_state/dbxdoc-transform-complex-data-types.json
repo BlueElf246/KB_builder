@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-transform-complex-data-types",
+ "bronze": "bronze/databricks-docs-de-associate/Transform complex data types.md",
+ "bronze_sha1": "f9bea36f6e2c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "c290ee5768be"
+  },
+  "s1": {
+   "start": 15,
+   "end": 30,
+   "sha1": "dd742c22ca08"
+  },
+  "s2": {
+   "start": 31,
+   "end": 49,
+   "sha1": "9e6eec6591d0"
+  },
+  "s3": {
+   "start": 50,
+   "end": 67,
+   "sha1": "143f5e5b6a1f"
+  },
+  "s4": {
+   "start": 68,
+   "end": 85,
+   "sha1": "7d9d48f8990e"
+  },
+  "s5": {
+   "start": 86,
+   "end": 103,
+   "sha1": "f8e1e0c0384f"
+  },
+  "s6": {
+   "start": 104,
+   "end": 139,
+   "sha1": "54419a6f876a"
+  },
+  "s7": {
+   "start": 140,
+   "end": 162,
+   "sha1": "a54e10453991"
+  },
+  "s8": {
+   "start": 163,
+   "end": 191,
+   "sha1": "f62cfbb21cc4"
+  },
+  "s9": {
+   "start": 192,
+   "end": 228,
+   "sha1": "0af0fb637fa6"
+  },
+  "s10": {
+   "start": 229,
+   "end": 250,
+   "sha1": "d81b601b88be"
+  }
+ }
+}

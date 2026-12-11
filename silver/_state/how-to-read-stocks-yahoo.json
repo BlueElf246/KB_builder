@@ -1,0 +1,90 @@
+{
+ "layout": "standard",
+ "doc_id": "how-to-read-stocks-yahoo",
+ "bronze": "bronze/How to Read Stocks for Dummies Tutorial - Investing 101.md",
+ "bronze_sha1": "d3417241810c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 13,
+   "sha1": "e93f7dae5f46"
+  },
+  "s1": {
+   "start": 14,
+   "end": 15,
+   "sha1": "063a03cabf86"
+  },
+  "s2": {
+   "start": 16,
+   "end": 19,
+   "sha1": "113137945094"
+  },
+  "s3": {
+   "start": 20,
+   "end": 25,
+   "sha1": "89d93a4012ff"
+  },
+  "s4": {
+   "start": 26,
+   "end": 37,
+   "sha1": "f664d68103c4"
+  },
+  "s5": {
+   "start": 38,
+   "end": 47,
+   "sha1": "254995c8ee81"
+  },
+  "s6": {
+   "start": 48,
+   "end": 55,
+   "sha1": "2d97051bf732"
+  },
+  "s7": {
+   "start": 56,
+   "end": 67,
+   "sha1": "21addcc2a37e"
+  },
+  "s8": {
+   "start": 68,
+   "end": 77,
+   "sha1": "b7c0eeff2230"
+  },
+  "s9": {
+   "start": 78,
+   "end": 85,
+   "sha1": "6a12f907c080"
+  },
+  "s10": {
+   "start": 86,
+   "end": 93,
+   "sha1": "ce7b6eb6af31"
+  },
+  "s11": {
+   "start": 94,
+   "end": 103,
+   "sha1": "d5d589a608cc"
+  },
+  "s12": {
+   "start": 104,
+   "end": 113,
+   "sha1": "5486d789dd48"
+  },
+  "s13": {
+   "start": 114,
+   "end": 121,
+   "sha1": "249c0d2aeb5d"
+  },
+  "s14": {
+   "start": 122,
+   "end": 129,
+   "sha1": "30e98319e7eb"
+  },
+  "s15": {
+   "start": 130,
+   "end": 136,
+   "sha1": "c665689b6db5"
+  }
+ }
+}

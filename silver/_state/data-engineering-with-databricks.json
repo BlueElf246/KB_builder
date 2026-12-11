@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "data-engineering-with-databricks",
+ "bronze": "bronze/Data Engineering with Databricks.md",
+ "bronze_sha1": "023a4c4e915d",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 11,
+   "end": 110,
+   "sha1": "9519a25ed706"
+  },
+  "s1": {
+   "start": 111,
+   "end": 246,
+   "sha1": "93ff6fbaffd0"
+  },
+  "s2": {
+   "start": 247,
+   "end": 250,
+   "sha1": "4ceb9aab0697"
+  },
+  "s3": {
+   "start": 251,
+   "end": 254,
+   "sha1": "c4d9d513dd43"
+  },
+  "s4": {
+   "start": 255,
+   "end": 260,
+   "sha1": "ce0e4dff2915"
+  },
+  "s5": {
+   "start": 261,
+   "end": 262,
+   "sha1": "d34d4c00ca30"
+  },
+  "s6": {
+   "start": 263,
+   "end": 278,
+   "sha1": "ff36f9cc7fe7"
+  },
+  "s7": {
+   "start": 279,
+   "end": 294,
+   "sha1": "82388adfb549"
+  },
+  "s8": {
+   "start": 295,
+   "end": 317,
+   "sha1": "d394e409f8ef"
+  },
+  "s9": {
+   "start": 318,
+   "end": 324,
+   "sha1": "f5ff9e2b48d2"
+  }
+ }
+}

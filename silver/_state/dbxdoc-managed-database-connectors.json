@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-managed-database-connectors",
+ "bronze": "bronze/databricks-docs-de-associate/Managed database connectors.md",
+ "bronze_sha1": "4f52e356d895",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "b93776c18679"
+  },
+  "s1": {
+   "start": 15,
+   "end": 25,
+   "sha1": "004ad87b70a1"
+  },
+  "s2": {
+   "start": 26,
+   "end": 40,
+   "sha1": "fc1d6afa056f"
+  },
+  "s3": {
+   "start": 41,
+   "end": 47,
+   "sha1": "452293d9a703"
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "layout": "standard",
+ "doc_id": "stock-market-basics-fool",
+ "bronze": "bronze/Stock Market Basics A Beginner's Guide.md",
+ "bronze_sha1": "3cd6df4ad7e1",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 13,
+   "sha1": "64c04b1bfaf5"
+  },
+  "s2": {
+   "start": 14,
+   "end": 32,
+   "sha1": "1c19fdb5aa31"
+  },
+  "s3": {
+   "start": 33,
+   "end": 36,
+   "sha1": "10a1d1ea7502"
+  },
+  "s4": {
+   "start": 37,
+   "end": 40,
+   "sha1": "fe1d5bcb9794"
+  },
+  "s5": {
+   "start": 41,
+   "end": 48,
+   "sha1": "f9b647520cc8"
+  },
+  "s6": {
+   "start": 49,
+   "end": 54,
+   "sha1": "3df279aaa216"
+  },
+  "s7": {
+   "start": 55,
+   "end": 58,
+   "sha1": "df3995fe609b"
+  },
+  "s8": {
+   "start": 59,
+   "end": 62,
+   "sha1": "51d0e0e6ca97"
+  },
+  "s9": {
+   "start": 63,
+   "end": 66,
+   "sha1": "9b8078fe8bd4"
+  },
+  "s10": {
+   "start": 67,
+   "end": 70,
+   "sha1": "2213a7a70d4e"
+  },
+  "s11": {
+   "start": 71,
+   "end": 74,
+   "sha1": "203b97cd1e48"
+  },
+  "s12": {
+   "start": 75,
+   "end": 80,
+   "sha1": "dd027859b3ee"
+  },
+  "s13": {
+   "start": 81,
+   "end": 90,
+   "sha1": "90b79304bf4b"
+  },
+  "s14": {
+   "start": 91,
+   "end": 94,
+   "sha1": "ac538b4d3da9"
+  },
+  "s15": {
+   "start": 95,
+   "end": 98,
+   "sha1": "7e8ddd1d7eba"
+  },
+  "s16": {
+   "start": 99,
+   "end": 102,
+   "sha1": "425f42118b8d"
+  },
+  "s17": {
+   "start": 103,
+   "end": 106,
+   "sha1": "1ec071dc4d82"
+  },
+  "s18": {
+   "start": 107,
+   "end": 114,
+   "sha1": "1864e4a347b0"
+  },
+  "s19": {
+   "start": 115,
+   "end": 134,
+   "sha1": "7e1466324724"
+  },
+  "s20": {
+   "start": 135,
+   "end": 136,
+   "sha1": "ccead98e958d"
+  },
+  "s21": {
+   "start": 137,
+   "end": 140,
+   "sha1": "6208e80a7e5c"
+  },
+  "s22": {
+   "start": 141,
+   "end": 144,
+   "sha1": "76043f798c37"
+  },
+  "s23": {
+   "start": 145,
+   "end": 148,
+   "sha1": "cef791aa0d90"
+  },
+  "s24": {
+   "start": 149,
+   "end": 152,
+   "sha1": "1eedc3d79c83"
+  },
+  "s25": {
+   "start": 153,
+   "end": 165,
+   "sha1": "061a6f5801dd"
+  },
+  "s26": {
+   "start": 166,
+   "end": 173,
+   "sha1": "9ef5f0e6664c"
+  },
+  "s27": {
+   "start": 174,
+   "end": 182,
+   "sha1": "5eb89ca824f8"
+  }
+ }
+}

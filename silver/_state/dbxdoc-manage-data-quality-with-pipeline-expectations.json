@@ -1,0 +1,70 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-manage-data-quality-with-pipeline-expectations",
+ "bronze": "bronze/databricks-docs-de-associate/Manage data quality with pipeline expectations.md",
+ "bronze_sha1": "45f139c5cda5",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "f62b0e005361"
+  },
+  "s1": {
+   "start": 20,
+   "end": 28,
+   "sha1": "d3758bd2ab96"
+  },
+  "s2": {
+   "start": 29,
+   "end": 52,
+   "sha1": "1af076fdc432"
+  },
+  "s3": {
+   "start": 53,
+   "end": 167,
+   "sha1": "da89a9984599"
+  },
+  "s4": {
+   "start": 168,
+   "end": 179,
+   "sha1": "b3b50a30bbcf"
+  },
+  "s5": {
+   "start": 180,
+   "end": 195,
+   "sha1": "98f6efcd5c76"
+  },
+  "s6": {
+   "start": 196,
+   "end": 211,
+   "sha1": "63b583274792"
+  },
+  "s7": {
+   "start": 212,
+   "end": 227,
+   "sha1": "8dff3436b123"
+  },
+  "s8": {
+   "start": 228,
+   "end": 251,
+   "sha1": "ab1a04304e0e"
+  },
+  "s9": {
+   "start": 252,
+   "end": 261,
+   "sha1": "87f7bda1dfa2"
+  },
+  "s10": {
+   "start": 262,
+   "end": 292,
+   "sha1": "fecc6e1d1029"
+  },
+  "s11": {
+   "start": 293,
+   "end": 305,
+   "sha1": "fb951dd988ff"
+  }
+ }
+}

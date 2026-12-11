@@ -1,0 +1,210 @@
+{
+ "layout": "standard",
+ "doc_id": "databricks-de-associate-doc-links",
+ "bronze": "bronze/Databricks DE Associate - curated docs links 2026-11-30.md",
+ "bronze_sha1": "a538c1171b79",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 16,
+   "sha1": "524bee007168"
+  },
+  "s2": {
+   "start": 17,
+   "end": 18,
+   "sha1": "8dd561bff21a"
+  },
+  "s3": {
+   "start": 19,
+   "end": 32,
+   "sha1": "23a431cdcfd9"
+  },
+  "s4": {
+   "start": 33,
+   "end": 46,
+   "sha1": "a61f50371603"
+  },
+  "s5": {
+   "start": 47,
+   "end": 48,
+   "sha1": "efb7413e51ec"
+  },
+  "s6": {
+   "start": 49,
+   "end": 60,
+   "sha1": "e1756799cd06"
+  },
+  "s7": {
+   "start": 61,
+   "end": 69,
+   "sha1": "294fd729031c"
+  },
+  "s8": {
+   "start": 70,
+   "end": 82,
+   "sha1": "4784b9ee2f68"
+  },
+  "s9": {
+   "start": 83,
+   "end": 90,
+   "sha1": "21b2da35fe10"
+  },
+  "s10": {
+   "start": 91,
+   "end": 96,
+   "sha1": "fe66f2d843ec"
+  },
+  "s11": {
+   "start": 97,
+   "end": 101,
+   "sha1": "7b7818132a45"
+  },
+  "s12": {
+   "start": 102,
+   "end": 109,
+   "sha1": "c65494b14b16"
+  },
+  "s13": {
+   "start": 110,
+   "end": 111,
+   "sha1": "fc7956b0bf6a"
+  },
+  "s14": {
+   "start": 112,
+   "end": 121,
+   "sha1": "c6224db48c77"
+  },
+  "s15": {
+   "start": 122,
+   "end": 132,
+   "sha1": "8d4485482e47"
+  },
+  "s16": {
+   "start": 133,
+   "end": 141,
+   "sha1": "3ec1bad4c9c1"
+  },
+  "s17": {
+   "start": 142,
+   "end": 149,
+   "sha1": "e7ff568a9c3c"
+  },
+  "s18": {
+   "start": 150,
+   "end": 155,
+   "sha1": "689a9f953056"
+  },
+  "s19": {
+   "start": 156,
+   "end": 167,
+   "sha1": "1c98f6146b76"
+  },
+  "s20": {
+   "start": 168,
+   "end": 173,
+   "sha1": "8846a5df4239"
+  },
+  "s21": {
+   "start": 174,
+   "end": 175,
+   "sha1": "1ff11b00dbfc"
+  },
+  "s22": {
+   "start": 176,
+   "end": 184,
+   "sha1": "410ffaa08dcc"
+  },
+  "s23": {
+   "start": 185,
+   "end": 196,
+   "sha1": "f994b9d7e0ef"
+  },
+  "s24": {
+   "start": 197,
+   "end": 204,
+   "sha1": "69019af85a5d"
+  },
+  "s25": {
+   "start": 205,
+   "end": 206,
+   "sha1": "03fe10bcea25"
+  },
+  "s26": {
+   "start": 207,
+   "end": 213,
+   "sha1": "c66ed14598e4"
+  },
+  "s27": {
+   "start": 214,
+   "end": 220,
+   "sha1": "c25178425104"
+  },
+  "s28": {
+   "start": 221,
+   "end": 228,
+   "sha1": "f646645e52f7"
+  },
+  "s29": {
+   "start": 229,
+   "end": 235,
+   "sha1": "1834bf5565f7"
+  },
+  "s30": {
+   "start": 236,
+   "end": 237,
+   "sha1": "3ee903f6412f"
+  },
+  "s31": {
+   "start": 238,
+   "end": 242,
+   "sha1": "40244222f079"
+  },
+  "s32": {
+   "start": 243,
+   "end": 247,
+   "sha1": "14f5fc03748b"
+  },
+  "s33": {
+   "start": 248,
+   "end": 255,
+   "sha1": "f681ac7d02d9"
+  },
+  "s34": {
+   "start": 256,
+   "end": 261,
+   "sha1": "0035685727f5"
+  },
+  "s35": {
+   "start": 262,
+   "end": 268,
+   "sha1": "807ee0ccb537"
+  },
+  "s36": {
+   "start": 269,
+   "end": 270,
+   "sha1": "4b4decd9ccdb"
+  },
+  "s37": {
+   "start": 271,
+   "end": 278,
+   "sha1": "4877db22bd94"
+  },
+  "s38": {
+   "start": 279,
+   "end": 287,
+   "sha1": "6b3d203ecb32"
+  },
+  "s39": {
+   "start": 288,
+   "end": 294,
+   "sha1": "2777b057e625"
+  },
+  "s40": {
+   "start": 295,
+   "end": 301,
+   "sha1": "a50fb253718c"
+  }
+ }
+}

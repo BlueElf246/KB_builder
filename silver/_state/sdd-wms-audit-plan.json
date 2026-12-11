@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "sdd-wms-audit-plan",
+ "bronze": "bronze/sdd-wms-audit-trail/sdd-wms-audit-plan.md",
+ "bronze_sha1": "0c4492204eef",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 6,
+   "sha1": "960e399fa071"
+  },
+  "s2": {
+   "start": 7,
+   "end": 16,
+   "sha1": "c7f1fe36c819"
+  },
+  "s3": {
+   "start": 17,
+   "end": 45,
+   "sha1": "81d680af7af7"
+  },
+  "s4": {
+   "start": 46,
+   "end": 70,
+   "sha1": "ce357979b477"
+  },
+  "s5": {
+   "start": 71,
+   "end": 72,
+   "sha1": "cf7e32729110"
+  },
+  "s6": {
+   "start": 73,
+   "end": 88,
+   "sha1": "234b1e2eae58"
+  },
+  "s7": {
+   "start": 89,
+   "end": 102,
+   "sha1": "ebef3293d8ff"
+  },
+  "s8": {
+   "start": 103,
+   "end": 111,
+   "sha1": "e9e8f1e0f108"
+  },
+  "s9": {
+   "start": 112,
+   "end": 114,
+   "sha1": "79e47b8bafbc"
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "layout": "standard",
+ "doc_id": "skill-authoring-best-practices",
+ "bronze": "bronze/Skill authoring best practices.md",
+ "bronze_sha1": "031c285a59b9",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s0": {
+   "start": 11,
+   "end": 14,
+   "sha1": "8bd43f28470b"
+  },
+  "s1": {
+   "start": 15,
+   "end": 16,
+   "sha1": "c1da41c8fbe5"
+  },
+  "s2": {
+   "start": 17,
+   "end": 64,
+   "sha1": "169f5ff37363"
+  },
+  "s3": {
+   "start": 65,
+   "end": 137,
+   "sha1": "bc846d7c1cbd"
+  },
+  "s4": {
+   "start": 138,
+   "end": 149,
+   "sha1": "59b617e97d2e"
+  },
+  "s5": {
+   "start": 150,
+   "end": 151,
+   "sha1": "a04d9be7af5e"
+  },
+  "s6": {
+   "start": 152,
+   "end": 184,
+   "sha1": "20d5f14f4fe6"
+  },
+  "s7": {
+   "start": 185,
+   "end": 226,
+   "sha1": "9bfbba1e5558"
+  },
+  "s8": {
+   "start": 227,
+   "end": 236,
+   "sha1": "1e387b67a899"
+  },
+  "s9": {
+   "start": 237,
+   "end": 258,
+   "sha1": "0e70cf7d0c04"
+  },
+  "s10": {
+   "start": 259,
+   "end": 286,
+   "sha1": "27f57c8d274e"
+  },
+  "s11": {
+   "start": 287,
+   "end": 319,
+   "sha1": "b289b7bb5813"
+  },
+  "s12": {
+   "start": 320,
+   "end": 340,
+   "sha1": "073f5441da04"
+  },
+  "s13": {
+   "start": 341,
+   "end": 370,
+   "sha1": "c20eb5576ab3"
+  },
+  "s14": {
+   "start": 371,
+   "end": 397,
+   "sha1": "9fc619783923"
+  },
+  "s15": {
+   "start": 398,
+   "end": 399,
+   "sha1": "05a90c49f760"
+  },
+  "s16": {
+   "start": 400,
+   "end": 490,
+   "sha1": "e643082fa202"
+  },
+  "s17": {
+   "start": 491,
+   "end": 534,
+   "sha1": "9d8d4542ea7f"
+  },
+  "s18": {
+   "start": 535,
+   "end": 536,
+   "sha1": "22b6efcba5c1"
+  },
+  "s19": {
+   "start": 537,
+   "end": 567,
+   "sha1": "57def515fab7"
+  },
+  "s20": {
+   "start": 568,
+   "end": 585,
+   "sha1": "cba5656e92b3"
+  },
+  "s21": {
+   "start": 586,
+   "end": 587,
+   "sha1": "ed16a59033cb"
+  },
+  "s22": {
+   "start": 588,
+   "end": 638,
+   "sha1": "31e1332dbdc8"
+  },
+  "s23": {
+   "start": 639,
+   "end": 680,
+   "sha1": "857cac39867c"
+  },
+  "s24": {
+   "start": 681,
+   "end": 704,
+   "sha1": "f42fa0d66944"
+  },
+  "s25": {
+   "start": 705,
+   "end": 706,
+   "sha1": "7655aec76f95"
+  },
+  "s26": {
+   "start": 707,
+   "end": 735,
+   "sha1": "e51b92995d75"
+  },
+  "s27": {
+   "start": 736,
+   "end": 775,
+   "sha1": "9bbd51e1d29f"
+  },
+  "s28": {
+   "start": 776,
+   "end": 786,
+   "sha1": "8ab19efe7dd4"
+  },
+  "s29": {
+   "start": 787,
+   "end": 788,
+   "sha1": "15c3a7b8fe14"
+  },
+  "s30": {
+   "start": 789,
+   "end": 797,
+   "sha1": "4805e38587a5"
+  },
+  "s31": {
+   "start": 798,
+   "end": 814,
+   "sha1": "8d0bf3983146"
+  },
+  "s32": {
+   "start": 815,
+   "end": 818,
+   "sha1": "3f626a0dd7e9"
+  },
+  "s33": {
+   "start": 819,
+   "end": 871,
+   "sha1": "ff029d254dc0"
+  },
+  "s34": {
+   "start": 872,
+   "end": 925,
+   "sha1": "caa2c371ddbd"
+  },
+  "s35": {
+   "start": 926,
+   "end": 943,
+   "sha1": "1fecd4339a34"
+  },
+  "s36": {
+   "start": 944,
+   "end": 962,
+   "sha1": "00fe9653e994"
+  },
+  "s37": {
+   "start": 963,
+   "end": 971,
+   "sha1": "e9ff40414de7"
+  },
+  "s38": {
+   "start": 972,
+   "end": 1008,
+   "sha1": "3d09f8f2092f"
+  },
+  "s39": {
+   "start": 1009,
+   "end": 1028,
+   "sha1": "c977f461b3a2"
+  },
+  "s40": {
+   "start": 1029,
+   "end": 1046,
+   "sha1": "206eb03c27de"
+  },
+  "s41": {
+   "start": 1047,
+   "end": 1048,
+   "sha1": "881931fadb3b"
+  },
+  "s42": {
+   "start": 1049,
+   "end": 1057,
+   "sha1": "1e19bdfcfe08"
+  },
+  "s43": {
+   "start": 1058,
+   "end": 1061,
+   "sha1": "9b6933b26ea6"
+  },
+  "s44": {
+   "start": 1062,
+   "end": 1065,
+   "sha1": "d43160ea34d8"
+  },
+  "s45": {
+   "start": 1066,
+   "end": 1078,
+   "sha1": "392e50ea264c"
+  },
+  "s46": {
+   "start": 1079,
+   "end": 1089,
+   "sha1": "b4651089950c"
+  },
+  "s47": {
+   "start": 1090,
+   "end": 1095,
+   "sha1": "a67747559c81"
+  }
+ }
+}

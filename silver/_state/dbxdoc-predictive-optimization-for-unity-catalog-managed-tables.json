@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-predictive-optimization-for-unity-catalog-managed-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Predictive optimization for Unity Catalog managed tables.md",
+ "bronze_sha1": "c433d3f14854",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 26,
+   "sha1": "3d03c457c419"
+  },
+  "s1": {
+   "start": 27,
+   "end": 51,
+   "sha1": "006c6605411b"
+  },
+  "s2": {
+   "start": 52,
+   "end": 57,
+   "sha1": "1c74be502d84"
+  },
+  "s3": {
+   "start": 58,
+   "end": 65,
+   "sha1": "213d2a4ef955"
+  },
+  "s4": {
+   "start": 66,
+   "end": 78,
+   "sha1": "ce4acde25d35"
+  },
+  "s5": {
+   "start": 79,
+   "end": 90,
+   "sha1": "1fec1c2a87fb"
+  },
+  "s6": {
+   "start": 91,
+   "end": 107,
+   "sha1": "e676cac3403a"
+  },
+  "s7": {
+   "start": 108,
+   "end": 117,
+   "sha1": "4c31f43daa9c"
+  },
+  "s8": {
+   "start": 118,
+   "end": 126,
+   "sha1": "3f19a5d0e79a"
+  },
+  "s9": {
+   "start": 127,
+   "end": 145,
+   "sha1": "b212c9f5c9c1"
+  },
+  "s10": {
+   "start": 146,
+   "end": 168,
+   "sha1": "de99161d1dec"
+  },
+  "s11": {
+   "start": 169,
+   "end": 172,
+   "sha1": "6c65ec05d065"
+  },
+  "s12": {
+   "start": 173,
+   "end": 178,
+   "sha1": "69e01d9a56fc"
+  }
+ }
+}

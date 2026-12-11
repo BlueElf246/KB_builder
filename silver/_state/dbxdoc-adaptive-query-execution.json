@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-adaptive-query-execution",
+ "bronze": "bronze/databricks-docs-de-associate/Adaptive query execution.md",
+ "bronze_sha1": "fc43bc577310",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 20,
+   "sha1": "3803c0c7b64e"
+  },
+  "s1": {
+   "start": 21,
+   "end": 29,
+   "sha1": "05e2d0773bcb"
+  },
+  "s2": {
+   "start": 30,
+   "end": 38,
+   "sha1": "ee1fdcfaf900"
+  },
+  "s3": {
+   "start": 39,
+   "end": 44,
+   "sha1": "07f77c4bcd3b"
+  },
+  "s4": {
+   "start": 45,
+   "end": 53,
+   "sha1": "cdc9c505415b"
+  },
+  "s5": {
+   "start": 54,
+   "end": 74,
+   "sha1": "55a0fae38d02"
+  },
+  "s6": {
+   "start": 75,
+   "end": 83,
+   "sha1": "769d6fb0a821"
+  },
+  "s7": {
+   "start": 84,
+   "end": 106,
+   "sha1": "1eaf11cfb26e"
+  },
+  "s8": {
+   "start": 107,
+   "end": 110,
+   "sha1": "30d21630f9d9"
+  },
+  "s9": {
+   "start": 111,
+   "end": 121,
+   "sha1": "352331b4a359"
+  },
+  "s10": {
+   "start": 122,
+   "end": 130,
+   "sha1": "f2c219cab7fb"
+  },
+  "s11": {
+   "start": 131,
+   "end": 140,
+   "sha1": "8b941c592abd"
+  },
+  "s12": {
+   "start": 141,
+   "end": 142,
+   "sha1": "5c51b7e4386a"
+  },
+  "s13": {
+   "start": 143,
+   "end": 149,
+   "sha1": "e59c9fc4bec0"
+  },
+  "s14": {
+   "start": 150,
+   "end": 155,
+   "sha1": "7f5ec03a9576"
+  },
+  "s15": {
+   "start": 156,
+   "end": 159,
+   "sha1": "894e808fb1b3"
+  },
+  "s16": {
+   "start": 160,
+   "end": 163,
+   "sha1": "8c1f0fc37230"
+  },
+  "s17": {
+   "start": 164,
+   "end": 182,
+   "sha1": "0ca903dfbe8c"
+  },
+  "s18": {
+   "start": 183,
+   "end": 185,
+   "sha1": "ccdbc294b81f"
+  }
+ }
+}

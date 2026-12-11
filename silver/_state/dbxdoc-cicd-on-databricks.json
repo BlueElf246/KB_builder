@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-cicd-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/CICD on Databricks.md",
+ "bronze_sha1": "57ab2528ec5e",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 22,
+   "sha1": "45a3aa1d8750"
+  },
+  "s1": {
+   "start": 23,
+   "end": 46,
+   "sha1": "b57622f727cf"
+  },
+  "s2": {
+   "start": 47,
+   "end": 62,
+   "sha1": "833a428f0668"
+  },
+  "s3": {
+   "start": 63,
+   "end": 70,
+   "sha1": "51a4f416e2db"
+  },
+  "s4": {
+   "start": 71,
+   "end": 78,
+   "sha1": "2f27686222c3"
+  }
+ }
+}

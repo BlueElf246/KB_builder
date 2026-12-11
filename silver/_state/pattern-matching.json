@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "pattern-matching",
+ "bronze": "bronze/graphrag-retrieval-strategies/Pattern Matching.md",
+ "bronze_sha1": "e2e6b31eb34e",
+ "parser_version": 1,
+ "written": "2026-12-10",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "3aed72cd66c6"
+  },
+  "s1": {
+   "start": 17,
+   "end": 26,
+   "sha1": "e5ccd6effd26"
+  }
+ }
+}

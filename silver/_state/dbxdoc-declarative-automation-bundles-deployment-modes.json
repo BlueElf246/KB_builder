@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-declarative-automation-bundles-deployment-modes",
+ "bronze": "bronze/databricks-docs-de-associate/Declarative Automation Bundles deployment modes.md",
+ "bronze_sha1": "b2de89bab7bc",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "0b8126d7941c"
+  },
+  "s1": {
+   "start": 19,
+   "end": 37,
+   "sha1": "25ee23544b5f"
+  },
+  "s2": {
+   "start": 38,
+   "end": 64,
+   "sha1": "7c8b5389871d"
+  },
+  "s3": {
+   "start": 65,
+   "end": 87,
+   "sha1": "285d2ff7792a"
+  }
+ }
+}

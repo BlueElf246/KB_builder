@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "vaccine-dataplatform-constitution-evidence",
+ "bronze": "bronze/sdd-wms-audit-trail/vaccine-dataplatform-constitution-evidence.md",
+ "bronze_sha1": "826605dccf71",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 9,
+   "sha1": "c14d7d31877d"
+  },
+  "s2": {
+   "start": 10,
+   "end": 24,
+   "sha1": "8f1ec0691c01"
+  },
+  "s3": {
+   "start": 25,
+   "end": 36,
+   "sha1": "752ea15d3512"
+  },
+  "s4": {
+   "start": 37,
+   "end": 48,
+   "sha1": "90157a1048de"
+  },
+  "s5": {
+   "start": 49,
+   "end": 57,
+   "sha1": "f69735a0ad48"
+  },
+  "s6": {
+   "start": 58,
+   "end": 60,
+   "sha1": "64a3e48c6a8e"
+  }
+ }
+}

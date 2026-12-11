@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-read-and-write-json-files",
+ "bronze": "bronze/databricks-docs-de-associate/Read and write JSON files.md",
+ "bronze_sha1": "b9bd3daca8b7",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "ddd2453c933a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "0d9399343d3d"
+  },
+  "s2": {
+   "start": 19,
+   "end": 22,
+   "sha1": "abb5bbab9779"
+  },
+  "s3": {
+   "start": 23,
+   "end": 26,
+   "sha1": "1bd946d32e7b"
+  },
+  "s4": {
+   "start": 27,
+   "end": 56,
+   "sha1": "2737456eb4c7"
+  },
+  "s5": {
+   "start": 57,
+   "end": 82,
+   "sha1": "4124f4786f29"
+  },
+  "s6": {
+   "start": 83,
+   "end": 105,
+   "sha1": "20aab54186ad"
+  },
+  "s7": {
+   "start": 106,
+   "end": 133,
+   "sha1": "efce63917db4"
+  },
+  "s8": {
+   "start": 134,
+   "end": 179,
+   "sha1": "5a971c77dcc5"
+  },
+  "s9": {
+   "start": 180,
+   "end": 183,
+   "sha1": "ed4b4f7751da"
+  }
+ }
+}

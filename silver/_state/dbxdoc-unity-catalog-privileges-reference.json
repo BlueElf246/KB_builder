@@ -1,0 +1,355 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-privileges-reference",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog privileges reference.md",
+ "bronze_sha1": "bbe25b6a5c0b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "d2c0b5786155"
+  },
+  "s1": {
+   "start": 20,
+   "end": 28,
+   "sha1": "d51f4fc881ee"
+  },
+  "s2": {
+   "start": 29,
+   "end": 57,
+   "sha1": "8d49068ab3e7"
+  },
+  "s3": {
+   "start": 58,
+   "end": 127,
+   "sha1": "2de2dc85fe59"
+  },
+  "s4": {
+   "start": 128,
+   "end": 131,
+   "sha1": "4fe4ee363820"
+  },
+  "s5": {
+   "start": 132,
+   "end": 137,
+   "sha1": "2d6f660423f6"
+  },
+  "s6": {
+   "start": 138,
+   "end": 176,
+   "sha1": "fd5d85b67ecc"
+  },
+  "s7": {
+   "start": 177,
+   "end": 193,
+   "sha1": "9287d867d339"
+  },
+  "s8": {
+   "start": 194,
+   "end": 212,
+   "sha1": "0b483318e990"
+  },
+  "s9": {
+   "start": 213,
+   "end": 218,
+   "sha1": "9be62de6ea98"
+  },
+  "s10": {
+   "start": 219,
+   "end": 224,
+   "sha1": "c06cd0cf6f33"
+  },
+  "s11": {
+   "start": 225,
+   "end": 231,
+   "sha1": "7d6b95b6ca55"
+  },
+  "s12": {
+   "start": 232,
+   "end": 238,
+   "sha1": "29ebcae0405b"
+  },
+  "s13": {
+   "start": 239,
+   "end": 244,
+   "sha1": "553886d389c7"
+  },
+  "s14": {
+   "start": 245,
+   "end": 250,
+   "sha1": "8aeba9cda59b"
+  },
+  "s15": {
+   "start": 251,
+   "end": 256,
+   "sha1": "8ebe92a89c2f"
+  },
+  "s16": {
+   "start": 257,
+   "end": 264,
+   "sha1": "159a2b16b094"
+  },
+  "s17": {
+   "start": 265,
+   "end": 275,
+   "sha1": "341c89bab155"
+  },
+  "s18": {
+   "start": 276,
+   "end": 281,
+   "sha1": "06b35289317e"
+  },
+  "s19": {
+   "start": 282,
+   "end": 289,
+   "sha1": "95db5a9f6e8f"
+  },
+  "s20": {
+   "start": 290,
+   "end": 297,
+   "sha1": "b3974f77aa4d"
+  },
+  "s21": {
+   "start": 298,
+   "end": 303,
+   "sha1": "bab5ff4d9453"
+  },
+  "s22": {
+   "start": 304,
+   "end": 311,
+   "sha1": "70c165366aa1"
+  },
+  "s23": {
+   "start": 312,
+   "end": 319,
+   "sha1": "6269f1b695b7"
+  },
+  "s24": {
+   "start": 320,
+   "end": 327,
+   "sha1": "cebaf892b833"
+  },
+  "s25": {
+   "start": 328,
+   "end": 333,
+   "sha1": "197b310f66d3"
+  },
+  "s26": {
+   "start": 334,
+   "end": 339,
+   "sha1": "c16f883e0e07"
+  },
+  "s27": {
+   "start": 340,
+   "end": 347,
+   "sha1": "50f8a013eeb4"
+  },
+  "s28": {
+   "start": 348,
+   "end": 353,
+   "sha1": "c38f50d15e7e"
+  },
+  "s29": {
+   "start": 354,
+   "end": 359,
+   "sha1": "7515e8a27f20"
+  },
+  "s30": {
+   "start": 360,
+   "end": 367,
+   "sha1": "5e3a76240143"
+  },
+  "s31": {
+   "start": 368,
+   "end": 375,
+   "sha1": "d7f9b639953f"
+  },
+  "s32": {
+   "start": 376,
+   "end": 385,
+   "sha1": "ee0621b154a5"
+  },
+  "s33": {
+   "start": 386,
+   "end": 396,
+   "sha1": "48f2dc4b62b4"
+  },
+  "s34": {
+   "start": 397,
+   "end": 402,
+   "sha1": "6bb3edee978f"
+  },
+  "s35": {
+   "start": 403,
+   "end": 412,
+   "sha1": "fb3c39aaf6be"
+  },
+  "s36": {
+   "start": 413,
+   "end": 422,
+   "sha1": "252cf87d9f6f"
+  },
+  "s37": {
+   "start": 423,
+   "end": 432,
+   "sha1": "0132d6df74e6"
+  },
+  "s38": {
+   "start": 433,
+   "end": 447,
+   "sha1": "68f48bdbf3fd"
+  },
+  "s39": {
+   "start": 448,
+   "end": 460,
+   "sha1": "dfff238a0668"
+  },
+  "s40": {
+   "start": 461,
+   "end": 470,
+   "sha1": "7f332f8a01ff"
+  },
+  "s41": {
+   "start": 471,
+   "end": 484,
+   "sha1": "35abd77fb037"
+  },
+  "s42": {
+   "start": 485,
+   "end": 490,
+   "sha1": "3a14db122396"
+  },
+  "s43": {
+   "start": 491,
+   "end": 499,
+   "sha1": "1805fce002a3"
+  },
+  "s44": {
+   "start": 500,
+   "end": 507,
+   "sha1": "f9d7938afc49"
+  },
+  "s45": {
+   "start": 508,
+   "end": 519,
+   "sha1": "f930ae8b0c4e"
+  },
+  "s46": {
+   "start": 520,
+   "end": 540,
+   "sha1": "74a42b038397"
+  },
+  "s47": {
+   "start": 541,
+   "end": 549,
+   "sha1": "84476dca15fb"
+  },
+  "s48": {
+   "start": 550,
+   "end": 558,
+   "sha1": "07404e4cda20"
+  },
+  "s49": {
+   "start": 559,
+   "end": 567,
+   "sha1": "0b6a72127470"
+  },
+  "s50": {
+   "start": 568,
+   "end": 579,
+   "sha1": "4183b7dda39d"
+  },
+  "s51": {
+   "start": 580,
+   "end": 588,
+   "sha1": "0ef824471b27"
+  },
+  "s52": {
+   "start": 589,
+   "end": 598,
+   "sha1": "4bf708a801ab"
+  },
+  "s53": {
+   "start": 599,
+   "end": 610,
+   "sha1": "dc6f5ce03027"
+  },
+  "s54": {
+   "start": 611,
+   "end": 616,
+   "sha1": "eeee80768792"
+  },
+  "s55": {
+   "start": 617,
+   "end": 630,
+   "sha1": "7a3b2d93f2fc"
+  },
+  "s56": {
+   "start": 631,
+   "end": 639,
+   "sha1": "bb4df7cf0c94"
+  },
+  "s57": {
+   "start": 640,
+   "end": 651,
+   "sha1": "c4dc293b0219"
+  },
+  "s58": {
+   "start": 652,
+   "end": 660,
+   "sha1": "174d67575a75"
+  },
+  "s59": {
+   "start": 661,
+   "end": 669,
+   "sha1": "0a4a9e4bab81"
+  },
+  "s60": {
+   "start": 670,
+   "end": 673,
+   "sha1": "c28ee1013ebf"
+  },
+  "s61": {
+   "start": 674,
+   "end": 679,
+   "sha1": "02810c90767c"
+  },
+  "s62": {
+   "start": 680,
+   "end": 685,
+   "sha1": "a4f186bb9642"
+  },
+  "s63": {
+   "start": 686,
+   "end": 691,
+   "sha1": "98a80ef22b65"
+  },
+  "s64": {
+   "start": 692,
+   "end": 697,
+   "sha1": "f1f6536c9e02"
+  },
+  "s65": {
+   "start": 698,
+   "end": 705,
+   "sha1": "9988a2dfa156"
+  },
+  "s66": {
+   "start": 706,
+   "end": 711,
+   "sha1": "095238486ba0"
+  },
+  "s67": {
+   "start": 712,
+   "end": 719,
+   "sha1": "295b7b91a95d"
+  },
+  "s68": {
+   "start": 720,
+   "end": 726,
+   "sha1": "a9421ed40419"
+  }
+ }
+}

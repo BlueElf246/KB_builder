@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "text-chunking",
+ "bronze": "bronze/graphrag-retrieval-strategies/Text Chunking.md",
+ "bronze_sha1": "7e8d17b9657b",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 26,
+   "sha1": "23856b06c0b4"
+  }
+ }
+}

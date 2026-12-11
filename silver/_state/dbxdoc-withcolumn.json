@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-withcolumn",
+ "bronze": "bronze/databricks-docs-de-associate/withColumn.md",
+ "bronze_sha1": "018134cc36ee",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "01a8a59654bd"
+  },
+  "s1": {
+   "start": 15,
+   "end": 20,
+   "sha1": "be8578b7bc7d"
+  },
+  "s2": {
+   "start": 21,
+   "end": 27,
+   "sha1": "ee198558ef2e"
+  },
+  "s3": {
+   "start": 28,
+   "end": 31,
+   "sha1": "c694368ee598"
+  },
+  "s4": {
+   "start": 32,
+   "end": 35,
+   "sha1": "dd095aaeca1a"
+  },
+  "s5": {
+   "start": 36,
+   "end": 47,
+   "sha1": "e70186857a74"
+  }
+ }
+}

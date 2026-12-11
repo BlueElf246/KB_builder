@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-select-rows-to-ingest",
+ "bronze": "bronze/databricks-docs-de-associate/Select rows to ingest.md",
+ "bronze_sha1": "412745900c1e",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "3e2ae23d6b9f"
+  },
+  "s1": {
+   "start": 17,
+   "end": 25,
+   "sha1": "b3d027f47321"
+  },
+  "s2": {
+   "start": 26,
+   "end": 31,
+   "sha1": "2c11c96f7e47"
+  },
+  "s3": {
+   "start": 32,
+   "end": 42,
+   "sha1": "fbcc91a5868f"
+  },
+  "s4": {
+   "start": 43,
+   "end": 73,
+   "sha1": "3a95222d3353"
+  },
+  "s5": {
+   "start": 74,
+   "end": 156,
+   "sha1": "a3afcfd1a340"
+  },
+  "s6": {
+   "start": 157,
+   "end": 171,
+   "sha1": "cfb61c4db0ad"
+  },
+  "s7": {
+   "start": 172,
+   "end": 182,
+   "sha1": "e53ce4911587"
+  },
+  "s8": {
+   "start": 183,
+   "end": 188,
+   "sha1": "c5495dc06af9"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-permissions-model-concepts",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog permissions model concepts.md",
+ "bronze_sha1": "ccd03369ba5f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "5d27d0ea2180"
+  },
+  "s1": {
+   "start": 17,
+   "end": 27,
+   "sha1": "c4ab4c459027"
+  },
+  "s2": {
+   "start": 28,
+   "end": 47,
+   "sha1": "6d4f1bc1a9ff"
+  },
+  "s3": {
+   "start": 48,
+   "end": 61,
+   "sha1": "05435dca0a10"
+  },
+  "s4": {
+   "start": 62,
+   "end": 77,
+   "sha1": "1f7e9c09816d"
+  },
+  "s5": {
+   "start": 78,
+   "end": 101,
+   "sha1": "06b917f78f30"
+  },
+  "s6": {
+   "start": 102,
+   "end": 114,
+   "sha1": "e23495008f45"
+  },
+  "s7": {
+   "start": 115,
+   "end": 124,
+   "sha1": "c45ede3fd89f"
+  },
+  "s8": {
+   "start": 125,
+   "end": 132,
+   "sha1": "b8fc6f9fc841"
+  },
+  "s9": {
+   "start": 133,
+   "end": 145,
+   "sha1": "c43346ca7b28"
+  },
+  "s10": {
+   "start": 146,
+   "end": 170,
+   "sha1": "76594e14b660"
+  },
+  "s11": {
+   "start": 171,
+   "end": 192,
+   "sha1": "c62d1e4a0e2e"
+  },
+  "s12": {
+   "start": 193,
+   "end": 217,
+   "sha1": "fc17986b991f"
+  },
+  "s13": {
+   "start": 218,
+   "end": 244,
+   "sha1": "529aa77062df"
+  }
+ }
+}

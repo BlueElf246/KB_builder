@@ -1,0 +1,55 @@
+{
+ "layout": "standard",
+ "doc_id": "vaccine-tang-2-lint-ci-draft",
+ "bronze": "bronze/sdd-wms-audit-trail/vaccine-tang-2-lint-ci-draft.md",
+ "bronze_sha1": "beff34fb4407",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 16,
+   "sha1": "1c333b3b7c91"
+  },
+  "s2": {
+   "start": 17,
+   "end": 25,
+   "sha1": "3324ffb6997f"
+  },
+  "s3": {
+   "start": 26,
+   "end": 46,
+   "sha1": "0cfda14dd8a4"
+  },
+  "s4": {
+   "start": 47,
+   "end": 55,
+   "sha1": "d178fcdbfcf6"
+  },
+  "s5": {
+   "start": 56,
+   "end": 79,
+   "sha1": "e2a29573da6a"
+  },
+  "s6": {
+   "start": 80,
+   "end": 106,
+   "sha1": "0b29aff4df74"
+  },
+  "s7": {
+   "start": 107,
+   "end": 117,
+   "sha1": "3d6c9c34570d"
+  },
+  "s8": {
+   "start": 118,
+   "end": 131,
+   "sha1": "54a260c6c1e7"
+  },
+  "s9": {
+   "start": 132,
+   "end": 137,
+   "sha1": "354b31568d5f"
+  }
+ }
+}

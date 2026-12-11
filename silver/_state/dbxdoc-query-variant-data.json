@@ -1,0 +1,70 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-query-variant-data",
+ "bronze": "bronze/databricks-docs-de-associate/Query variant data.md",
+ "bronze_sha1": "bb1124e4a4d0",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "68a401501e23"
+  },
+  "s1": {
+   "start": 22,
+   "end": 152,
+   "sha1": "2906e761c7b6"
+  },
+  "s2": {
+   "start": 153,
+   "end": 172,
+   "sha1": "6e75b1ff4e82"
+  },
+  "s3": {
+   "start": 173,
+   "end": 213,
+   "sha1": "974179872b34"
+  },
+  "s4": {
+   "start": 214,
+   "end": 254,
+   "sha1": "3aab5beb322c"
+  },
+  "s5": {
+   "start": 255,
+   "end": 285,
+   "sha1": "99ea455fb035"
+  },
+  "s6": {
+   "start": 286,
+   "end": 363,
+   "sha1": "f578870cbc98"
+  },
+  "s7": {
+   "start": 364,
+   "end": 444,
+   "sha1": "5dc7c1c061e8"
+  },
+  "s8": {
+   "start": 445,
+   "end": 480,
+   "sha1": "6bee783fa9e9"
+  },
+  "s9": {
+   "start": 481,
+   "end": 563,
+   "sha1": "3a181034ce48"
+  },
+  "s10": {
+   "start": 564,
+   "end": 612,
+   "sha1": "795152a8e650"
+  },
+  "s11": {
+   "start": 613,
+   "end": 616,
+   "sha1": "b3d0ecc398d5"
+  }
+ }
+}

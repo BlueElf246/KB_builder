@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-diagnose-cost-and-performance-issues-using-the-spark-ui",
+ "bronze": "bronze/databricks-docs-de-associate/Diagnose cost and performance issues using the Spark UI.md",
+ "bronze_sha1": "e95ec82ecc49",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "997c80b44414"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "2726004ce59a"
+  },
+  "s2": {
+   "start": 23,
+   "end": 34,
+   "sha1": "1a33645524d3"
+  },
+  "s3": {
+   "start": 35,
+   "end": 43,
+   "sha1": "91fc2ada19b3"
+  },
+  "s4": {
+   "start": 44,
+   "end": 46,
+   "sha1": "f0f7197d6e6e"
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-tutorial-load-and-transform-data-using-apache-spark-dataframes",
+ "bronze": "bronze/databricks-docs-de-associate/Tutorial Load and transform data using Apache Spark DataFrames.md",
+ "bronze_sha1": "ea2c2bce6ced",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 52,
+   "sha1": "2abdbc39ba59"
+  },
+  "s1": {
+   "start": 53,
+   "end": 58,
+   "sha1": "8cb45554d5b7"
+  },
+  "s2": {
+   "start": 59,
+   "end": 73,
+   "sha1": "1d89e3701159"
+  },
+  "s3": {
+   "start": 74,
+   "end": 154,
+   "sha1": "3225636e2c5b"
+  },
+  "s4": {
+   "start": 155,
+   "end": 192,
+   "sha1": "5e2ab7cb4693"
+  },
+  "s5": {
+   "start": 193,
+   "end": 227,
+   "sha1": "546429f8855c"
+  },
+  "s6": {
+   "start": 228,
+   "end": 231,
+   "sha1": "6db91f6f4ab3"
+  },
+  "s7": {
+   "start": 232,
+   "end": 256,
+   "sha1": "d70a15aa5d62"
+  },
+  "s8": {
+   "start": 257,
+   "end": 279,
+   "sha1": "f1dcf7b50530"
+  },
+  "s9": {
+   "start": 280,
+   "end": 300,
+   "sha1": "d59b73266e96"
+  },
+  "s10": {
+   "start": 301,
+   "end": 304,
+   "sha1": "3494a9f5e7eb"
+  },
+  "s11": {
+   "start": 305,
+   "end": 321,
+   "sha1": "76b950ea1b4c"
+  },
+  "s12": {
+   "start": 322,
+   "end": 338,
+   "sha1": "84e7983c5810"
+  },
+  "s13": {
+   "start": 339,
+   "end": 361,
+   "sha1": "c08f6a15dc3e"
+  },
+  "s14": {
+   "start": 362,
+   "end": 383,
+   "sha1": "227ce1d74096"
+  },
+  "s15": {
+   "start": 384,
+   "end": 387,
+   "sha1": "26871fed060b"
+  },
+  "s16": {
+   "start": 388,
+   "end": 408,
+   "sha1": "ea50f3ccbc6d"
+  },
+  "s17": {
+   "start": 409,
+   "end": 425,
+   "sha1": "e374dc2056d5"
+  },
+  "s18": {
+   "start": 426,
+   "end": 444,
+   "sha1": "0e70d935fe45"
+  },
+  "s19": {
+   "start": 445,
+   "end": 448,
+   "sha1": "b5abf6b12be7"
+  },
+  "s20": {
+   "start": 449,
+   "end": 467,
+   "sha1": "190b2b611830"
+  },
+  "s21": {
+   "start": 468,
+   "end": 490,
+   "sha1": "07cb1b6e583b"
+  },
+  "s22": {
+   "start": 491,
+   "end": 509,
+   "sha1": "bbab6fb1a5f3"
+  },
+  "s23": {
+   "start": 510,
+   "end": 515,
+   "sha1": "895aaa331f7f"
+  },
+  "s24": {
+   "start": 516,
+   "end": 519,
+   "sha1": "6c9ff70113f2"
+  },
+  "s25": {
+   "start": 520,
+   "end": 523,
+   "sha1": "9c407908c3f4"
+  },
+  "s26": {
+   "start": 524,
+   "end": 525,
+   "sha1": "8a7a085e3dde"
+  },
+  "s27": {
+   "start": 526,
+   "end": 531,
+   "sha1": "9831ca9e31b1"
+  }
+ }
+}

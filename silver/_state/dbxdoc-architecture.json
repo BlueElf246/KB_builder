@@ -1,0 +1,25 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-architecture",
+ "bronze": "bronze/databricks-docs-de-associate/Architecture.md",
+ "bronze_sha1": "e13a26f7f6be",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "7c30036350e8"
+  },
+  "s1": {
+   "start": 15,
+   "end": 24,
+   "sha1": "565d65ae1286"
+  },
+  "s2": {
+   "start": 25,
+   "end": 34,
+   "sha1": "bb8ac01146b3"
+  }
+ }
+}

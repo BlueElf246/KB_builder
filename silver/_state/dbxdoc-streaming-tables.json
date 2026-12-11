@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-streaming-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Streaming tables.md",
+ "bronze_sha1": "7d11a64a8b27",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 39,
+   "sha1": "c2d21430a4f4"
+  },
+  "s1": {
+   "start": 40,
+   "end": 53,
+   "sha1": "037da84f9fa3"
+  },
+  "s2": {
+   "start": 54,
+   "end": 68,
+   "sha1": "e010361825e4"
+  },
+  "s3": {
+   "start": 69,
+   "end": 78,
+   "sha1": "3bf95f7e01d5"
+  },
+  "s4": {
+   "start": 79,
+   "end": 82,
+   "sha1": "587873732f2c"
+  }
+ }
+}

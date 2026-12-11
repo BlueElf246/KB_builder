@@ -1,0 +1,125 @@
+{
+ "layout": "standard",
+ "doc_id": "how-to-move-beyond-a-monolithic-data-lake-to-a-distributed-data-mesh",
+ "bronze": "bronze/How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh.md",
+ "bronze_sha1": "46eac20092a4",
+ "parser_version": 1,
+ "written": "2026-12-11",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "007c783d7c40"
+  },
+  "s1": {
+   "start": 24,
+   "end": 34,
+   "sha1": "af7e0bd9dedd"
+  },
+  "s2": {
+   "start": 35,
+   "end": 38,
+   "sha1": "2976c0845474"
+  },
+  "s3": {
+   "start": 39,
+   "end": 68,
+   "sha1": "d474ab13b0fb"
+  },
+  "s4": {
+   "start": 69,
+   "end": 88,
+   "sha1": "67b8805c1c55"
+  },
+  "s5": {
+   "start": 89,
+   "end": 105,
+   "sha1": "10c0befe1ca2"
+  },
+  "s6": {
+   "start": 106,
+   "end": 120,
+   "sha1": "bf1dae1df1f4"
+  },
+  "s7": {
+   "start": 121,
+   "end": 122,
+   "sha1": "25078c6025a9"
+  },
+  "s8": {
+   "start": 123,
+   "end": 145,
+   "sha1": "07144c96384d"
+  },
+  "s9": {
+   "start": 146,
+   "end": 161,
+   "sha1": "3686ebf0801d"
+  },
+  "s10": {
+   "start": 162,
+   "end": 167,
+   "sha1": "731eec0b3c55"
+  },
+  "s11": {
+   "start": 168,
+   "end": 182,
+   "sha1": "922d9387637f"
+  },
+  "s12": {
+   "start": 183,
+   "end": 186,
+   "sha1": "8e4083c0460c"
+  },
+  "s13": {
+   "start": 187,
+   "end": 203,
+   "sha1": "7cc9b7837f8f"
+  },
+  "s14": {
+   "start": 204,
+   "end": 209,
+   "sha1": "60fc6ed7c0e6"
+  },
+  "s15": {
+   "start": 210,
+   "end": 213,
+   "sha1": "2be167076934"
+  },
+  "s16": {
+   "start": 214,
+   "end": 221,
+   "sha1": "1e5e354c09c9"
+  },
+  "s17": {
+   "start": 222,
+   "end": 225,
+   "sha1": "61564f5694cf"
+  },
+  "s18": {
+   "start": 226,
+   "end": 233,
+   "sha1": "eeba4a2164a5"
+  },
+  "s19": {
+   "start": 234,
+   "end": 239,
+   "sha1": "5f07690d8bcb"
+  },
+  "s20": {
+   "start": 240,
+   "end": 256,
+   "sha1": "2ae2149de8e6"
+  },
+  "s21": {
+   "start": 257,
+   "end": 289,
+   "sha1": "335bd26f25c6"
+  },
+  "s22": {
+   "start": 290,
+   "end": 324,
+   "sha1": "eacc206a1a24"
+  }
+ }
+}

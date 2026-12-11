@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-trigger-jobs-when-new-files-arrive",
+ "bronze": "bronze/databricks-docs-de-associate/Trigger jobs when new files arrive.md",
+ "bronze_sha1": "51eb1cc7a5b1",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "6b28995602a1"
+  },
+  "s1": {
+   "start": 15,
+   "end": 35,
+   "sha1": "4b35d367b709"
+  },
+  "s2": {
+   "start": 36,
+   "end": 43,
+   "sha1": "fb0029072613"
+  },
+  "s3": {
+   "start": 44,
+   "end": 52,
+   "sha1": "4d866092e20d"
+  },
+  "s4": {
+   "start": 53,
+   "end": 70,
+   "sha1": "550f5c129747"
+  },
+  "s5": {
+   "start": 71,
+   "end": 79,
+   "sha1": "a6a642705a53"
+  },
+  "s6": {
+   "start": 80,
+   "end": 87,
+   "sha1": "b8e206175b50"
+  },
+  "s7": {
+   "start": 88,
+   "end": 95,
+   "sha1": "723a12507ef4"
+  },
+  "s8": {
+   "start": 96,
+   "end": 104,
+   "sha1": "b33b9b2ce40d"
+  },
+  "s9": {
+   "start": 105,
+   "end": 154,
+   "sha1": "8afeeab19c5b"
+  },
+  "s10": {
+   "start": 155,
+   "end": 158,
+   "sha1": "11dfe6bfa0e2"
+  },
+  "s11": {
+   "start": 159,
+   "end": 174,
+   "sha1": "2e6cdcd5f686"
+  },
+  "s12": {
+   "start": 175,
+   "end": 179,
+   "sha1": "d23d4b87e952"
+  }
+ }
+}

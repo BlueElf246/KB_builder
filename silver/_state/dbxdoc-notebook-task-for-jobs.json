@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-notebook-task-for-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Notebook task for jobs.md",
+ "bronze_sha1": "40b8c566ee11",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "5ee8cb57e3c9"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "04119ad18129"
+  },
+  "s2": {
+   "start": 19,
+   "end": 30,
+   "sha1": "24c4bb15a6c3"
+  },
+  "s3": {
+   "start": 31,
+   "end": 34,
+   "sha1": "7df446ea3a2f"
+  },
+  "s4": {
+   "start": 35,
+   "end": 44,
+   "sha1": "e3536439795f"
+  },
+  "s5": {
+   "start": 45,
+   "end": 60,
+   "sha1": "aba697943a09"
+  },
+  "s6": {
+   "start": 61,
+   "end": 72,
+   "sha1": "74fd710e4967"
+  },
+  "s7": {
+   "start": 73,
+   "end": 80,
+   "sha1": "1d31b113e500"
+  },
+  "s8": {
+   "start": 81,
+   "end": 86,
+   "sha1": "e7719c2b0931"
+  },
+  "s9": {
+   "start": 87,
+   "end": 92,
+   "sha1": "fda3a5c5e2cc"
+  },
+  "s10": {
+   "start": 93,
+   "end": 97,
+   "sha1": "858bcf9174d4"
+  }
+ }
+}

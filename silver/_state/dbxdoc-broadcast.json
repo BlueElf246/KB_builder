@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-broadcast",
+ "bronze": "bronze/databricks-docs-de-associate/broadcast.md",
+ "bronze_sha1": "8fcb33d8ef5d",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "ec0380bacd3b"
+  },
+  "s1": {
+   "start": 15,
+   "end": 22,
+   "sha1": "3b84479f76bf"
+  },
+  "s2": {
+   "start": 23,
+   "end": 28,
+   "sha1": "038a10897fb9"
+  },
+  "s3": {
+   "start": 29,
+   "end": 32,
+   "sha1": "3039f06e9f5b"
+  },
+  "s4": {
+   "start": 33,
+   "end": 49,
+   "sha1": "0104566f6f45"
+  }
+ }
+}

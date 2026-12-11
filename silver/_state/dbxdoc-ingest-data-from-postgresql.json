@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-ingest-data-from-postgresql",
+ "bronze": "bronze/databricks-docs-de-associate/Ingest data from PostgreSQL.md",
+ "bronze_sha1": "05f102089655",
+ "parser_version": 1,
+ "written": "2026-12-07",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "9e0015abf90b"
+  },
+  "s1": {
+   "start": 18,
+   "end": 65,
+   "sha1": "58250d9acd9c"
+  },
+  "s2": {
+   "start": 66,
+   "end": 91,
+   "sha1": "0e86830e20b8"
+  },
+  "s3": {
+   "start": 92,
+   "end": 220,
+   "sha1": "9b2ddf529c0e"
+  },
+  "s4": {
+   "start": 221,
+   "end": 305,
+   "sha1": "c34dac8bb206"
+  },
+  "s5": {
+   "start": 306,
+   "end": 309,
+   "sha1": "cedc491317fe"
+  },
+  "s6": {
+   "start": 310,
+   "end": 318,
+   "sha1": "895078b4bd46"
+  },
+  "s7": {
+   "start": 319,
+   "end": 326,
+   "sha1": "ea009854fb9c"
+  }
+ }
+}

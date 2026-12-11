@@ -1,0 +1,6 @@
+{
+  "attachmentFolderPath": "raw/attachments",
+  "userIgnoreFilters": [
+    "tools/clipper/node_modules/"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "layout": "standard",
+ "doc_id": "choosing-between-a-materialized-view-and-a-job-maintained-delta-table-for-an-expensive-sql-query",
+ "bronze": "bronze/Choosing between a materialized view and a job-maintained Delta table for an expensive SQL query.md",
+ "bronze_sha1": "ff5064fe8a3b",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 76,
+   "sha1": "b7a208da00f9"
+  }
+ }
+}

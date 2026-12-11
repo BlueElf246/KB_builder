@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-monitor-lakeflow-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Monitor Lakeflow Jobs.md",
+ "bronze_sha1": "2d632e77ce3b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "ecddb37f2a82"
+  },
+  "s1": {
+   "start": 19,
+   "end": 41,
+   "sha1": "c668d620eece"
+  },
+  "s2": {
+   "start": 42,
+   "end": 70,
+   "sha1": "91b344a986e5"
+  },
+  "s3": {
+   "start": 71,
+   "end": 86,
+   "sha1": "e6e4c994f132"
+  },
+  "s4": {
+   "start": 87,
+   "end": 112,
+   "sha1": "c0f1ef5f3456"
+  },
+  "s5": {
+   "start": 113,
+   "end": 154,
+   "sha1": "c7bcf3c502cd"
+  },
+  "s6": {
+   "start": 155,
+   "end": 162,
+   "sha1": "863b53c2a7b1"
+  },
+  "s7": {
+   "start": 163,
+   "end": 176,
+   "sha1": "80469ce10f61"
+  },
+  "s8": {
+   "start": 177,
+   "end": 185,
+   "sha1": "a6dfba5efde9"
+  },
+  "s9": {
+   "start": 186,
+   "end": 200,
+   "sha1": "f432a7a4986b"
+  },
+  "s10": {
+   "start": 201,
+   "end": 213,
+   "sha1": "435219337b0b"
+  },
+  "s11": {
+   "start": 214,
+   "end": 217,
+   "sha1": "c78309530691"
+  },
+  "s12": {
+   "start": 218,
+   "end": 224,
+   "sha1": "3be1e5a64a43"
+  },
+  "s13": {
+   "start": 225,
+   "end": 235,
+   "sha1": "3567cdf29466"
+  },
+  "s14": {
+   "start": 236,
+   "end": 239,
+   "sha1": "7796de80af2d"
+  },
+  "s15": {
+   "start": 240,
+   "end": 247,
+   "sha1": "a4c52aaa1e5d"
+  },
+  "s16": {
+   "start": 248,
+   "end": 251,
+   "sha1": "4df1a46f0e3d"
+  },
+  "s17": {
+   "start": 252,
+   "end": 269,
+   "sha1": "afa568447c1a"
+  },
+  "s18": {
+   "start": 270,
+   "end": 272,
+   "sha1": "431481c630cb"
+  }
+ }
+}

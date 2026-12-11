@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-grant",
+ "bronze": "bronze/databricks-docs-de-associate/GRANT.md",
+ "bronze_sha1": "14eaaab93c1c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "333d799dc912"
+  },
+  "s1": {
+   "start": 22,
+   "end": 31,
+   "sha1": "e636c5205fcc"
+  },
+  "s2": {
+   "start": 32,
+   "end": 44,
+   "sha1": "e5406816e512"
+  },
+  "s3": {
+   "start": 45,
+   "end": 57,
+   "sha1": "98506b5b21ed"
+  },
+  "s4": {
+   "start": 58,
+   "end": 63,
+   "sha1": "86e1df7cd1a6"
+  }
+ }
+}

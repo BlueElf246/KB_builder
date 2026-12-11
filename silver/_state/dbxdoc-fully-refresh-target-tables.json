@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-fully-refresh-target-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Fully refresh target tables.md",
+ "bronze_sha1": "8a7f619e33ab",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 25,
+   "sha1": "852c996155a3"
+  },
+  "s1": {
+   "start": 26,
+   "end": 31,
+   "sha1": "a78edb9fd3cd"
+  },
+  "s2": {
+   "start": 32,
+   "end": 49,
+   "sha1": "dbe10461fd3f"
+  },
+  "s3": {
+   "start": 50,
+   "end": 55,
+   "sha1": "89a8a0e35a47"
+  },
+  "s4": {
+   "start": 56,
+   "end": 65,
+   "sha1": "690de9e5fb6d"
+  },
+  "s5": {
+   "start": 66,
+   "end": 75,
+   "sha1": "a72c0e9cdcbc"
+  },
+  "s6": {
+   "start": 76,
+   "end": 157,
+   "sha1": "6b06cd66a6c7"
+  },
+  "s7": {
+   "start": 158,
+   "end": 170,
+   "sha1": "7d74c2dd9e91"
+  },
+  "s8": {
+   "start": 171,
+   "end": 186,
+   "sha1": "7b8d0e949b82"
+  },
+  "s9": {
+   "start": 187,
+   "end": 267,
+   "sha1": "89bd1a72474c"
+  },
+  "s10": {
+   "start": 268,
+   "end": 372,
+   "sha1": "63b89927c383"
+  }
+ }
+}

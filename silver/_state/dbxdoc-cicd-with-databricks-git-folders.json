@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-cicd-with-databricks-git-folders",
+ "bronze": "bronze/databricks-docs-de-associate/CICD with Databricks Git folders.md",
+ "bronze_sha1": "81269e3a7aa8",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "30eccaf38e72"
+  },
+  "s1": {
+   "start": 15,
+   "end": 27,
+   "sha1": "de946b7e1780"
+  },
+  "s2": {
+   "start": 28,
+   "end": 43,
+   "sha1": "74a98fa06407"
+  },
+  "s3": {
+   "start": 44,
+   "end": 50,
+   "sha1": "6c80f55b2c0a"
+  },
+  "s4": {
+   "start": 51,
+   "end": 80,
+   "sha1": "25e5b98dc103"
+  }
+ }
+}

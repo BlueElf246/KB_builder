@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-load-data-using-copy-into-with-unity-catalog-volumes-or-external-locations",
+ "bronze": "bronze/databricks-docs-de-associate/Load data using COPY INTO with Unity Catalog volumes or external locations.md",
+ "bronze_sha1": "d52b605bce1a",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "15d9cbd1de85"
+  },
+  "s1": {
+   "start": 19,
+   "end": 31,
+   "sha1": "7243fc5b2d4f"
+  },
+  "s2": {
+   "start": 32,
+   "end": 49,
+   "sha1": "99185da89d98"
+  },
+  "s3": {
+   "start": 50,
+   "end": 62,
+   "sha1": "2d081a156797"
+  },
+  "s4": {
+   "start": 63,
+   "end": 90,
+   "sha1": "a7e61623e60c"
+  },
+  "s5": {
+   "start": 91,
+   "end": 112,
+   "sha1": "6c702974a06b"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-query-json-strings",
+ "bronze": "bronze/databricks-docs-de-associate/Query JSON strings.md",
+ "bronze_sha1": "1d1a148f230d",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "a7edc620eb73"
+  },
+  "s1": {
+   "start": 20,
+   "end": 73,
+   "sha1": "f4d8009f3382"
+  },
+  "s2": {
+   "start": 74,
+   "end": 124,
+   "sha1": "9ee2df9224ba"
+  },
+  "s3": {
+   "start": 125,
+   "end": 158,
+   "sha1": "0feaf9921fab"
+  },
+  "s4": {
+   "start": 159,
+   "end": 219,
+   "sha1": "500c155b9718"
+  },
+  "s5": {
+   "start": 220,
+   "end": 265,
+   "sha1": "2adff87d0597"
+  },
+  "s6": {
+   "start": 266,
+   "end": 280,
+   "sha1": "a9c25355d098"
+  },
+  "s7": {
+   "start": 281,
+   "end": 285,
+   "sha1": "b4ad6888caae"
+  }
+ }
+}

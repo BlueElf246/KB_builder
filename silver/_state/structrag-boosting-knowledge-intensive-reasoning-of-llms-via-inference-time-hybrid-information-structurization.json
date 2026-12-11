@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "structrag-boosting-knowledge-intensive-reasoning-of-llms-via-inference-time-hybrid-information-structurization",
+ "bronze": "bronze/graphrag-retrieval-strategies/StructRAG Boosting Knowledge Intensive Reasoning of LLMs via Inference-time Hybrid Information Structurization.md",
+ "bronze_sha1": "9b8a3d2468f2",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 15,
+   "sha1": "f48a0d2f7f7c"
+  },
+  "s1": {
+   "start": 16,
+   "end": 18,
+   "sha1": "461eed9a41bc"
+  }
+ }
+}

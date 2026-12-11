@@ -1,0 +1,135 @@
+{
+ "layout": "standard",
+ "doc_id": "deepwiki-treesearch-fts5-vs-vector-embeddings",
+ "bronze": "bronze/DeepWiki TreeSearch — FTS5 vs Vector Embeddings.md",
+ "bronze_sha1": "ddd856dae763",
+ "parser_version": 1,
+ "written": "2026-12-10",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 67,
+   "sha1": "034667819b81"
+  },
+  "s1": {
+   "start": 68,
+   "end": 75,
+   "sha1": "49e8fcae0558"
+  },
+  "s2": {
+   "start": 76,
+   "end": 85,
+   "sha1": "bf46513cb648"
+  },
+  "s3": {
+   "start": 86,
+   "end": 89,
+   "sha1": "d24ab998e81c"
+  },
+  "s4": {
+   "start": 90,
+   "end": 107,
+   "sha1": "d2aac890726c"
+  },
+  "s5": {
+   "start": 108,
+   "end": 109,
+   "sha1": "166074ed4140"
+  },
+  "s6": {
+   "start": 110,
+   "end": 124,
+   "sha1": "527a6c510101"
+  },
+  "s7": {
+   "start": 125,
+   "end": 148,
+   "sha1": "8b348b2ac2d2"
+  },
+  "s8": {
+   "start": 149,
+   "end": 173,
+   "sha1": "7cce9199568c"
+  },
+  "s9": {
+   "start": 174,
+   "end": 205,
+   "sha1": "450bd7b2f300"
+  },
+  "s10": {
+   "start": 206,
+   "end": 207,
+   "sha1": "18041c3d37d4"
+  },
+  "s11": {
+   "start": 208,
+   "end": 229,
+   "sha1": "0a8bcb988996"
+  },
+  "s12": {
+   "start": 230,
+   "end": 253,
+   "sha1": "502c7b1fe0b8"
+  },
+  "s13": {
+   "start": 254,
+   "end": 255,
+   "sha1": "f2053113b0f9"
+  },
+  "s14": {
+   "start": 256,
+   "end": 267,
+   "sha1": "65c0e8a5ec49"
+  },
+  "s15": {
+   "start": 268,
+   "end": 284,
+   "sha1": "2b3754a7ca2d"
+  },
+  "s16": {
+   "start": 285,
+   "end": 286,
+   "sha1": "bcda804205e4"
+  },
+  "s17": {
+   "start": 287,
+   "end": 312,
+   "sha1": "58c4a19762bd"
+  },
+  "s18": {
+   "start": 313,
+   "end": 338,
+   "sha1": "c29f0df8c5e8"
+  },
+  "s19": {
+   "start": 339,
+   "end": 357,
+   "sha1": "5cc3f0d089f6"
+  },
+  "s20": {
+   "start": 358,
+   "end": 359,
+   "sha1": "812a10c977ea"
+  },
+  "s21": {
+   "start": 360,
+   "end": 369,
+   "sha1": "198993854ca0"
+  },
+  "s22": {
+   "start": 370,
+   "end": 381,
+   "sha1": "dcf12f679c70"
+  },
+  "s23": {
+   "start": 382,
+   "end": 408,
+   "sha1": "27dda345730d"
+  },
+  "s24": {
+   "start": 409,
+   "end": 434,
+   "sha1": "77596d83092b"
+  }
+ }
+}

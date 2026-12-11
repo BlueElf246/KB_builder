@@ -1,0 +1,25 @@
+{
+ "layout": "standard",
+ "doc_id": "messi-toi-kho-tim-lai-niem-vui-choi-bong-sau-khi-cha-qua-doi",
+ "bronze": "bronze/Messi 'Tôi khó tìm lại niềm vui chơi bóng sau khi cha qua đời'.md",
+ "bronze_sha1": "26dab8356517",
+ "parser_version": 1,
+ "written": "2026-12-08",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 46,
+   "sha1": "9120bce37a63"
+  },
+  "s1": {
+   "start": 47,
+   "end": 53,
+   "sha1": "f48b84a69980"
+  },
+  "s2": {
+   "start": 54,
+   "end": 56,
+   "sha1": "084061a0f66a"
+  }
+ }
+}

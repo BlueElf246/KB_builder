@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-monitor-job-health",
+ "bronze": "bronze/databricks-docs-de-associate/Monitor job health.md",
+ "bronze_sha1": "1dd678bd4966",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "6613f3d3f062"
+  },
+  "s1": {
+   "start": 22,
+   "end": 31,
+   "sha1": "12fa47590f44"
+  },
+  "s2": {
+   "start": 32,
+   "end": 46,
+   "sha1": "cb2790687477"
+  },
+  "s3": {
+   "start": 47,
+   "end": 58,
+   "sha1": "6108ef4d451f"
+  },
+  "s4": {
+   "start": 59,
+   "end": 67,
+   "sha1": "89ba9c3d7c5f"
+  },
+  "s5": {
+   "start": 68,
+   "end": 75,
+   "sha1": "3b395b5ff442"
+  },
+  "s6": {
+   "start": 76,
+   "end": 93,
+   "sha1": "34dbee3f84a4"
+  },
+  "s7": {
+   "start": 94,
+   "end": 99,
+   "sha1": "d1faf35773f9"
+  },
+  "s8": {
+   "start": 100,
+   "end": 108,
+   "sha1": "f0cfe0a6502e"
+  },
+  "s9": {
+   "start": 109,
+   "end": 113,
+   "sha1": "60cb7c4779c3"
+  }
+ }
+}

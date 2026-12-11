@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "vaccine-dataplatform-constitution",
+ "bronze": "bronze/sdd-wms-audit-trail/vaccine-dataplatform-constitution.md",
+ "bronze_sha1": "67936d70086c",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 1,
+   "end": 28,
+   "sha1": "51580e22330d"
+  },
+  "s2": {
+   "start": 29,
+   "end": 44,
+   "sha1": "2855b0133983"
+  },
+  "s3": {
+   "start": 45,
+   "end": 54,
+   "sha1": "90eed00c065f"
+  },
+  "s4": {
+   "start": 55,
+   "end": 59,
+   "sha1": "ade5e8987177"
+  },
+  "s5": {
+   "start": 60,
+   "end": 72,
+   "sha1": "d6bf7d969f2b"
+  },
+  "s6": {
+   "start": 73,
+   "end": 78,
+   "sha1": "9ded72631546"
+  },
+  "s7": {
+   "start": 79,
+   "end": 88,
+   "sha1": "017dd758b8f6"
+  },
+  "s8": {
+   "start": 89,
+   "end": 94,
+   "sha1": "d2ec4631c1bf"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-unity-catalog-managed-tables-for-delta-lake-and-apache-iceberg",
+ "bronze": "bronze/databricks-docs-de-associate/Unity Catalog managed tables for Delta Lake and Apache Iceberg.md",
+ "bronze_sha1": "ccc312515fd1",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 23,
+   "sha1": "5813b599b80b"
+  },
+  "s1": {
+   "start": 24,
+   "end": 41,
+   "sha1": "110e43af7fb5"
+  },
+  "s2": {
+   "start": 42,
+   "end": 65,
+   "sha1": "06bdce95d7b2"
+  },
+  "s3": {
+   "start": 66,
+   "end": 147,
+   "sha1": "d59f95c84adb"
+  },
+  "s4": {
+   "start": 148,
+   "end": 177,
+   "sha1": "f759aff99eb0"
+  },
+  "s5": {
+   "start": 178,
+   "end": 238,
+   "sha1": "58f2d11c2e60"
+  }
+ }
+}

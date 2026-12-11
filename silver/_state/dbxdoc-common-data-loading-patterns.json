@@ -1,0 +1,75 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-common-data-loading-patterns",
+ "bronze": "bronze/databricks-docs-de-associate/Common data loading patterns.md",
+ "bronze_sha1": "7f185a3a520b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "015b9ab2ba66"
+  },
+  "s1": {
+   "start": 15,
+   "end": 18,
+   "sha1": "dbaab15d5b58"
+  },
+  "s2": {
+   "start": 19,
+   "end": 93,
+   "sha1": "ba118e4f4713"
+  },
+  "s3": {
+   "start": 94,
+   "end": 123,
+   "sha1": "996ecf3b8341"
+  },
+  "s4": {
+   "start": 124,
+   "end": 161,
+   "sha1": "91f9ac3a85fb"
+  },
+  "s5": {
+   "start": 162,
+   "end": 195,
+   "sha1": "e5012bd98daf"
+  },
+  "s6": {
+   "start": 196,
+   "end": 231,
+   "sha1": "f366c31902b2"
+  },
+  "s7": {
+   "start": 232,
+   "end": 257,
+   "sha1": "23a5f87ee04e"
+  },
+  "s8": {
+   "start": 258,
+   "end": 281,
+   "sha1": "f9da3f82ac96"
+  },
+  "s9": {
+   "start": 282,
+   "end": 307,
+   "sha1": "47e60779b41b"
+  },
+  "s10": {
+   "start": 308,
+   "end": 333,
+   "sha1": "c266e215d922"
+  },
+  "s11": {
+   "start": 334,
+   "end": 433,
+   "sha1": "ded008f2a780"
+  },
+  "s12": {
+   "start": 434,
+   "end": 438,
+   "sha1": "031370096f3b"
+  }
+ }
+}

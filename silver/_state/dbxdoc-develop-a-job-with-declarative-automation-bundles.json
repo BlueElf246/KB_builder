@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-develop-a-job-with-declarative-automation-bundles",
+ "bronze": "bronze/databricks-docs-de-associate/Develop a job with Declarative Automation Bundles.md",
+ "bronze_sha1": "d026304ff70b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "13ac746a1692"
+  },
+  "s1": {
+   "start": 22,
+   "end": 28,
+   "sha1": "534193286711"
+  },
+  "s2": {
+   "start": 29,
+   "end": 49,
+   "sha1": "ee544d67aa18"
+  },
+  "s3": {
+   "start": 50,
+   "end": 67,
+   "sha1": "966d248576a2"
+  },
+  "s4": {
+   "start": 68,
+   "end": 81,
+   "sha1": "e448857c21a4"
+  },
+  "s5": {
+   "start": 82,
+   "end": 91,
+   "sha1": "3a6dbd9251ae"
+  },
+  "s6": {
+   "start": 92,
+   "end": 110,
+   "sha1": "73922670e774"
+  },
+  "s7": {
+   "start": 111,
+   "end": 123,
+   "sha1": "c7db82af98c6"
+  },
+  "s8": {
+   "start": 124,
+   "end": 131,
+   "sha1": "fd219139e3b2"
+  },
+  "s9": {
+   "start": 132,
+   "end": 141,
+   "sha1": "f1fc22482dfb"
+  }
+ }
+}

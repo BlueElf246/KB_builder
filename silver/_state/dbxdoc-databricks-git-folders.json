@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-databricks-git-folders",
+ "bronze": "bronze/databricks-docs-de-associate/Databricks Git folders.md",
+ "bronze_sha1": "36a653ad6770",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "68752e940450"
+  },
+  "s1": {
+   "start": 15,
+   "end": 25,
+   "sha1": "be7096f8847f"
+  },
+  "s2": {
+   "start": 26,
+   "end": 36,
+   "sha1": "8a3966171696"
+  },
+  "s3": {
+   "start": 37,
+   "end": 47,
+   "sha1": "3dbbb6f4b90d"
+  },
+  "s4": {
+   "start": 48,
+   "end": 57,
+   "sha1": "063c50bdfa3a"
+  }
+ }
+}

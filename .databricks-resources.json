@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "type": "job",
+      "name": "GORIC-2279 test transform fact_supplier_leadtime_level",
+      "id": "876986618125598",
+      "created_at": "2026-12-09T08:11:26.378113+00:00",
+      "updated_at": "2026-12-09T08:11:26.378113+00:00"
+    },
+    {
+      "type": "job",
+      "name": "GORIC-2279 test transform serv_supplier_leadtime_baseline",
+      "id": "634980901772942",
+      "created_at": "2026-12-09T09:21:14.449689+00:00",
+      "updated_at": "2026-12-09T09:21:14.449689+00:00"
+    }
+  ]
+}

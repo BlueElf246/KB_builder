@@ -1,0 +1,30 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-task-dependencies",
+ "bronze": "bronze/databricks-docs-de-associate/Configure task dependencies.md",
+ "bronze_sha1": "554c24141a6e",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "a8d0100b596f"
+  },
+  "s1": {
+   "start": 28,
+   "end": 38,
+   "sha1": "1336715a9ea2"
+  },
+  "s2": {
+   "start": 39,
+   "end": 57,
+   "sha1": "a2fb8741c678"
+  },
+  "s3": {
+   "start": 58,
+   "end": 72,
+   "sha1": "7c325e572a75"
+  }
+ }
+}

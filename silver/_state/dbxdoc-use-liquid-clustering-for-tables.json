@@ -1,0 +1,230 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-use-liquid-clustering-for-tables",
+ "bronze": "bronze/databricks-docs-de-associate/Use liquid clustering for tables.md",
+ "bronze_sha1": "7a1723ae4e0f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 21,
+   "sha1": "1103e5b5ac8b"
+  },
+  "s1": {
+   "start": 22,
+   "end": 35,
+   "sha1": "b829d92c8953"
+  },
+  "s2": {
+   "start": 36,
+   "end": 39,
+   "sha1": "dba468299050"
+  },
+  "s3": {
+   "start": 40,
+   "end": 164,
+   "sha1": "1ad53e837469"
+  },
+  "s4": {
+   "start": 165,
+   "end": 181,
+   "sha1": "c5aff83a7861"
+  },
+  "s5": {
+   "start": 182,
+   "end": 195,
+   "sha1": "808603dcffd1"
+  },
+  "s6": {
+   "start": 196,
+   "end": 210,
+   "sha1": "0daa13871807"
+  },
+  "s7": {
+   "start": 211,
+   "end": 234,
+   "sha1": "95683a9f30b1"
+  },
+  "s8": {
+   "start": 235,
+   "end": 245,
+   "sha1": "fbddb965342a"
+  },
+  "s9": {
+   "start": 246,
+   "end": 283,
+   "sha1": "1d07c8a460da"
+  },
+  "s10": {
+   "start": 284,
+   "end": 299,
+   "sha1": "351bfec875a9"
+  },
+  "s11": {
+   "start": 300,
+   "end": 306,
+   "sha1": "8d8642b8fc0a"
+  },
+  "s12": {
+   "start": 307,
+   "end": 314,
+   "sha1": "d32c3798c15e"
+  },
+  "s13": {
+   "start": 315,
+   "end": 321,
+   "sha1": "7c80eb8aa66f"
+  },
+  "s14": {
+   "start": 322,
+   "end": 331,
+   "sha1": "d03e4fe6b6b7"
+  },
+  "s15": {
+   "start": 332,
+   "end": 349,
+   "sha1": "744d8e2b5639"
+  },
+  "s16": {
+   "start": 350,
+   "end": 363,
+   "sha1": "3ffcfc6af168"
+  },
+  "s17": {
+   "start": 364,
+   "end": 367,
+   "sha1": "44152965d9e5"
+  },
+  "s18": {
+   "start": 368,
+   "end": 378,
+   "sha1": "fbe2e267c376"
+  },
+  "s19": {
+   "start": 379,
+   "end": 397,
+   "sha1": "c55902621979"
+  },
+  "s20": {
+   "start": 398,
+   "end": 409,
+   "sha1": "2b3228d6d106"
+  },
+  "s21": {
+   "start": 410,
+   "end": 420,
+   "sha1": "20820d0ca4bb"
+  },
+  "s22": {
+   "start": 421,
+   "end": 430,
+   "sha1": "fbfa3e158f02"
+  },
+  "s23": {
+   "start": 431,
+   "end": 437,
+   "sha1": "e7c8b644b9fe"
+  },
+  "s24": {
+   "start": 438,
+   "end": 459,
+   "sha1": "6eafd427d3ae"
+  },
+  "s25": {
+   "start": 460,
+   "end": 465,
+   "sha1": "a8a1ad8c34cd"
+  },
+  "s26": {
+   "start": 466,
+   "end": 592,
+   "sha1": "e4584e361cdd"
+  },
+  "s27": {
+   "start": 593,
+   "end": 598,
+   "sha1": "24517e92ce2c"
+  },
+  "s28": {
+   "start": 599,
+   "end": 602,
+   "sha1": "ba7cc4a52838"
+  },
+  "s29": {
+   "start": 603,
+   "end": 606,
+   "sha1": "d4cb151d0b95"
+  },
+  "s30": {
+   "start": 607,
+   "end": 615,
+   "sha1": "4f2ba4e6a03c"
+  },
+  "s31": {
+   "start": 616,
+   "end": 628,
+   "sha1": "37b2a3938698"
+  },
+  "s32": {
+   "start": 629,
+   "end": 632,
+   "sha1": "bd257728bfc2"
+  },
+  "s33": {
+   "start": 633,
+   "end": 646,
+   "sha1": "3d327d8a87b4"
+  },
+  "s34": {
+   "start": 647,
+   "end": 661,
+   "sha1": "b09e5213184f"
+  },
+  "s35": {
+   "start": 662,
+   "end": 671,
+   "sha1": "fc58ba5fabf1"
+  },
+  "s36": {
+   "start": 672,
+   "end": 679,
+   "sha1": "ab69ad661c07"
+  },
+  "s37": {
+   "start": 680,
+   "end": 681,
+   "sha1": "51751f12c428"
+  },
+  "s38": {
+   "start": 682,
+   "end": 691,
+   "sha1": "a385b3ed4670"
+  },
+  "s39": {
+   "start": 692,
+   "end": 709,
+   "sha1": "bf9daed09469"
+  },
+  "s40": {
+   "start": 710,
+   "end": 737,
+   "sha1": "e4cbd69762fb"
+  },
+  "s41": {
+   "start": 738,
+   "end": 743,
+   "sha1": "564d96d22f55"
+  },
+  "s42": {
+   "start": 744,
+   "end": 765,
+   "sha1": "c2baf4c97a34"
+  },
+  "s43": {
+   "start": 766,
+   "end": 771,
+   "sha1": "b6d42bd56ee4"
+  }
+ }
+}

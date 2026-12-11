@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-compute-for-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Configure compute for jobs.md",
+ "bronze_sha1": "12b28214cf2b",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "5df8be23b8a4"
+  },
+  "s1": {
+   "start": 28,
+   "end": 48,
+   "sha1": "b30f208d4752"
+  },
+  "s2": {
+   "start": 49,
+   "end": 64,
+   "sha1": "6d253215f7e5"
+  },
+  "s3": {
+   "start": 65,
+   "end": 82,
+   "sha1": "6275409414c0"
+  },
+  "s4": {
+   "start": 83,
+   "end": 95,
+   "sha1": "cf2d253abfee"
+  },
+  "s5": {
+   "start": 96,
+   "end": 107,
+   "sha1": "6cfb69d9578e"
+  },
+  "s6": {
+   "start": 108,
+   "end": 110,
+   "sha1": "0d7904abafb2"
+  }
+ }
+}

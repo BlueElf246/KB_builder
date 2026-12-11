@@ -1,0 +1,50 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-tutorial-build-an-etl-pipeline-with-apache-spark-on-the-databricks-platform",
+ "bronze": "bronze/databricks-docs-de-associate/Tutorial Build an ETL pipeline with Apache Spark on the Databricks platform.md",
+ "bronze_sha1": "7641045412ee",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 15,
+   "end": 30,
+   "sha1": "fd6b62513226"
+  },
+  "s1": {
+   "start": 31,
+   "end": 38,
+   "sha1": "f969353082e7"
+  },
+  "s2": {
+   "start": 39,
+   "end": 51,
+   "sha1": "f514365c661b"
+  },
+  "s3": {
+   "start": 52,
+   "end": 57,
+   "sha1": "c75afa774012"
+  },
+  "s4": {
+   "start": 58,
+   "end": 130,
+   "sha1": "ba2108d8828c"
+  },
+  "s5": {
+   "start": 131,
+   "end": 156,
+   "sha1": "fbcf165c7d4b"
+  },
+  "s6": {
+   "start": 157,
+   "end": 175,
+   "sha1": "853e5686eb2b"
+  },
+  "s7": {
+   "start": 176,
+   "end": 184,
+   "sha1": "841cc485c713"
+  }
+ }
+}

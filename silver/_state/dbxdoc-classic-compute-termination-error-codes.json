@@ -1,0 +1,220 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-classic-compute-termination-error-codes",
+ "bronze": "bronze/databricks-docs-de-associate/Classic compute termination error codes.md",
+ "bronze_sha1": "cd8cfd9161c1",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "4f58c1c291b0"
+  },
+  "s1": {
+   "start": 15,
+   "end": 35,
+   "sha1": "f3ef85982724"
+  },
+  "s2": {
+   "start": 36,
+   "end": 61,
+   "sha1": "9e9f2a8b0289"
+  },
+  "s3": {
+   "start": 62,
+   "end": 76,
+   "sha1": "3a87fca51558"
+  },
+  "s4": {
+   "start": 77,
+   "end": 98,
+   "sha1": "18587bf33a7d"
+  },
+  "s5": {
+   "start": 99,
+   "end": 119,
+   "sha1": "63832297453a"
+  },
+  "s6": {
+   "start": 120,
+   "end": 140,
+   "sha1": "3e3cbb09681e"
+  },
+  "s7": {
+   "start": 141,
+   "end": 160,
+   "sha1": "80b729c593ac"
+  },
+  "s8": {
+   "start": 161,
+   "end": 174,
+   "sha1": "c9cd0fff34b2"
+  },
+  "s9": {
+   "start": 175,
+   "end": 195,
+   "sha1": "b7f87bb3613f"
+  },
+  "s10": {
+   "start": 196,
+   "end": 222,
+   "sha1": "547c9d4c63b1"
+  },
+  "s11": {
+   "start": 223,
+   "end": 246,
+   "sha1": "3663f65aabd2"
+  },
+  "s12": {
+   "start": 247,
+   "end": 272,
+   "sha1": "0a52e1608261"
+  },
+  "s13": {
+   "start": 273,
+   "end": 293,
+   "sha1": "9c7130cf6724"
+  },
+  "s14": {
+   "start": 294,
+   "end": 317,
+   "sha1": "a4161c118a89"
+  },
+  "s15": {
+   "start": 318,
+   "end": 338,
+   "sha1": "261ef6581718"
+  },
+  "s16": {
+   "start": 339,
+   "end": 363,
+   "sha1": "1be3785b7347"
+  },
+  "s17": {
+   "start": 364,
+   "end": 396,
+   "sha1": "625b9fd0eda9"
+  },
+  "s18": {
+   "start": 397,
+   "end": 417,
+   "sha1": "a587b906d9d8"
+  },
+  "s19": {
+   "start": 418,
+   "end": 438,
+   "sha1": "1c6e8cbbf2ee"
+  },
+  "s20": {
+   "start": 439,
+   "end": 460,
+   "sha1": "26af2d53c062"
+  },
+  "s21": {
+   "start": 461,
+   "end": 482,
+   "sha1": "deeeb5e44d8b"
+  },
+  "s22": {
+   "start": 483,
+   "end": 498,
+   "sha1": "82c465d4863f"
+  },
+  "s23": {
+   "start": 499,
+   "end": 521,
+   "sha1": "523fdcb9fd9d"
+  },
+  "s24": {
+   "start": 522,
+   "end": 545,
+   "sha1": "cf3de3dc124d"
+  },
+  "s25": {
+   "start": 546,
+   "end": 570,
+   "sha1": "397c2ef7815a"
+  },
+  "s26": {
+   "start": 571,
+   "end": 598,
+   "sha1": "1b2e726b039e"
+  },
+  "s27": {
+   "start": 599,
+   "end": 634,
+   "sha1": "5bae0239ba80"
+  },
+  "s28": {
+   "start": 635,
+   "end": 658,
+   "sha1": "f8c73a24c397"
+  },
+  "s29": {
+   "start": 659,
+   "end": 681,
+   "sha1": "63ef7a79d56a"
+  },
+  "s30": {
+   "start": 682,
+   "end": 725,
+   "sha1": "686dbe1ca2b0"
+  },
+  "s31": {
+   "start": 726,
+   "end": 753,
+   "sha1": "34fa46b22643"
+  },
+  "s32": {
+   "start": 754,
+   "end": 774,
+   "sha1": "e6e725e35ab6"
+  },
+  "s33": {
+   "start": 775,
+   "end": 795,
+   "sha1": "e2b7d15c67ff"
+  },
+  "s34": {
+   "start": 796,
+   "end": 816,
+   "sha1": "2602bba19fe9"
+  },
+  "s35": {
+   "start": 817,
+   "end": 837,
+   "sha1": "5d1adc16bde1"
+  },
+  "s36": {
+   "start": 838,
+   "end": 858,
+   "sha1": "c49f3b691f5c"
+  },
+  "s37": {
+   "start": 859,
+   "end": 880,
+   "sha1": "347a8a7d5040"
+  },
+  "s38": {
+   "start": 881,
+   "end": 908,
+   "sha1": "bbf6eda6a10d"
+  },
+  "s39": {
+   "start": 909,
+   "end": 926,
+   "sha1": "865e9bd5317f"
+  },
+  "s40": {
+   "start": 927,
+   "end": 946,
+   "sha1": "799a7b7e3b06"
+  },
+  "s41": {
+   "start": 947,
+   "end": 967,
+   "sha1": "5d32ae43a2da"
+  }
+ }
+}

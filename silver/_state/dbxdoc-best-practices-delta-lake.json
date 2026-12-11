@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-best-practices-delta-lake",
+ "bronze": "bronze/databricks-docs-de-associate/Best practices Delta Lake.md",
+ "bronze_sha1": "c31a6bdf9675",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 14,
+   "sha1": "1d570a64458a"
+  },
+  "s1": {
+   "start": 15,
+   "end": 23,
+   "sha1": "3f3901275cef"
+  },
+  "s2": {
+   "start": 24,
+   "end": 27,
+   "sha1": "7b2baad02f32"
+  },
+  "s3": {
+   "start": 28,
+   "end": 36,
+   "sha1": "a5708a195456"
+  },
+  "s4": {
+   "start": 37,
+   "end": 43,
+   "sha1": "e1800fe7d6cc"
+  },
+  "s5": {
+   "start": 44,
+   "end": 52,
+   "sha1": "4a247bd7e322"
+  },
+  "s6": {
+   "start": 53,
+   "end": 66,
+   "sha1": "d547a10cb590"
+  }
+ }
+}

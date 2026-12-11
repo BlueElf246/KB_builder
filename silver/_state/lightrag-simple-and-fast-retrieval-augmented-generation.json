@@ -1,0 +1,20 @@
+{
+ "layout": "standard",
+ "doc_id": "lightrag-simple-and-fast-retrieval-augmented-generation",
+ "bronze": "bronze/graphrag-retrieval-strategies/LightRAG Simple and Fast Retrieval-Augmented Generation.md",
+ "bronze_sha1": "7543fb05197a",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s0": {
+   "start": 14,
+   "end": 15,
+   "sha1": "64ac5577ff41"
+  },
+  "s1": {
+   "start": 16,
+   "end": 18,
+   "sha1": "a762bd664bab"
+  }
+ }
+}

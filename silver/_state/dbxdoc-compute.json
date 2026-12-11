@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-compute",
+ "bronze": "bronze/databricks-docs-de-associate/Compute.md",
+ "bronze_sha1": "36ef20649c12",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 16,
+   "sha1": "4678baf0e459"
+  },
+  "s1": {
+   "start": 17,
+   "end": 29,
+   "sha1": "07b53aaf86f4"
+  },
+  "s2": {
+   "start": 30,
+   "end": 44,
+   "sha1": "50e681fcac4c"
+  },
+  "s3": {
+   "start": 45,
+   "end": 53,
+   "sha1": "f8813fec824d"
+  },
+  "s4": {
+   "start": 54,
+   "end": 62,
+   "sha1": "cbf25ee70836"
+  },
+  "s5": {
+   "start": 63,
+   "end": 82,
+   "sha1": "4849e553d3e5"
+  }
+ }
+}

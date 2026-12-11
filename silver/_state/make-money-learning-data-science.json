@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "make-money-learning-data-science",
+ "bronze": "bronze/How to Make Money While Learning Data Science (No Experience Needed).md",
+ "bronze_sha1": "20f3475fa044",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 12,
+   "end": 32,
+   "sha1": "123eb6ad650d"
+  },
+  "s1": {
+   "start": 33,
+   "end": 47,
+   "sha1": "a278ce432453"
+  },
+  "s2": {
+   "start": 48,
+   "end": 51,
+   "sha1": "a07c2cc0f4d0"
+  },
+  "s3": {
+   "start": 52,
+   "end": 65,
+   "sha1": "40849d870694"
+  },
+  "s4": {
+   "start": 66,
+   "end": 81,
+   "sha1": "7ab49869d0d0"
+  },
+  "s5": {
+   "start": 82,
+   "end": 95,
+   "sha1": "345ce52a3572"
+  },
+  "s6": {
+   "start": 96,
+   "end": 109,
+   "sha1": "deaba5c58712"
+  },
+  "s7": {
+   "start": 110,
+   "end": 121,
+   "sha1": "f2c022b3c42f"
+  },
+  "s8": {
+   "start": 122,
+   "end": 135,
+   "sha1": "a79255a5fcf5"
+  },
+  "s9": {
+   "start": 136,
+   "end": 146,
+   "sha1": "fd627a664351"
+  }
+ }
+}

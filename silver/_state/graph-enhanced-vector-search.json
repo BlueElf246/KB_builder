@@ -1,0 +1,65 @@
+{
+ "layout": "standard",
+ "doc_id": "graph-enhanced-vector-search",
+ "bronze": "bronze/graphrag-retrieval-strategies/Graph-Enhanced Vector Search.md",
+ "bronze_sha1": "c85ef9816056",
+ "parser_version": 1,
+ "written": "2026-12-09",
+ "sections": {
+  "s1": {
+   "start": 13,
+   "end": 17,
+   "sha1": "a163bd2ee56a"
+  },
+  "s2": {
+   "start": 18,
+   "end": 22,
+   "sha1": "713ec50e6c0e"
+  },
+  "s3": {
+   "start": 23,
+   "end": 26,
+   "sha1": "876992f894f7"
+  },
+  "s4": {
+   "start": 27,
+   "end": 30,
+   "sha1": "d803b32cebc2"
+  },
+  "s5": {
+   "start": 31,
+   "end": 34,
+   "sha1": "88365fc1d299"
+  },
+  "s6": {
+   "start": 35,
+   "end": 38,
+   "sha1": "09ab750b93de"
+  },
+  "s7": {
+   "start": 39,
+   "end": 50,
+   "sha1": "f76cdead80a6"
+  },
+  "s8": {
+   "start": 51,
+   "end": 59,
+   "sha1": "f897dcc1be11"
+  },
+  "s9": {
+   "start": 60,
+   "end": 63,
+   "sha1": "a90bbbc5c2b1"
+  },
+  "s10": {
+   "start": 64,
+   "end": 65,
+   "sha1": "47e1dca973e4"
+  },
+  "s11": {
+   "start": 66,
+   "end": 68,
+   "sha1": "ca78766ebb98"
+  }
+ }
+}

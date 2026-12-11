@@ -1,0 +1,40 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-use-task-values-to-pass-information-between-tasks",
+ "bronze": "bronze/databricks-docs-de-associate/Use task values to pass information between tasks.md",
+ "bronze_sha1": "27556fc9b0fe",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 19,
+   "sha1": "fc7f9ae0286c"
+  },
+  "s1": {
+   "start": 20,
+   "end": 61,
+   "sha1": "9e2c799f83f3"
+  },
+  "s2": {
+   "start": 62,
+   "end": 69,
+   "sha1": "50b936beedf2"
+  },
+  "s3": {
+   "start": 70,
+   "end": 84,
+   "sha1": "9170a9f8a55b"
+  },
+  "s4": {
+   "start": 85,
+   "end": 106,
+   "sha1": "5e70376ecdf8"
+  },
+  "s5": {
+   "start": 107,
+   "end": 109,
+   "sha1": "644500ee65a0"
+  }
+ }
+}

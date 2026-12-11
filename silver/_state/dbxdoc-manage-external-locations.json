@@ -1,0 +1,105 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-manage-external-locations",
+ "bronze": "bronze/databricks-docs-de-associate/Manage external locations.md",
+ "bronze_sha1": "e257338ddf34",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 17,
+   "sha1": "fe1d931ea040"
+  },
+  "s1": {
+   "start": 18,
+   "end": 37,
+   "sha1": "0b50b21dd8db"
+  },
+  "s2": {
+   "start": 38,
+   "end": 63,
+   "sha1": "d5fe81be8504"
+  },
+  "s3": {
+   "start": 64,
+   "end": 100,
+   "sha1": "eb58fa262761"
+  },
+  "s4": {
+   "start": 101,
+   "end": 121,
+   "sha1": "8d341de5de37"
+  },
+  "s5": {
+   "start": 122,
+   "end": 176,
+   "sha1": "85cdeb8bec3a"
+  },
+  "s6": {
+   "start": 177,
+   "end": 180,
+   "sha1": "1e25c8b96015"
+  },
+  "s7": {
+   "start": 181,
+   "end": 205,
+   "sha1": "382a1862a7ff"
+  },
+  "s8": {
+   "start": 206,
+   "end": 227,
+   "sha1": "9055b805a81c"
+  },
+  "s9": {
+   "start": 228,
+   "end": 240,
+   "sha1": "46b4900842e2"
+  },
+  "s10": {
+   "start": 241,
+   "end": 252,
+   "sha1": "4119074eae92"
+  },
+  "s11": {
+   "start": 253,
+   "end": 262,
+   "sha1": "0667e375f6c6"
+  },
+  "s12": {
+   "start": 263,
+   "end": 354,
+   "sha1": "a4d13daa927b"
+  },
+  "s13": {
+   "start": 355,
+   "end": 362,
+   "sha1": "c63fd9677d67"
+  },
+  "s14": {
+   "start": 363,
+   "end": 381,
+   "sha1": "3fc654c74023"
+  },
+  "s15": {
+   "start": 382,
+   "end": 397,
+   "sha1": "aaf97ef6baee"
+  },
+  "s16": {
+   "start": 398,
+   "end": 415,
+   "sha1": "6a228e3d34a0"
+  },
+  "s17": {
+   "start": 416,
+   "end": 451,
+   "sha1": "8c365c01b606"
+  },
+  "s18": {
+   "start": 452,
+   "end": 460,
+   "sha1": "c41c4b6cb676"
+  }
+ }
+}

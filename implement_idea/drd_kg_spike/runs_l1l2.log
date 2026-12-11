@@ -1,0 +1,49 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] You are using a model of type `extractor` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  23%|##2       | 45/199 [00:00<00:00, 437.19it/s]Loading weights:  45%|####4     | 89/199 [00:02<00:02, 37.27it/s] Loading weights: 100%|##########| 199/199 [00:02<00:00, 93.67it/s]
+timing {'L0_chunk': 0.05, 'L1_ner': 331.73, 'L2_coref': 171.91, 'mentions': 514, 'relations': 0}
+
+
+### Nodes
+
+| type | gold | pred | TP | P | R | F1 |
+|---|---|---|---|---|---|---|
+| TABLE | 13 | 33 | 6 | 0.18 | 0.46 | 0.26 |
+| COLUMN | 57 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| FORMULA | 17 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| BUSINESS | 64 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| **all (micro)** | 151 | 33 | 6 | **0.18** | **0.04** | **0.07** |
+
+
+### Edges
+
+| type | gold | pred | TP | P | R | F1 |
+|---|---|---|---|---|---|---|
+| TABLE-HAS-COLUMN | 57 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| TABLE-HAS-BUSINESS | 22 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| COLUMN-HAS-BUSINESS | 42 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| COLUMN-HAS-FORMULA | 21 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| TABLE-JOIN-TABLE | 7 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| TABLE-DERIVED_FROM-TABLE | 12 | 0 | 0 | 0.00 | 0.00 | 0.00 |
+| **all (micro)** | 161 | 0 | 0 | **0.00** | **0.00** | **0.00** |
+
+| doc | gold | pred | P | R | F1 |
+|---|---|---|---|---|---|
+| GORIC-2641_DRD_341382952 | 161 | 0 | 0.00 | 0.00 | 0.00 |
+
+### Errors (lenient, first 60)
+
+| type | doc | pattern | head | tail / text | line |
+|---|---|---|---|---|---|
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.po_code | Mã PO | 73 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.po_detail_id | Dòng chi tiết PO (lần vận chuyển) | 74 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.root_po_code | PO gốc của PO logic | 75 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.supplier_code | Mã NCC | 76 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.supplier_name | Tên NCC | 77 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.supplier_acronym_name | Tên NCC | 77 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.warehouse_id | Kho tổng (kho đặt hàng) | 78 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.warehouse_name | Tên kho tổng | 79 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.sku_code | Mã SKU | 80 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.industry_code | Ngành hàng | 81 |
+| FN | GORIC-2641_DRD_341382952 | COLUMN-HAS-BUSINESS | lc_dw.fact_supplier_delivery_leadtime.industry_name | Ngành hàng | 81 |
+| FN 

@@ -1,0 +1,60 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-configure-and-edit-tasks-in-lakeflow-jobs",
+ "bronze": "bronze/databricks-docs-de-associate/Configure and edit tasks in Lakeflow Jobs.md",
+ "bronze_sha1": "f6ef82545dfa",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 24,
+   "sha1": "63a3ee8a49f8"
+  },
+  "s1": {
+   "start": 25,
+   "end": 37,
+   "sha1": "ab256d072312"
+  },
+  "s2": {
+   "start": 38,
+   "end": 64,
+   "sha1": "141156dc0929"
+  },
+  "s3": {
+   "start": 65,
+   "end": 74,
+   "sha1": "afda153a077c"
+  },
+  "s4": {
+   "start": 75,
+   "end": 95,
+   "sha1": "4b09018df8fc"
+  },
+  "s5": {
+   "start": 96,
+   "end": 104,
+   "sha1": "08176adfa254"
+  },
+  "s6": {
+   "start": 105,
+   "end": 112,
+   "sha1": "9517b9fb8d6d"
+  },
+  "s7": {
+   "start": 113,
+   "end": 119,
+   "sha1": "801ef3bb3c2d"
+  },
+  "s8": {
+   "start": 120,
+   "end": 134,
+   "sha1": "92bd790a07df"
+  },
+  "s9": {
+   "start": 135,
+   "end": 149,
+   "sha1": "75b1107c1f95"
+  }
+ }
+}

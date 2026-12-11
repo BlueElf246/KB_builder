@@ -1,0 +1,35 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-deny",
+ "bronze": "bronze/databricks-docs-de-associate/DENY.md",
+ "bronze_sha1": "0d336fc92d0f",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 27,
+   "sha1": "4fe03ff854c4"
+  },
+  "s1": {
+   "start": 28,
+   "end": 37,
+   "sha1": "c43c89afe04c"
+  },
+  "s2": {
+   "start": 38,
+   "end": 50,
+   "sha1": "ae92cd0d46aa"
+  },
+  "s3": {
+   "start": 51,
+   "end": 60,
+   "sha1": "98cfdafa7f47"
+  },
+  "s4": {
+   "start": 61,
+   "end": 66,
+   "sha1": "daa68b7b6685"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><title>FTS5 vs Vector Embeddings | shibing624/TreeSearch | DeepWiki</title></head>
+<body>
+<main>
+  <h1>FTS5 vs Vector Embeddings</h1>
+  <p>Para one before diagram. The <code xmlns="http://www.w3.org/1999/xhtml" class="inline">TreeSearch</code> class with <code xmlns="http://www.w3.org/1999/xhtml" class="inline">max_nodes_per_doc</code>: Default 5.</p>
+  <pre class="px-2 py-1.5 has-[code]:rounded-md"><div class="diagram">
+    <svg id="mermaid-pva4lkcw1z" class="flowchart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+         style="max-width: 100%;" viewBox="0 0 1028.30 478" role="graphics-document document" aria-roledescription="flowchart-v2"
+         preserveAspectRatio="xMidYMid meet">
+      <style>#mermaid-pva4lkcw1z{font-family:ui-sans-serif;font-size:16px;fill:#333;}
+      #mermaid-pva4lkcw1z .marker{fill:#999;stroke:#999;}</style>
+      <g>
+        <rect class="node" x="10" y="10" width="200" height="60" fill="#ffffff" stroke="#333"/>
+        <foreignObject x="10" y="10" width="200" height="60">
+          <div xmlns="http://www.w3.org/1999/xhtml">Raw Document</div>
+        </foreignObject>
+        <path class="edge" d="M 210 40 L 320 40" stroke="#333"/>
+        <text class="edgeLabel" x="240" y="34">Parser<br/>sau dòng</text>
+      </g>
+    </svg>
+  </div>
+  </pre>
+  <p>Para two after diagram.</p>
+  <svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 2h12v12H2z"/></svg>
+  <p>Para with image <img src="https://example.com/pic.png" alt="pic"/> inline.</p>
+  <ol>
+    <li xmlns="http://www.w3.org/1999/xhtml">
+      <p><strong>Code Search</strong>: High lexical overlap between queries and code</p>
+      <pre class="px-2 py-1.5 has-[code]:rounded-md has-[code]:text-stone-900 [&amp;_code]:block [&amp;_code]:border-none"><code class="rounded-sm bg-[#e5e5e5] px-[0.25rem] dark:bg-[#484848]/30">Query: "parse JSON config"
+Code: def parse_json_config(...) → Direct keyword match
+</code></pre>
+    </li>
+    <li xmlns="http://www.w3.org/1999/xhtml"><p>Bullet two with no code</p></li>
+  </ol>
+  <table><tr><th>Aspect</th><th>Vector</th></tr><tr><td>Preprocessing</td><td>Chunking</td></tr></table>
+  <div class="diagram">
+    <svg id="mermaid-secondDiagram-9z" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2410 212"
+         role="graphics-document document" aria-roledescription="flowchart-v2">
+      <style>#mermaid-secondDiagram-9z{fill:#333;}</style>
+      <foreignObject x="0" y="0" width="120" height="40">
+        <div xmlns="http://www.w3.org/1999/xhtml">TreeSearch (FTS5-Based)</div>
+      </foreignObject>
+    </svg>
+  </div>
+  <p>Para three after second diagram.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+ "L0_chunk": 0.05,
+ "L1_ner": 331.73,
+ "L2_coref": 171.91,
+ "mentions": 514,
+ "relations": 0
+}

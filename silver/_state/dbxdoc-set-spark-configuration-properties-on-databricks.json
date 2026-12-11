@@ -1,0 +1,45 @@
+{
+ "layout": "standard",
+ "doc_id": "dbxdoc-set-spark-configuration-properties-on-databricks",
+ "bronze": "bronze/databricks-docs-de-associate/Set Spark configuration properties on Databricks.md",
+ "bronze_sha1": "074147712366",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s0": {
+   "start": 13,
+   "end": 18,
+   "sha1": "793f68821888"
+  },
+  "s1": {
+   "start": 19,
+   "end": 49,
+   "sha1": "295e09ccd777"
+  },
+  "s2": {
+   "start": 50,
+   "end": 61,
+   "sha1": "a82dbff9efbf"
+  },
+  "s3": {
+   "start": 62,
+   "end": 69,
+   "sha1": "4563ff84c9d6"
+  },
+  "s4": {
+   "start": 70,
+   "end": 82,
+   "sha1": "68f0f2549abc"
+  },
+  "s5": {
+   "start": 83,
+   "end": 96,
+   "sha1": "0ba96acc1f33"
+  },
+  "s6": {
+   "start": 97,
+   "end": 103,
+   "sha1": "ab6c804b83c4"
+  }
+ }
+}

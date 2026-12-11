@@ -1,0 +1,205 @@
+{
+ "layout": "standard",
+ "doc_id": "dataquest-15-de-skills-2026",
+ "bronze": "bronze/15 Data Engineering Skills You Need in 2026.md",
+ "bronze_sha1": "0c534a0dcd51",
+ "parser_version": 1,
+ "written": "2026-12-02",
+ "sections": {
+  "s1": {
+   "start": 12,
+   "end": 23,
+   "sha1": "5ac600a44caf"
+  },
+  "s2": {
+   "start": 24,
+   "end": 42,
+   "sha1": "953d81059a23"
+  },
+  "s3": {
+   "start": 43,
+   "end": 59,
+   "sha1": "e8ef3c1c5ccd"
+  },
+  "s4": {
+   "start": 60,
+   "end": 75,
+   "sha1": "7b2e92c3a328"
+  },
+  "s5": {
+   "start": 76,
+   "end": 79,
+   "sha1": "a8258609194a"
+  },
+  "s6": {
+   "start": 80,
+   "end": 93,
+   "sha1": "39fef54b60e7"
+  },
+  "s7": {
+   "start": 94,
+   "end": 105,
+   "sha1": "42ce901358de"
+  },
+  "s8": {
+   "start": 106,
+   "end": 118,
+   "sha1": "6d73e22b8c92"
+  },
+  "s9": {
+   "start": 119,
+   "end": 122,
+   "sha1": "38157eb546ea"
+  },
+  "s10": {
+   "start": 123,
+   "end": 141,
+   "sha1": "44f1c4f55aab"
+  },
+  "s11": {
+   "start": 142,
+   "end": 153,
+   "sha1": "7f202654bbb2"
+  },
+  "s12": {
+   "start": 154,
+   "end": 165,
+   "sha1": "301b234ce2dd"
+  },
+  "s13": {
+   "start": 166,
+   "end": 186,
+   "sha1": "d62e435ea27f"
+  },
+  "s14": {
+   "start": 187,
+   "end": 196,
+   "sha1": "be18046c4927"
+  },
+  "s15": {
+   "start": 197,
+   "end": 208,
+   "sha1": "492015e849c3"
+  },
+  "s16": {
+   "start": 209,
+   "end": 223,
+   "sha1": "c75e433e7179"
+  },
+  "s17": {
+   "start": 224,
+   "end": 230,
+   "sha1": "6733f6a5d14d"
+  },
+  "s18": {
+   "start": 231,
+   "end": 240,
+   "sha1": "27f95bbeb8a5"
+  },
+  "s19": {
+   "start": 241,
+   "end": 250,
+   "sha1": "4de14d9b7c07"
+  },
+  "s20": {
+   "start": 251,
+   "end": 260,
+   "sha1": "7ab6dbe51cc5"
+  },
+  "s21": {
+   "start": 261,
+   "end": 270,
+   "sha1": "f7dfaff4fa11"
+  },
+  "s22": {
+   "start": 271,
+   "end": 280,
+   "sha1": "1d4f56b0fb91"
+  },
+  "s23": {
+   "start": 281,
+   "end": 284,
+   "sha1": "ab39c252dda4"
+  },
+  "s24": {
+   "start": 285,
+   "end": 290,
+   "sha1": "27d02c18a7a2"
+  },
+  "s25": {
+   "start": 291,
+   "end": 296,
+   "sha1": "2e304fe03506"
+  },
+  "s26": {
+   "start": 297,
+   "end": 302,
+   "sha1": "fd47c4085ce1"
+  },
+  "s27": {
+   "start": 303,
+   "end": 308,
+   "sha1": "54bdfec204a7"
+  },
+  "s28": {
+   "start": 309,
+   "end": 332,
+   "sha1": "fbc95710143f"
+  },
+  "s29": {
+   "start": 333,
+   "end": 334,
+   "sha1": "ad0f8853d20c"
+  },
+  "s30": {
+   "start": 335,
+   "end": 342,
+   "sha1": "53deb24d146d"
+  },
+  "s31": {
+   "start": 343,
+   "end": 354,
+   "sha1": "66700cec92f5"
+  },
+  "s32": {
+   "start": 355,
+   "end": 360,
+   "sha1": "b9ee069b82d3"
+  },
+  "s33": {
+   "start": 361,
+   "end": 368,
+   "sha1": "df08f4e75253"
+  },
+  "s34": {
+   "start": 369,
+   "end": 385,
+   "sha1": "7de78e789bb2"
+  },
+  "s35": {
+   "start": 386,
+   "end": 393,
+   "sha1": "8435abbab543"
+  },
+  "s36": {
+   "start": 394,
+   "end": 401,
+   "sha1": "d105249a32c1"
+  },
+  "s37": {
+   "start": 402,
+   "end": 413,
+   "sha1": "627d3667a1b9"
+  },
+  "s38": {
+   "start": 414,
+   "end": 425,
+   "sha1": "ca3d03dcb896"
+  },
+  "s39": {
+   "start": 426,
+   "end": 436,
+   "sha1": "d8043ff39511"
+  }
+ }
+}

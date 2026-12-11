@@ -1,0 +1,242 @@
+[
+  {
+    "source": "s7",
+    "target": "s4",
+    "relation": "TRANSFORMS",
+    "description": "Mục 3 mô tả các bước CTE biến đổi các bảng nguồn EXIST khai báo ở 2.1 thành 2 bảng MỚI.",
+    "evidence": "Từ fact_purchase_order_transaction_flc, lấy PO ở mọi trạng thái kèm parent_code",
+    "block": "b9",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b9"
+  },
+  {
+    "source": "s8",
+    "target": "s5",
+    "relation": "TRANSFORMS",
+    "description": "3.1 là logic build bảng fact_supplier_delivery_leadtime có schema ở 2.2, ghi đúng PK đã khai báo.",
+    "evidence": "Write: overwrite, PK (po_code, po_detail_id, grpo_code, sku_code).",
+    "block": "b10",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b10"
+  },
+  {
+    "source": "s10",
+    "target": "s6",
+    "relation": "TRANSFORMS",
+    "description": "3.2 là logic build bảng serving serv_supplier_leadtime_baseline có schema ở 2.3.",
+    "evidence": "Write: overwrite, PK (ShopCode, CardCode, Sku).",
+    "block": "b16",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b16"
+  },
+  {
+    "source": "s5",
+    "target": "s4",
+    "relation": "DEFINES_SCHEMA_OF",
+    "description": "2.2 đưa grain, cột và PK của bảng fact MỚI (dòng 8) được liệt kê ở 2.1.",
+    "evidence": "Lịch sử giao hàng NCC. Grain: 1 dòng = 1 dòng chi tiết PO (lần vận chuyển) giao theo 1 chứng từ nhập.",
+    "block": "b4",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b4"
+  },
+  {
+    "source": "s6",
+    "target": "s4",
+    "relation": "DEFINES_SCHEMA_OF",
+    "description": "2.3 đưa grain, cột và PK của bảng serving MỚI (dòng 9) được liệt kê ở 2.1.",
+    "evidence": "Grain: (Kho tổng, NCC, SKU). 3 cột leadtime độc lập (không fallback gộp).",
+    "block": "b7",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b7"
+  },
+  {
+    "source": "s10",
+    "target": "s8",
+    "relation": "CONSUMES",
+    "description": "Pipeline serving đọc từ bảng fact do 3.1 tạo ra.",
+    "evidence": "Từ fact, lọc window + hợp lệ.",
+    "block": "b15",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b15"
+  },
+  {
+    "source": "s9",
+    "target": "s8",
+    "relation": "DETAILS",
+    "description": "3.1.1 giải thích chi tiết rule PO mở lại mà các CTE po_child / po_rel / po_pair / po_clean ở 3.1 cài đặt.",
+    "evidence": "Hai PO này được tính là MỘT PO logic",
+    "block": "b11",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b11"
+  },
+  {
+    "source": "s9",
+    "target": "s5",
+    "relation": "DETAILS",
+    "description": "3.1.1 giải thích nghĩa của cột MỚI root_po_code trong schema fact 2.2.",
+    "evidence": "PO mới có parent_code = po_code của PO cũ và cùng SKU",
+    "block": "b11",
+    "confidence": "medium",
+    "block_id": "GORIC-3378::b11"
+  },
+  {
+    "source": "s9",
+    "target": "s12",
+    "relation": "APPLIES_RULE",
+    "description": "Ví dụ case BU tính leadtime theo ngày làm việc (trừ CN + lễ) của mục 4.",
+    "evidence": "Ngày lịch | Ngày nghỉ (CN + lễ) | LT ngày làm việc",
+    "block": "b14",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b14"
+  },
+  {
+    "source": "s10",
+    "target": "s12",
+    "relation": "APPLIES_RULE",
+    "description": "CTE non_working_day / po_leadtime_days cài đặt rule ngày làm việc của mục 4.",
+    "evidence": "dim_date WHERE day_of_week_name='Sunday' OR is_bo_holiday='Y'",
+    "block": "b15",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b15"
+  },
+  {
+    "source": "s10",
+    "target": "s13",
+    "relation": "APPLIES_RULE",
+    "description": "Các CTE level_sku / level_industry / level_supplier áp rule P75 của mục 5.",
+    "evidence": "Level 1 P75 theo (warehouse, supplier, sku)",
+    "block": "b15",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b15"
+  },
+  {
+    "source": "s12",
+    "target": "s9",
+    "relation": "APPLIES_RULE",
+    "description": "Rule ngày làm việc lấy mốc đầu theo PO gốc của rule PO mở lại.",
+    "evidence": "Với PO mở lại, \"Ngày PO duyệt\" là ngày tạo của PO gốc.",
+    "block": "b19",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b19"
+  },
+  {
+    "source": "s13",
+    "target": "s12",
+    "relation": "APPLIES_RULE",
+    "description": "P75 tính trên tập leadtime đã quy đổi ngày làm việc.",
+    "evidence": "PERCENTILE_CONT(0.75) của tập LT (ngày làm việc, mỗi PO logic 1 giá trị) trong nhóm",
+    "block": "b20",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b20"
+  },
+  {
+    "source": "s11",
+    "target": "s9",
+    "relation": "VERIFIES",
+    "description": "Verify prod xác nhận case BU của rule PO mở lại cho 10 ngày làm việc, 1 PO.",
+    "evidence": "root = PO8000226040056394, ngày tạo 24/04, 10 ngày làm việc, 1 PO",
+    "block": "b17",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b17"
+  },
+  {
+    "source": "s11",
+    "target": "s8",
+    "relation": "VERIFIES",
+    "description": "Verify số dòng bảng fact sau khi loại các cặp PO.",
+    "evidence": "391,599 → 391,428 (−171 dòng thuộc các cặp bị loại)",
+    "block": "b17",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b17"
+  },
+  {
+    "source": "s11",
+    "target": "s10",
+    "relation": "VERIFIES",
+    "description": "Verify base_keys và 3 level của bảng serving.",
+    "evidence": "base_keys serving | 17,253 → 17,247; 0 dòng trống cả 3 level",
+    "block": "b17",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b17"
+  },
+  {
+    "source": "s14",
+    "target": "s6",
+    "relation": "DETAILS",
+    "description": "Mục 6 nói rõ cột nào của bảng serving được trả POMS, cột nào chỉ để simulation.",
+    "evidence": "chỉ LeadTimeSku. 2 cột Ngành/NCC phục vụ simulation, chưa trả POMS.",
+    "block": "b21",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b21"
+  },
+  {
+    "source": "s15",
+    "target": "s8",
+    "relation": "SCHEDULES",
+    "description": "Lịch chạy: job fact chạy trước.",
+    "evidence": "Lịch: đầu mỗi tháng (ngày 1). Thứ tự: fact trước → serving sau.",
+    "block": "b22",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b22"
+  },
+  {
+    "source": "s15",
+    "target": "s10",
+    "relation": "SCHEDULES",
+    "description": "Lịch chạy: job serving chạy sau fact.",
+    "evidence": "Lịch: đầu mỗi tháng (ngày 1). Thứ tự: fact trước → serving sau.",
+    "block": "b22",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b22"
+  },
+  {
+    "source": "s15",
+    "target": "s4",
+    "relation": "SCHEDULES",
+    "description": "Dependency: các bảng nguồn PO/GRPO và dim_date ở 2.1 phải đủ dữ liệu trước khi chạy.",
+    "evidence": "Nguồn PO/GRPO đủ 6 tháng; dim_date đủ cờ is_bo_holiday.",
+    "block": "b22",
+    "confidence": "medium",
+    "block_id": "GORIC-3378::b22"
+  },
+  {
+    "source": "s16",
+    "target": "s12",
+    "relation": "RECORDS_CHANGE_OF",
+    "description": "Changelog 06/10 thêm rule trừ CN + lễ.",
+    "evidence": "Trừ CN + lễ (ngày làm việc); COALESCE kho đặt hàng",
+    "block": "b23",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b23"
+  },
+  {
+    "source": "s16",
+    "target": "s10",
+    "relation": "RECORDS_CHANGE_OF",
+    "description": "Changelog 14/10 đổi base_keys của serving.",
+    "evidence": "base_keys chỉ tổ hợp có lịch sử giao dịch (bỏ CROSS JOIN)",
+    "block": "b23",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b23"
+  },
+  {
+    "source": "s16",
+    "target": "s6",
+    "relation": "RECORDS_CHANGE_OF",
+    "description": "Changelog 27/10 (GORIC-3378) đổi schema serving thành 3 cột leadtime + 3 PoCount.",
+    "evidence": "3 level tính độc lập → 3 cột leadtime (SKU/Ngành/NCC) + 3 PoCount",
+    "block": "b23",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b23"
+  },
+  {
+    "source": "s16",
+    "target": "s9",
+    "relation": "RECORDS_CHANGE_OF",
+    "description": "Changelog 28/10 (GORIC-3378) thêm rule gộp PO mở lại.",
+    "evidence": "gộp PO đóng + PO mở lại (parent_code = po_code AND sku = sku) thành 1 PO logic",
+    "block": "b23",
+    "confidence": "high",
+    "block_id": "GORIC-3378::b23"
+  }
+]
